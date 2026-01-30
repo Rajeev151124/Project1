@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+<style>
+.pid_bg {
+	background-image:url(images/pid_bg.jpg);
+	width:330px;
+	height:203px;
+}
+.logo {
+	display:inline-block;
+	width:100px;
+	height:50px;
+}
+.qrcode {
+	display:inline;
+	width:100px;
+	height:75px;
+}
+.id-container {
+	background-image:url(images/pid_bg.jpg);
+	width:330px;
+	height:213px;
+	border:1px solid;
+}
+.id-container-column-left {
+	width:100px;
+	float:left;
+}
+.id-container-column-middle {
+	width:120px;
+	float:left;
+	padding-top: 5px;
+	padding-right: 0px;
+	padding-bottom: 0px;
+	padding-left: 0px;
+}
+.id-container-column-middle label {
+	float: left;
+	padding: 4px 0px 0px 1px;
+	width: 130px;
+	text-transform:uppercase;
+	font-family:arial;
+	font-size:.6em;
+}
+.id-container-column-middle label.dytxt {
+	float: left;
+	padding: 2px 1px;
+	width: 130px;
+	text-transform:uppercase;
+	font-family:arial;
+	font-weight:800;
+	font-size:.7em;
+}
+.id-container-column-right{padding-top:10px;text-align:center;}
+.id-container-column-right label{font-family:arial; text-transform:uppercase; color:#309a93;font-size:.6em;}
+.pid{text-align:center;}
+.pid label{font-family:arial;font-size:.7em; text-transform:uppercase; font-weight:800;}
+.barcode{margin-left:100px;}
+.pht{text-align:right;}
+</style>
+</head>
+<!--
+<body><div class="pid_bg"><div class="logo"><img src="images/logo.jpg" /></div><div id="qrcode" class="qrcode"><img src="images/qrcode.jpg" /></div>
+<div id="pcontainer" class="pcontainer">kk</div>
+</div>
+-->
+
+<div class="id-container">
+  <div class="id-container-column-left"> <img src="images/logo.jpg" /><img src="images/qrcode.jpg"></div>
+  <div class="id-container-column-middle">
+    <label>first name</label>
+    <label class="dytxt">kiran kumar</label>
+    <label>Surname/Last name</label>
+    <label class="dytxt">Gadipelli</label>
+    <label>Gender/DOB</label>
+    <label class="dytxt">male/17.10.1973</label>
+    <label>blood group</label>
+    <label class="dytxt">AB +ve</label>
+    <label>card holder's emr no.</label>
+    <label class="dytxt">8008007776</label>
+  </div>
+  <div class="id-container-column-right"><label>CHL Patient Identity card</label></div>
+  <div class="pht"> <img src="images/no_photo.jpg" width="104" height="127"></div>
+  <div class="pid"><label> CH13000002</label></div>
+  <div style="clear:both"></div>
+  <div class="barcode"> <img src="images/barcode.jpg" height="28" width="230"/> </div>
+</div>
+</body></html>

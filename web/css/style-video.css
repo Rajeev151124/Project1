@@ -1,0 +1,222 @@
+body {
+    display: block;
+    height: 100vh; 
+    margin: 0;
+    align-items: center;
+    justify-content: center;
+    padding: 0 0px;
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+    overflow: hidden;
+    background: black;
+  }
+  /* video {
+    max-width: calc(50% - 100px);
+    margin: 0 50px;
+    box-sizing: border-box;
+    border-radius: 2px;
+    padding: 0;
+    box-shadow: rgba(156, 172, 172, 0.2) 0px 2px 2px, rgba(156, 172, 172, 0.2) 0px 4px 4px, rgba(156, 172, 172, 0.2) 0px 8px 8px, rgba(156, 172, 172, 0.2) 0px 16px 16px, rgba(156, 172, 172, 0.2) 0px 32px 32px, rgba(156, 172, 172, 0.2) 0px 64px 64px;
+  } */
+  .copy {
+    position: fixed;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 16px;
+    color: rgba(0, 0, 0, 0.5);
+  }
+  .localDisplay{
+    width: 150px;
+  height: 150px; 
+  position: absolute;
+  z-index: 9;
+  right: 50px;
+  top: 50px;
+  border: 3px solid #ffffff;
+  box-shadow: 20px 20px 50px 15px #bebebe;
+
+  }
+  #remoteVideo{
+    width:100%;
+    height: 100%; 
+    position: absolute;
+    transition: all 1s;
+    background-color: black;
+    margin-top: 15px;
+  }
+
+  .fullWidth{
+    height: unset !important;
+
+  }
+  /*////// icons CSS start ////////////////////////*/
+
+#icons {
+    bottom: 130px;
+    left: 6vw;
+    position: absolute;
+  }
+  
+  circle {
+    fill: #666;
+    fill-opacity: 0.6;
+  }
+  
+  svg.on circle {
+    fill-opacity: 0;
+  }
+  
+  /* on icons are hidden by default */
+  path.on {
+    display: none;
+  }
+  
+  /* off icons are displayed by default */
+  path.off {
+    display: block;
+  }
+  
+  /* on icons are displayed when parent svg has class 'on' */
+  svg.on path.on {
+    display: block;
+  }
+  
+  /* off icons are hidden when parent svg has class 'on' */
+  svg.on path.off {
+    display: none;
+  }
+  
+  svg {
+    border-radius: 48px;
+    box-shadow: 2px 2px 24px #444;
+    display: block;
+    margin: 0 0 3vh 0;
+    transform: translateX(calc(-6vw - 96px));
+    transition: all .1s;
+    transition-timing-function: ease-in-out;
+  }
+  
+  svg:hover {
+    box-shadow: 4px 4px 48px #666;
+  }
+  
+  #icons.active svg {
+    transform: translateX(0);
+  }
+  
+  #mute-audio {
+    transition: 40ms;
+  }
+  
+  #mute-audio:hover,
+  #mute-audio.on {
+    background: #407cf7;
+  }
+  
+  #mute-audio:hover circle {
+    fill: #407cf7;
+  }
+  
+  #mute-video {
+    transition: 120ms;
+  }
+  
+  #mute-video:hover,
+  #mute-video.on {
+    background: #407cf7;
+  }
+  
+  #mute-video:hover circle {
+    fill: #407cf7;
+  }
+  
+  #switch-video {
+    transition: 200ms;
+  }
+  
+  #switch-video:hover {
+    background: #407cf7;
+  }
+  
+  #switch-video:hover circle {
+    fill: #407cf7;
+  }
+  
+  #fullscreen {
+    transition: 280ms;
+  }
+  
+  #fullscreen:hover,
+  #fullscreen.on {
+    background: #407cf7;
+  }
+  
+  #fullscreen:hover circle {
+    fill: #407cf7;
+  }
+  
+  #hangup {
+    transition: 360ms;
+  }
+  
+  #hangup:hover {
+    background: #dd2c00;
+  }
+  #hangup:hover circle {
+    fill: #935e51;
+  }
+  
+  /*////// icons CSS end /////////////////////////*/
+
+  /* media query start here  */
+  @media only screen and (max-width: 700px) {
+    .localDisplay{
+      width: 90px;
+      right: 5px;
+      top: 60px;
+    
+  }  
+  #remoteVideo{
+      width:100%;
+       height: 100%; 
+      position: absolute;
+    transition: all 1s;
+      background-color: black;
+    }
+  }
+  /* media query end here  */
+
+  .displayBlock{
+display: block;
+  }
+/* open chat */
+ /* #chatPanel{
+  display: none; 
+  position: fixed; 
+  right: 20px; 
+  bottom: 70px; 
+  width: 300px; 
+  height: 345px; 
+  background: white; 
+  border: 1px solid #ccc; 
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3); 
+  z-index: 1000; padding: 10px; 
+  border-radius: 8px;
+ }
+ #chatMessages{
+  height: 80%; 
+  overflow-y: auto; 
+  background: #f4f4f4; 
+  padding: 5px; 
+  border: 1px solid #ddd;
+ }
+ #chatInput{
+  width: 100%; 
+  margin-top: 10px; 
+  box-sizing: border-box;
+ } */
+
+ #recordingDuration{
+  margin-left: 87%;
+  font-size: 13px;
+ }

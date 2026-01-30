@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.CisfFormDetailsTbl" table="cisf_form_details_tbl" lazy="false">
+         <id name="cvdFormId" type="java.lang.Integer">
+            <column name="cvd_form_id" length="15" />
+            <generator class="increment"/>
+        </id>
+        <property name="name" type="java.lang.String">
+                <column name="name" length="20"/>
+            </property>
+            <property name="gender" type="java.lang.String">
+                <column name="gender" length="10" />
+            </property>
+            <property name="age" type="java.lang.String">
+                <column name="age" length="10"/>
+            </property>
+             <property name="empType" type="java.lang.String">
+                <column name="emp_type"/>
+            </property>
+        <property name="idNo" type="java.lang.String">
+		            <column name="id_no" length="20" />
+		</property>
+        <property name="mobile" type="java.lang.String">
+		            <column name="mobile" length="15" />
+		</property>
+        <property name="cvdTestDateOn" type="java.util.Date">
+		            <column name="covid_test_date_on" length="40" />
+		</property>
+        <property name="vaccineDetails" type="java.lang.String">
+                <column name="vaccine_details" length="50"/>
+            </property>
+        <property name="cvdTestStatus" type="java.lang.String">
+                <column name="covid_test_status" length="10"/>
+            </property>
+             <property name="quarFrom" type="java.util.Date">
+		            <column name="quarantine_from" length="40" />
+		</property>
+		 <property name="quarTo" type="java.util.Date">
+		            <column name="quarantine_to" length="40" />
+		</property>
+		 <property name="testPositiveOn" type="java.util.Date">
+		            <column name="test_positive_on" length="40" />
+		</property>
+        <property name="testStatus" type="java.lang.String">
+                <column name="test_status" length="10"/>
+            </property>
+             <property name="retestOn" type="java.util.Date">
+		            <column name="retest_on" length="40" />
+		</property>
+        <property name="reTest" type="java.lang.String">
+                <column name="retest_status" length="10"/>
+            </property>
+        <property name="quarPeriod" type="java.util.Date">
+		            <column name="quar_extended_upto" length="40" />
+		</property>
+		<property name="leaveFrom" type="java.util.Date">
+		            <column name="leave_from" length="40" />
+		</property>
+		<property name="leaveTo" type="java.util.Date">
+		            <column name="leave_to" length="40" />
+		</property>
+		 <property name="temp" type="java.lang.String">
+                <column name="temperature" length="10" />
+            </property>
+		 <property name="spo2" type="java.lang.String">
+                <column name="spo2" length="10" />
+            </property>
+		 <property name="pr" type="java.lang.String">
+                <column name="pr" length="10" />
+            </property>
+		 <property name="asympto" type="java.lang.String">
+                <column name="asympotomatic" length="40" />
+            </property>
+             <property name="travelHistory" type="java.lang.String">
+            <column name="TRAVEL_HISTORY" />
+        </property>
+		 <property name="fitDuty" type="java.lang.String">
+                <column name="fit_duty" length="40" />
+            </property>
+            <property name="generatedBy" type="java.lang.String">
+			<column name="generated_by" length="40" />
+		</property>
+		 <property name="locationId" type="java.lang.Integer">
+            <column name="LOCATION_ID" length="100"/>
+            </property>
+		<property name="generatedDate" type="java.util.Date">
+			<column name="generated_date" length="40" />
+		</property>
+		<property name="generatedTime" type="java.util.Date">
+			<column name="generated_time" length="40" />
+		</property> 
+		  <property name="signOff" type="java.lang.String">
+                <column name="sign_off" length="1" />
+        </property>
+        <property name="employeeId" type="java.lang.String">
+                <column name="employee_id"  />
+        </property>       	  
+  </class>
+</hibernate-mapping>

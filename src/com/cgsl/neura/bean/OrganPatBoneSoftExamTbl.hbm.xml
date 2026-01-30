@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.OrganPatBoneSoftExamTbl" table="organ_pat_bone_soft_exam_tbl" lazy="false">
+        <id name="organBoneSoftExamId" type="java.lang.Integer" column="organ_bone_soft_exam_id">
+             <generator class="sequence">
+           		 <param name="sequence">organ_pat_bone_soft_exam_seq</param>
+            </generator>            
+        </id>
+         <many-to-one name="patientDetailsTbl" class="com.cgsl.neura.bean.PatientDetailsTbl" fetch="select">
+            <column name="patient_id" />
+        </many-to-one>  
+         <many-to-one name="patientInitialAssesmentTbl" class="com.cgsl.neura.bean.PatientInitialAssesmentTbl" fetch="select">
+            <column name="patient_assessment_id" />
+        </many-to-one>
+        <property name="site" type="java.lang.String">
+            <column name="site" />
+        </property> 
+         <property name="laterality" type="java.lang.String">
+            <column name="laterality" />
+        </property> 
+        <property name="size" type="java.lang.String">
+            <column name="size" />
+        </property> 
+        <property name="typeOfGrowth" type="java.lang.String">
+            <column name="type_of_growth" />
+        </property> 
+        <property name="consistency" type="java.lang.String">
+            <column name="consistency" />
+        </property> 
+         <property name="margins" type="java.lang.String">
+            <column name="margins" />
+        </property> 
+            <property name="skin" type="java.lang.String">
+            <column name="skin" />
+        </property> 
+         <property name="vascularity" type="java.lang.String">
+            <column name="vascularity" />
+        </property> 
+         <property name="neurodeficiet" type="java.lang.String">
+            <column name="neurodeficiet" />
+        </property> 
+        <property name="mobility" type="java.lang.String">
+            <column name="mobility" />
+        </property>
+         <property name="joint" type="java.lang.String">
+            <column name="joint" />
+        </property>
+         <property name="fracture" type="java.lang.String">
+            <column name="fracture" />
+        </property>
+        <property name="generatedTime" type="java.util.Date">
+            <column name="generated_time"  />
+        </property>        
+         <property name="generatedBy" type="java.lang.String">
+            <column name="generated_by"  />
+        </property>
+        <property name="updatedBy" type="java.lang.String">
+            <column name="updated_by" />
+        </property>
+         <property name="updatedTime" type="java.util.Date">
+            <column name="updated_time" />
+        </property>        
+    </class>
+</hibernate-mapping>

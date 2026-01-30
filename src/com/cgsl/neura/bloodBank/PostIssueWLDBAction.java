@@ -1,0 +1,233 @@
+package com.cgsl.neura.bloodBank;
+
+import java.io.PrintWriter;
+import java.text.SimpleDateFormat;
+import java.util.ArrayList;
+import java.util.Collection;
+import java.util.Date;
+
+import javax.servlet.http.HttpServletRequest;
+import javax.servlet.http.HttpServletResponse;
+
+import org.apache.log4j.Logger;
+import org.apache.struts.action.ActionForm;
+import org.apache.struts.action.ActionForward;
+import org.apache.struts.action.ActionMapping;
+import org.apache.struts.actions.DispatchAction;
+
+import com.cgsl.neura.bean.BbComponentSplittingTbl;
+import com.cgsl.neura.bean.BloodBankIssueTbl;
+import com.cgsl.neura.configuration.DataTablesParamUtility;
+import com.cgsl.neura.configuration.JQueryDataTableParamModel;
+import com.cgsl.neura.utility.EntityWithPageCount;
+import com.cgsl.neura.utility.Utility;
+import com.google.gson.JsonArray;
+import com.google.gson.JsonIOException;
+import com.google.gson.JsonObject;
+import com.google.gson.JsonPrimitive;
+@SuppressWarnings({"unchecked","unlikely-arg-type"})
+public class PostIssueWLDBAction extends DispatchAction {
+	
+	org.apache.log4j.Logger log			=	Logger.getLogger(PreDonationDBAction.class);
+	Utility util						=	Utility.getInstance();
+	PostIssueWLDAO dao					=	new PostIssueWLDAO();
+	PreDonationServiceAction  service	=	new PreDonationServiceAction();
+	SimpleDateFormat sdf1				=	new SimpleDateFormat("dd/MM/yyyy");	
+	SimpleDateFormat sdf2				=	new SimpleDateFormat(util.getDateFormat());	
+	SimpleDateFormat sdf		=	new SimpleDateFormat("dd/MM/yyyy HH:mm:ss");
+	
+	public ActionForward searchPostIssuedWL(ActionMapping mapping,ActionForm form, HttpServletRequest request, HttpServletResponse response)throws Exception {
+		Collection<Object[]> list	=	new ArrayList<Object[]>();
+		String fromDate1		=	request.getParameter("fromDate");
+		String toDate1			=	request.getParameter("toDate");
+		Date fromDate			=	null;
+		Date toDate				=	null;
+		if(fromDate1 != null && !fromDate1.equals("")) {
+			fromDate			=	util.convertStringToDateFormat(fromDate1);
+		}
+		if(toDate1 != null && !toDate1.equals("")) {
+			toDate				=	util.convertStringToDateFormat(toDate1);
+		}
+		JQueryDataTableParamModel param 	= 	DataTablesParamUtility.getParam(request);
+		String sEcho 			= 	param.sEcho;
+		long pageNo				=	0;
+		if(param.iDisplayStart==0){
+			pageNo				=	1;
+		}else{
+			pageNo				=	(param.iDisplayStart/param.iDisplayLength)+1;
+		}
+		EntityWithPageCount ep	=	dao.searchPostIssuedWL(fromDate, toDate, pageNo, param.iDisplayLength,param.sSearch,param.iSortColumnIndex,param.sSortDirection,param.sEcho,util.getDateFormat());
+		list					=	ep.getObjects();
+		int iTotalRecords; // total number of records (unfiltered)
+		int iTotalDisplayRecords; //value will be set when code filters patient by keyword
+		JsonArray data 			= 	new JsonArray(); //data that will be shown in the table
+		iTotalRecords 			= 	ep.getPageCount();//list.size();
+		iTotalDisplayRecords 	= 	ep.getPageCount();
+		
+		try {
+			JsonObject jsonResponse = 	new JsonObject();			
+			jsonResponse.addProperty("sEcho", sEcho);
+			jsonResponse.addProperty("iTotalRecords", iTotalRecords);
+			jsonResponse.addProperty("iTotalDisplayRecords", iTotalDisplayRecords);
+			int k=1;
+			for(Object[] ed : list) {
+				JsonArray row 	= 	new JsonArray();
+				//patient Id
+				if(ed[0]!=null && !ed[0].equals("")){
+					row.add(new JsonPrimitive(ed[0].toString()));
+				}else{
+					row.add(new JsonPrimitive(""));
+				}
+				//patient name
+				String patientName="";
+				if(ed[1]!=null){
+					patientName =ed[1].toString();
+				}
+				if(ed[2]!=null){
+					if(patientName.equalsIgnoreCase("")){
+						patientName=ed[2].toString();
+					}else{
+						patientName=patientName+" "+ed[2].toString();
+					}
+				}
+				row.add(new JsonPrimitive(patientName));
+				//patient BloodGroup
+				if(ed[3]!=null){
+					row.add(new JsonPrimitive(ed[3].toString()));
+				}else{
+					row.add(new JsonPrimitive(""));
+				}
+				//Predonor Id
+				if(ed[4]!=null){
+					row.add(new JsonPrimitive(ed[4].toString()));
+				}else{
+					row.add(new JsonPrimitive(""));
+				}
+				
+				//donor Name
+				String donorName="";
+				if(ed[5]!=null){
+					donorName =ed[5].toString();
+				}
+				if(ed[6]!=null){
+					if(donorName.equalsIgnoreCase("")){
+						donorName=ed[6].toString();
+					}else{
+						donorName=donorName+" "+ed[6].toString();
+					}
+				}
+				row.add(new JsonPrimitive(donorName));
+				
+				//Donor BloodGroup
+				if(ed[7] !=null){
+					row.add(new JsonPrimitive(ed[7].toString()));
+				}else{
+					row.add(new JsonPrimitive(""));
+				}
+				
+				//Component
+				if(ed[8] !=null){
+					row.add(new JsonPrimitive(ed[8].toString()));
+				}else{
+					row.add(new JsonPrimitive(""));
+				}
+				
+				//Issued Qty
+				if(ed[9] !=null){
+					row.add(new JsonPrimitive(ed[9].toString()));
+				}else{
+					row.add(new JsonPrimitive(""));
+				}
+				
+				//Status
+				if(ed[10] !=null){
+					row.add(new JsonPrimitive(ed[10].toString()));
+				}else{
+					row.add(new JsonPrimitive(""));
+				}
+				//generated By
+				if(ed[11] !=null){
+					row.add(new JsonPrimitive(ed[11].toString()));
+				}else{
+					row.add(new JsonPrimitive(""));
+				}
+				//generated Date
+				if(ed[12] !=null){
+					row.add(new JsonPrimitive(sdf1.format((Date)ed[12])));
+				}else{
+					row.add(new JsonPrimitive(""));
+				}
+				//IssueId
+				if(ed[13] !=null){
+					row.add(new JsonPrimitive(ed[13].toString()));
+				}else{
+					row.add(new JsonPrimitive(""));
+				}
+				//SplitId
+				if(ed[14] !=null){
+					row.add(new JsonPrimitive(ed[14].toString()));
+				}else{
+					row.add(new JsonPrimitive(""));
+				}
+				data.add(row);
+				k++;
+			}
+			jsonResponse.add("aaData", data);
+			response.getWriter().print(jsonResponse.toString());
+			response.setContentType("text/html");
+		    PrintWriter out 	= 	response.getWriter();
+		    out.flush();
+		    if(!response.isCommitted()) {
+		    	return mapping.findForward("success");
+		    } else {
+		    	return null;
+		    }	
+		} catch (JsonIOException e) {
+			log.error(e);
+			response.setContentType("text/html");
+			response.getWriter().print(e.getMessage());
+			return mapping.findForward("failure");
+		}
+	}
+
+	public ActionForward getPatientIssueDetails(ActionMapping mapping,ActionForm form, HttpServletRequest request, HttpServletResponse response)throws Exception {
+		try{
+			BloodBankIssueTbl bb			 =		new BloodBankIssueTbl();
+			if(request.getParameter("issueId")!=null && !request.getParameter("issueId").equals("")){
+				bb		=	(BloodBankIssueTbl) util.getObjectWithTwoConditions("BloodBankIssueTbl", "bbIssueId", request.getParameter("issueId"), "","");
+			}
+			if(bb!=null){
+				request.setAttribute("issueBean", bb);
+				if(bb.getBbComponentSplittingTbl().getMasterReactionTypeTbl().getReactionId()!=null && !bb.getBbComponentSplittingTbl().getMasterReactionTypeTbl().getReactionId().equals("")){
+					request.setAttribute("buttonText","close");	
+				}
+			}
+		}catch(Exception e){
+			util.printStackTraceMessage(e);
+			log.error(e);
+		}	
+		return mapping.findForward("success");
+	}
+	//Save Reaction
+	public ActionForward saveReaction(ActionMapping mapping,ActionForm form, HttpServletRequest request, HttpServletResponse response)throws Exception {
+		try{
+			BbComponentSplittingTbl bean    	  =	(BbComponentSplittingTbl)form;
+				if(request.getParameter("splitId")!=null && !request.getParameter("splitId").equals("")){
+					bean		=	(BbComponentSplittingTbl) util.getObjectWithTwoConditions("BbComponentSplittingTbl", "compSplitId", request.getParameter("splitId"), "","");
+				}
+				if(bean!=null){
+					dao.updateReactionDetails(request.getParameter("splitId"),Long.parseLong(request.getParameter("reactionType")),request.getParameter("comments"),request.getParameter("reportedBy"));
+					request.setAttribute("status","Reaction Details Saved Successfully");
+				}else{
+					request.setAttribute("status","Transaction Failed");
+				}
+					
+		}catch(Exception e){
+			util.printStackTraceMessage(e);
+			request.setAttribute("status","Failed To Save reaction Details");
+			e.printStackTrace();
+			log.error(e);
+		}
+		return mapping.findForward("success");
+	}
+}

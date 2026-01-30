@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- 
+-->
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.MasterStatusTbl" table="master_status_tbl" lazy="false">
+        <id name="masterStatusId" type="java.lang.Integer">
+            <column name="master_status_id" />
+            <generator class="increment" />
+        </id>
+        <property name="masterStatusDesc" type="java.lang.String">
+            <column name="master_status_desc" length="1000"/>
+        </property>
+    </class>
+</hibernate-mapping>

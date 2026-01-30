@@ -1,0 +1,440 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="report1" language="groovy" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="bf947c87-7a59-4bf9-8add-f5e8b55be5d4">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="109"/>
+	<parameter name="patId" class="java.lang.String">
+		<defaultValueExpression><![CDATA[]]></defaultValueExpression>
+	</parameter>
+	<parameter name="SUBREPORT_DIR" class="java.lang.String" isForPrompting="false">
+		<defaultValueExpression><![CDATA["C:\\Documents and Settings\\ram.srinivas\\Desktop\\4Jun\\Success\\"]]></defaultValueExpression>
+	</parameter>
+	<parameter name="contextPath" class="java.lang.String"/>
+	<parameter name="imagePath" class="java.lang.String"/>
+	<parameter name="stockId" class="java.lang.String">
+		<defaultValueExpression><![CDATA[]]></defaultValueExpression>
+	</parameter>
+	<parameter name="dlNo" class="java.lang.String">
+		<defaultValueExpression><![CDATA[]]></defaultValueExpression>
+	</parameter>
+	<queryString>
+		<![CDATA[select p.line_item_no,ph.patient_id,pat.first_name,pat.last_name,ph.invoice_no,ph.prescribed_by,mat.material_desc,
+p.scheduled,
+p.batch_no,p.exp_date,p.req_quantity,p.mrp,p.amount,ph.total_amount,ph.discount_amount,
+p.disc_amt,ph.net_amount,ph.generated_by,ph.receipt_id,ph.generated_date
+  from pharmacy_stock_issue_item_tbl p,
+ patient_details_tbl pat,phar_stock_issue_header_tbl ph,ms_mat_service_header_sp_tbl mat
+ where p.stock_issue_id=ph.stock_issue_id and mat.material_service_sp_id=p.material_service_sp_id and
+ pat.patient_id=ph.patient_id and ph.stock_issue_id=$P{stockId}]]>
+	</queryString>
+	<field name="LINE_ITEM_NO" class="java.math.BigDecimal"/>
+	<field name="PATIENT_ID" class="java.lang.String"/>
+	<field name="FIRST_NAME" class="java.lang.String"/>
+	<field name="LAST_NAME" class="java.lang.String"/>
+	<field name="INVOICE_NO" class="java.lang.String"/>
+	<field name="PRESCRIBED_BY" class="java.lang.String"/>
+	<field name="MATERIAL_DESC" class="java.lang.String"/>
+	<field name="SCHEDULED" class="java.lang.String"/>
+	<field name="BATCH_NO" class="java.lang.String"/>
+	<field name="EXP_DATE" class="java.sql.Timestamp"/>
+	<field name="REQ_QUANTITY" class="java.math.BigDecimal"/>
+	<field name="MRP" class="java.lang.Double"/>
+	<field name="AMOUNT" class="java.lang.Double"/>
+	<field name="TOTAL_AMOUNT" class="java.math.BigDecimal"/>
+	<field name="DISCOUNT_AMOUNT" class="java.math.BigDecimal"/>
+	<field name="DISC_AMT" class="java.math.BigDecimal"/>
+	<field name="NET_AMOUNT" class="java.math.BigDecimal"/>
+	<field name="GENERATED_BY" class="java.lang.String"/>
+	<field name="RECEIPT_ID" class="java.lang.String"/>
+	<field name="GENERATED_DATE" class="java.sql.Timestamp"/>
+	<group name="colGroup">
+		<groupExpression><![CDATA[$F{PATIENT_ID}]]></groupExpression>
+		<groupFooter>
+			<band height="69">
+				<staticText>
+					<reportElement uuid="21d5beec-3242-4720-9d94-804defb3ff75" x="367" y="4" width="100" height="20"/>
+					<textElement/>
+					<text><![CDATA[Total Amount:]]></text>
+				</staticText>
+				<textField isBlankWhenNull="true">
+					<reportElement uuid="a996e9d8-70bc-4b50-86f0-94ae39fe2411" x="487" y="4" width="65" height="20"/>
+					<textElement/>
+					<textFieldExpression><![CDATA[$F{TOTAL_AMOUNT}]]></textFieldExpression>
+				</textField>
+				<staticText>
+					<reportElement uuid="5f529424-5578-42c8-add1-6c7ab395fcf4" x="367" y="27" width="100" height="20"/>
+					<textElement/>
+					<text><![CDATA[Discount:]]></text>
+				</staticText>
+				<textField isBlankWhenNull="true">
+					<reportElement uuid="76653ff4-6848-4152-a1c2-6bb26afaa462" x="488" y="27" width="64" height="20"/>
+					<textElement/>
+					<textFieldExpression><![CDATA[$F{DISCOUNT_AMOUNT}== null ? "0":$F{DISCOUNT_AMOUNT}]]></textFieldExpression>
+				</textField>
+				<textField isBlankWhenNull="true">
+					<reportElement uuid="6c215538-31d5-4031-b5d0-8082a8948781" x="489" y="49" width="63" height="20"/>
+					<textElement/>
+					<textFieldExpression><![CDATA[$F{NET_AMOUNT}]]></textFieldExpression>
+				</textField>
+				<staticText>
+					<reportElement uuid="a86f8702-7582-4450-8982-22e9eb19c878" x="367" y="49" width="100" height="20"/>
+					<textElement/>
+					<text><![CDATA[Net Amount:]]></text>
+				</staticText>
+			</band>
+		</groupFooter>
+	</group>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="327" splitType="Stretch">
+			<staticText>
+				<reportElement uuid="f09b9d2b-857d-448d-8599-52e225d95020" x="127" y="65" width="318" height="30"/>
+				<textElement textAlignment="Center">
+					<font size="16"/>
+				</textElement>
+				<text><![CDATA[CONTINENTAL HOSPITALS LIMITED]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="95daf8c1-dcba-46e0-a28b-c63d12e064be" x="47" y="95" width="505" height="20"/>
+				<textElement textAlignment="Center"/>
+				<text><![CDATA[Plot No:3, Road No:2, IT& Financial District,Nanakramguda, Gachibowli, HYDERABAD-500035.]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="274d7beb-42d5-45db-b80b-6ccb3fe73f3a" x="127" y="115" width="307" height="20"/>
+				<textElement textAlignment="Center"/>
+				<text><![CDATA[Ph No: 040 - 6722 9999, 040- 6700 444]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="e936a2aa-73c0-493a-a973-72e3c6f9f9b8" x="209" y="135" width="100" height="20"/>
+				<textElement textAlignment="Center"/>
+				<text><![CDATA[OP PHARMACY BILL]]></text>
+			</staticText>
+			<line>
+				<reportElement uuid="88f17e73-433b-47d8-a6b4-80c8d13cbd1e" x="0" y="163" width="1" height="163"/>
+			</line>
+			<line>
+				<reportElement uuid="1d28bf6a-8386-4980-a594-c88266e1a59c" x="1" y="163" width="553" height="1"/>
+			</line>
+			<line>
+				<reportElement uuid="a699f906-066a-490c-a20b-46adb378c4f7" x="1" y="211" width="553" height="1"/>
+			</line>
+			<staticText>
+				<reportElement uuid="0004cd42-b506-4991-9ebc-3bfe4eae05f7" x="16" y="190" width="74" height="20"/>
+				<textElement/>
+				<text><![CDATA[Patient Name:]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="f3cb7e89-caf8-4bb4-ae17-1cda95b1035c" x="268" y="213" width="45" height="20"/>
+				<textElement/>
+				<text><![CDATA[DL No.]]></text>
+			</staticText>
+			<line>
+				<reportElement uuid="0fd18c68-da9f-4d99-9d5d-664b69064fa9" x="257" y="164" width="1" height="161"/>
+			</line>
+			<staticText>
+				<reportElement uuid="93592e91-6608-47c1-85af-50a235f8dde4" x="16" y="166" width="35" height="20"/>
+				<textElement/>
+				<text><![CDATA[PT ID:]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="11e537c3-a620-4c5e-804f-54c390caf4b7" x="349" y="233" width="122" height="20"/>
+				<textElement/>
+				<text><![CDATA[28855187144]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="71d8cac1-c873-4880-b823-66a375b58427" x="349" y="213" width="205" height="20"/>
+				<textElement/>
+				<text><![CDATA[]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="ea80793c-e8b3-40a1-a200-ae323ed6a3c3" x="268" y="254" width="69" height="20"/>
+				<textElement/>
+				<text><![CDATA[Mode of PYT:]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="31536619-8050-43c6-8ac7-c108a82165b1" x="268" y="233" width="45" height="20"/>
+				<textElement/>
+				<text><![CDATA[TIN NO. :]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="6aef2848-8e07-47e7-bb5c-c14861d56140" x="268" y="166" width="45" height="20"/>
+				<textElement/>
+				<text><![CDATA[Bill No.]]></text>
+			</staticText>
+			<line>
+				<reportElement uuid="b41d1051-1e31-4a7a-9882-aeb354d4a4fe" x="1" y="188" width="553" height="1"/>
+			</line>
+			<line>
+				<reportElement uuid="774be0bf-2af6-4576-84a3-0095ee395210" x="554" y="163" width="1" height="163"/>
+			</line>
+			<staticText>
+				<reportElement uuid="da9a7419-a02d-4914-a3f1-ae5c7c12e8e1" x="15" y="214" width="74" height="20"/>
+				<textElement/>
+				<text><![CDATA[Doctor Name:]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="29ba2a1c-e728-48da-b8c7-ed4969f45c7a" x="268" y="190" width="45" height="20"/>
+				<textElement/>
+				<text><![CDATA[Date:]]></text>
+			</staticText>
+			<line>
+				<reportElement uuid="1050938f-df77-4fa6-aaab-50ed37188047" x="0" y="325" width="555" height="1"/>
+			</line>
+			<line>
+				<reportElement uuid="ae351f03-0507-41eb-be3e-aa68927a43f5" x="46" y="-118" width="1" height="24"/>
+			</line>
+			<line>
+				<reportElement uuid="b4a2c274-960f-472a-898f-81ca509952de" x="400" y="-151" width="1" height="22"/>
+			</line>
+			<line>
+				<reportElement uuid="554bab7f-25ed-4068-8fe2-c79883109f2a" x="241" y="-151" width="1" height="23"/>
+			</line>
+			<line>
+				<reportElement uuid="4911c5bb-4516-4946-b9f6-a494b7391be5" x="188" y="-151" width="1" height="23"/>
+			</line>
+			<line>
+				<reportElement uuid="db6f2d19-4bba-46ce-82af-1a7ee8cd6ec2" x="564" y="-151" width="1" height="23"/>
+			</line>
+			<line>
+				<reportElement uuid="8abd77a5-d285-4eb0-9c30-5a4ff18be6c4" x="10" y="-129" width="555" height="1"/>
+			</line>
+			<line>
+				<reportElement uuid="b5e0f24d-36bf-42c9-b17f-1601b8c1e7e9" x="497" y="-151" width="1" height="23"/>
+			</line>
+			<line>
+				<reportElement uuid="7ca23370-b6df-4dc4-a321-b26731f37d65" x="332" y="-151" width="1" height="23"/>
+			</line>
+			<line>
+				<reportElement uuid="59140b4c-fe8c-4c38-8383-066b41ae2ffa" x="10" y="-152" width="1" height="24"/>
+			</line>
+			<line>
+				<reportElement uuid="e3845d78-4db4-407f-85a2-bc2ae6686ad4" x="445" y="-152" width="1" height="24"/>
+			</line>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="33967b7a-8cab-44ab-a7b8-a74c28478d9d" x="92" y="166" width="165" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{PATIENT_ID}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement uuid="29d6bd61-2e0d-44b0-af8b-491c581bcd79" x="92" y="190" width="165" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[($F{FIRST_NAME} == null ? "":$F{FIRST_NAME})+" "+($F{LAST_NAME} == null ? "":$F{LAST_NAME})]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="adc7430f-8a08-4d73-8c1d-476e4a4e3ac3" x="92" y="214" width="165" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{PRESCRIBED_BY}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="07f2835a-972a-4fce-9220-c2725d514c2d" x="349" y="166" width="122" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{RECEIPT_ID}]]></textFieldExpression>
+			</textField>
+			<textField pattern="dd/MM/yyyy">
+				<reportElement uuid="ba641b2b-aea0-4f9c-b92c-48264f6fc9b0" x="349" y="190" width="122" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{GENERATED_DATE}]]></textFieldExpression>
+			</textField>
+			<subreport>
+				<reportElement uuid="edaec4f1-b825-47b1-97b7-23b83dac8be4" x="349" y="254" width="122" height="68"/>
+				<subreportParameter name="patId">
+					<subreportParameterExpression><![CDATA[$P{patId}]]></subreportParameterExpression>
+				</subreportParameter>
+				<subreportParameter name="stockId">
+					<subreportParameterExpression><![CDATA[$P{stockId}]]></subreportParameterExpression>
+				</subreportParameter>
+				<connectionExpression><![CDATA[$P{REPORT_CONNECTION}]]></connectionExpression>
+				<subreportExpression><![CDATA[$P{contextPath} + "rptPaymentMode.jasper"]]></subreportExpression>
+			</subreport>
+			<image>
+				<reportElement uuid="27d0cfdc-610b-4f53-944e-31ca2de3f375" x="237" y="12" width="100" height="50"/>
+				<imageExpression><![CDATA[$P{imagePath}]]></imageExpression>
+			</image>
+			<textField>
+				<reportElement uuid="3a85ed10-3dbd-4d07-9007-462bbaa2c216" x="349" y="214" width="205" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$P{dlNo}]]></textFieldExpression>
+			</textField>
+		</band>
+	</title>
+	<columnHeader>
+		<band height="23" splitType="Stretch">
+			<line>
+				<reportElement uuid="c402cca8-c79a-45df-abda-5494a1d15c24" x="178" y="1" width="1" height="22"/>
+			</line>
+			<staticText>
+				<reportElement uuid="81dd08e0-c59d-4534-af36-0196d403338e" x="489" y="1" width="65" height="20"/>
+				<textElement/>
+				<text><![CDATA[Total]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="ccc1ae56-48a4-416e-a881-798d350eb3e4" x="3" y="1" width="32" height="20"/>
+				<textElement/>
+				<text><![CDATA[S.NO.]]></text>
+			</staticText>
+			<line>
+				<reportElement uuid="95a62c3a-d690-4ec1-bf6e-ee160a9cd450" x="392" y="0" width="1" height="23"/>
+			</line>
+			<staticText>
+				<reportElement uuid="d6e8e831-6594-4a1f-93a2-b242405a8349" x="179" y="2" width="52" height="19"/>
+				<textElement/>
+				<text><![CDATA[SCH]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="9f8a5ab3-d7a2-4f75-abe1-f483d58fdf5c" x="323" y="1" width="55" height="20"/>
+				<textElement/>
+				<text><![CDATA[Exp. Date]]></text>
+			</staticText>
+			<line>
+				<reportElement uuid="349d4172-83de-4719-b5a6-02fd8a88fb0a" x="435" y="0" width="1" height="23"/>
+			</line>
+			<staticText>
+				<reportElement uuid="679287e5-c4e4-4da0-8734-924373c090c7" x="232" y="1" width="90" height="20"/>
+				<textElement/>
+				<text><![CDATA[Batch No]]></text>
+			</staticText>
+			<line>
+				<reportElement uuid="45a4880c-ecd3-483f-9584-94af6bce8f20" x="0" y="0" width="1" height="22"/>
+			</line>
+			<line>
+				<reportElement uuid="9db129fb-4e3c-4cc6-8ec1-fc28d9136562" x="322" y="0" width="1" height="23"/>
+			</line>
+			<staticText>
+				<reportElement uuid="683e4f45-be85-4b0e-9a06-44d2ae3e719a" x="393" y="1" width="41" height="20"/>
+				<textElement/>
+				<text><![CDATA[Qty]]></text>
+			</staticText>
+			<line>
+				<reportElement uuid="27ee369c-cd6a-4500-b630-9ad4e9379199" x="487" y="0" width="1" height="23"/>
+			</line>
+			<line>
+				<reportElement uuid="615fdf6e-dec0-4cd2-9d5d-a062231f42d4" x="37" y="0" width="1" height="22"/>
+			</line>
+			<staticText>
+				<reportElement uuid="bae503c9-c49e-4bb5-be87-352a9e69d5b6" x="437" y="1" width="50" height="20"/>
+				<textElement/>
+				<text><![CDATA[Unit Price]]></text>
+			</staticText>
+			<line>
+				<reportElement uuid="ecc47b73-bb70-4c0a-bdad-954b9a41fbea" x="554" y="0" width="1" height="23"/>
+			</line>
+			<staticText>
+				<reportElement uuid="3b0c2c8f-a6ab-4120-b4ec-483a44546069" x="38" y="1" width="91" height="20"/>
+				<textElement/>
+				<text><![CDATA[DESCRIPTION]]></text>
+			</staticText>
+			<line>
+				<reportElement uuid="ed886e28-12ac-45eb-95fa-1111cfc53708" x="232" y="0" width="1" height="23"/>
+			</line>
+			<line>
+				<reportElement uuid="ac3246d7-1cc0-48c1-afbf-aacc229ae7e6" x="0" y="0" width="555" height="1"/>
+			</line>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="24" splitType="Stretch">
+			<line>
+				<reportElement uuid="83723415-ae6f-4fe3-aa7e-136a4daf3804" x="0" y="0" width="554" height="1"/>
+			</line>
+			<line>
+				<reportElement uuid="f7fe0181-c7e0-4b75-9966-87901684e230" x="0" y="-1" width="1" height="25"/>
+			</line>
+			<line>
+				<reportElement uuid="c5441ed6-3b84-472b-b044-7b871248d292" x="37" y="-2" width="1" height="26"/>
+			</line>
+			<line>
+				<reportElement uuid="c18c38c1-5da2-43c0-a28b-d25f48459bd0" x="178" y="0" width="1" height="24"/>
+			</line>
+			<line>
+				<reportElement uuid="b5ac2021-b729-4818-ad8b-b272d335d1c9" x="232" y="1" width="1" height="23"/>
+			</line>
+			<line>
+				<reportElement uuid="59a4b8c6-6041-4c47-b359-dd9b96f252ef" x="322" y="0" width="1" height="24"/>
+			</line>
+			<line>
+				<reportElement uuid="52b43a0e-1b87-4115-8833-95759de425ff" x="435" y="0" width="1" height="24"/>
+			</line>
+			<line>
+				<reportElement uuid="ea10b963-7a15-4cfa-86d5-1f89214f2b4c" x="392" y="1" width="1" height="23"/>
+			</line>
+			<line>
+				<reportElement uuid="e8e6ec8b-bc48-4366-9262-2c6afc6f1afa" x="487" y="0" width="1" height="24"/>
+			</line>
+			<line>
+				<reportElement uuid="c6387a0c-01ad-4d54-b846-c2cca5e52a1b" x="554" y="0" width="1" height="24"/>
+			</line>
+			<line>
+				<reportElement uuid="72ab4e11-dbc3-4be8-969a-e6d9b00ab01f" x="1" y="23" width="553" height="1"/>
+			</line>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="6095fc01-a8a5-457b-b4d3-06d83e435ef5" x="38" y="2" width="140" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{MATERIAL_DESC}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="f9b3590c-13a6-432c-a579-4768327ad224" x="179" y="1" width="52" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{SCHEDULED}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="92050c35-12b2-44b2-8d1c-517685a48554" x="233" y="1" width="89" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{BATCH_NO}]]></textFieldExpression>
+			</textField>
+			<textField pattern="dd/MM/yyyy" isBlankWhenNull="true">
+				<reportElement uuid="dbc4e44f-e8de-4944-ac10-be6147edad47" x="323" y="2" width="69" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{EXP_DATE}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="8144b699-a05f-4a7a-a775-cd3a7158ab12" x="393" y="2" width="41" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{REQ_QUANTITY}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="8931e0ac-4e36-42e7-b357-bab30fd42633" x="437" y="2" width="50" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{MRP}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="64031cca-f897-4102-8a35-4e079f647f46" x="488" y="2" width="66" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{AMOUNT}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement uuid="dc605222-374b-43d0-95a3-486c481d68a7" x="3" y="2" width="32" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{LINE_ITEM_NO}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<pageFooter>
+		<band height="117" splitType="Stretch">
+			<staticText>
+				<reportElement uuid="12a5ed3b-609f-4860-8ebf-4e35433148a8" x="10" y="58" width="401" height="34"/>
+				<textElement>
+					<font isItalic="true"/>
+				</textElement>
+				<text><![CDATA[Note: 1. Goods will not be taken back after 7 days from date of purchase
+          2. Medications stored in fridge, once sold will not be taken back]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="358ffc62-9c09-4a50-a8c3-7ce8cfdc9c4b" x="35" y="94" width="463" height="20"/>
+				<textElement textAlignment="Center"/>
+				<text><![CDATA[Thanks you for choosing Continental Hospitals]]></text>
+			</staticText>
+			<textField>
+				<reportElement uuid="58d2e559-489e-462c-89a6-90f4932ef1a1" x="16" y="0" width="512" height="27"/>
+				<textElement/>
+				<textFieldExpression><![CDATA["Received With Thanks From "+($F{FIRST_NAME} == null ? "":$F{FIRST_NAME})+" "+($F{LAST_NAME} == null ? "":$F{LAST_NAME})+" an amount of Rs "+($F{NET_AMOUNT} == null ?"0":$F{NET_AMOUNT})+"/-"]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="bc72526e-eeba-41c9-b22f-258f28a1b3c8" x="437" y="32" width="115" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{GENERATED_BY}]]></textFieldExpression>
+			</textField>
+		</band>
+	</pageFooter>
+</jasperReport>

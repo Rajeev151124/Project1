@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.RefrigeratorTemperatureRecordingTbl" table="refrigrator_temp_recording_tbl" lazy="false">
+        <id name="refrigeratorTempId" type="java.lang.Integer">
+            <column name="refrigerator_temp_id" length="30" />
+            <generator class="increment"/>
+        </id>
+         <many-to-one name="masterLocationTbl" class="com.cgsl.neura.bean.MasterLocationTbl" fetch="select">
+            <column name="location_id" precision="10" scale="0" />
+        </many-to-one>
+        <property name="refrDate" type="java.util.Date">
+            <column name="refr_date" length="30" />
+        </property>
+         <property name="shftTime" type="java.lang.String">
+            <column name="shft_time" length="20" />
+        </property>
+          <property name="temp" type="java.lang.Double">
+                <column name="temp" length="126" />
+        </property>
+         <property name="remarks" type="java.lang.String">
+            <column name="remarks" length="50" />
+        </property>
+        <property name="nsgName" type="java.lang.String">
+            <column name="nsg_name" length="30" />
+        </property>
+         <property name="shftType" type="java.lang.String">
+            <column name="shft_type" length="20" />
+        </property>
+        <property name="cmoName" type="java.lang.String">
+            <column name="cmo_name" length="20" />
+        </property>
+        <property name="generatedBy" type="java.lang.String">
+            <column name="generated_by" length="40" />
+        </property>
+         <property name="generatedDate" type="java.util.Date">
+			<column name="generated_date" length="40" />
+		</property>
+        <property name="generatedTime" type="java.util.Date">
+            <column name="generated_time" length="30"/>
+        </property>
+       
+    </class>
+</hibernate-mapping>

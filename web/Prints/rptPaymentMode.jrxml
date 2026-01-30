@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="rptPaymentMode" language="groovy" pageWidth="110" pageHeight="80" columnWidth="110" leftMargin="0" rightMargin="0" topMargin="0" bottomMargin="0" uuid="d8ba565e-9057-456a-a458-1fe711be9fb3">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<parameter name="patId" class="java.lang.String">
+		<defaultValueExpression><![CDATA[]]></defaultValueExpression>
+	</parameter>
+	<parameter name="stockId" class="java.lang.String">
+		<defaultValueExpression><![CDATA[]]></defaultValueExpression>
+	</parameter>
+	<queryString>
+		<![CDATA[select p.*,pat.*,mmp.*,mp.*,ph.*,mat.*,mp.payment_mode_desc from pharmacy_stock_issue_item_tbl p,
+patient_details_tbl pat,multi_mode_payment_details_tbl mmp,master_payment_mode_tbl mp,
+phar_stock_issue_header_tbl ph,ms_mat_service_header_sp_tbl mat
+where p.stock_issue_id=ph.stock_issue_id and mat.material_service_sp_id=p.material_service_sp_id and
+ pat.patient_id=ph.patient_id and mmp.receipt_id=ph.receipt_id and mmp.payment_mode_id=mp.payment_mode_id and pat.patient_id=$P{patId} and ph.stock_issue_id=$P{stockId}]]>
+	</queryString>
+	<field name="STOCK_ISSUE_ID" class="java.lang.String"/>
+	<field name="LINE_ITEM_NO" class="java.math.BigDecimal"/>
+	<field name="MANUFACTURER_PREFIX" class="java.lang.String"/>
+	<field name="SCHEDULED" class="java.lang.String"/>
+	<field name="BATCH_NO" class="java.lang.String"/>
+	<field name="TOTAL_STOCK" class="java.math.BigDecimal"/>
+	<field name="MRP" class="java.lang.Double"/>
+	<field name="EXP_DATE" class="java.sql.Timestamp"/>
+	<field name="PRICE" class="java.lang.Double"/>
+	<field name="REQ_QUANTITY" class="java.math.BigDecimal"/>
+	<field name="CONFIRM_QUANTITY" class="java.math.BigDecimal"/>
+	<field name="AMOUNT" class="java.lang.Double"/>
+	<field name="VAT_PER" class="java.math.BigDecimal"/>
+	<field name="MATERIAL_SERVICE_SP_ID" class="java.lang.String"/>
+	<field name="RETURNED_QUANTITY" class="java.math.BigDecimal"/>
+	<field name="SERVICE_RENDERED_ID" class="java.math.BigDecimal"/>
+	<field name="VAT_AMT" class="java.math.BigDecimal"/>
+	<field name="DISC_PER" class="java.math.BigDecimal"/>
+	<field name="DISC_AMT" class="java.math.BigDecimal"/>
+	<field name="RETURN_FLAG" class="java.lang.String"/>
+	<field name="CANCELLATION_DOCUMENT_NO" class="java.lang.String"/>
+	<field name="PATIENT_PRESCRIBED_DRUGS_ID" class="java.math.BigDecimal"/>
+	<field name="UOM_CODE" class="java.lang.String"/>
+	<field name="PATIENT_ID" class="java.lang.String"/>
+	<field name="PATIENT_TYPE_ID" class="java.math.BigDecimal"/>
+	<field name="PATIENT_CATEGORY_ID" class="java.math.BigDecimal"/>
+	<field name="TITLE_ID" class="java.math.BigDecimal"/>
+	<field name="FIRST_NAME" class="java.lang.String"/>
+	<field name="MIDDLE_NAME" class="java.lang.String"/>
+	<field name="LAST_NAME" class="java.lang.String"/>
+	<field name="ALIAS" class="java.lang.String"/>
+	<field name="DOB" class="java.sql.Timestamp"/>
+	<field name="GENDER_ID" class="java.math.BigDecimal"/>
+	<field name="HEIGHT" class="java.math.BigDecimal"/>
+	<field name="WEIGHT" class="java.math.BigDecimal"/>
+	<field name="BLOOD_GROUP_ID" class="java.math.BigDecimal"/>
+	<field name="SPOUSE_NAME" class="java.lang.String"/>
+	<field name="MARITAL_STATUS" class="java.lang.String"/>
+	<field name="FATHER_NAME" class="java.lang.String"/>
+	<field name="RELIGION_ID" class="java.math.BigDecimal"/>
+	<field name="NATIONALITY_ID" class="java.math.BigDecimal"/>
+	<field name="LANGUAGE_ID" class="java.math.BigDecimal"/>
+	<field name="MOBILE" class="java.lang.String"/>
+	<field name="EMAIL" class="java.lang.String"/>
+	<field name="CORR_HSNO" class="java.lang.String"/>
+	<field name="CORR_STREET" class="java.lang.String"/>
+	<field name="CORR_CITY" class="java.lang.String"/>
+	<field name="CORR_STATE_ID" class="java.math.BigDecimal"/>
+	<field name="CORR_COUNTRY_ID" class="java.math.BigDecimal"/>
+	<field name="CORR_PINCODE" class="java.lang.String"/>
+	<field name="CORR_PHONE" class="java.lang.String"/>
+	<field name="NEXTKIN_NAME" class="java.lang.String"/>
+	<field name="NEXTKIN_RELATION_ID" class="java.math.BigDecimal"/>
+	<field name="EMPLOYEE_ID" class="java.math.BigDecimal"/>
+	<field name="EMPLOYEE_STATUS" class="java.lang.String"/>
+	<field name="EMPLOYEE_RELATION_ID" class="java.math.BigDecimal"/>
+	<field name="REGISTRATION_FEE" class="java.lang.Double"/>
+	<field name="CARDHOLDER_NAME" class="java.lang.String"/>
+	<field name="CRAD_NO" class="java.math.BigDecimal"/>
+	<field name="CASH_RECEIPT_NO" class="java.math.BigDecimal"/>
+	<field name="GENERATED_BY" class="java.lang.String"/>
+	<field name="GENERATED_DATE" class="java.sql.Timestamp"/>
+	<field name="MOTHERS_MEDIAN" class="java.lang.String"/>
+	<field name="IS_KIN_ADDRESS" class="java.math.BigDecimal"/>
+	<field name="IS_TEMPORARY_ADDRESS" class="java.math.BigDecimal"/>
+	<field name="IS_PERMANENT_ADDRESS" class="java.math.BigDecimal"/>
+	<field name="PATIENT_IMAGE_PATH" class="java.lang.String"/>
+	<field name="APPROVAL_NO" class="java.math.BigDecimal"/>
+	<field name="EDIT_FLAG" class="java.math.BigDecimal"/>
+	<field name="EDITING_BY" class="java.lang.String"/>
+	<field name="BELOW_POVERTY_LINE" class="java.lang.String"/>
+	<field name="AADHAR_CARD" class="java.lang.String"/>
+	<field name="GENERATED_TIME" class="oracle.sql.TIMESTAMP"/>
+	<field name="PATIENT_CATEGORY_DESC" class="java.lang.String"/>
+	<field name="EMERGENCY_NO" class="java.lang.String"/>
+	<field name="EMERGENCY_REL_DESC" class="java.lang.String"/>
+	<field name="SEC_CONTACT_NO" class="java.lang.String"/>
+	<field name="OCCUPATION_DESC" class="java.lang.String"/>
+	<field name="INSURANCE_COMPANY_ID" class="java.math.BigDecimal"/>
+	<field name="AMBULANCE_DETAILS" class="java.lang.String"/>
+	<field name="ESTIMATED_AGE" class="java.lang.String"/>
+	<field name="OTHER_AMBULANCE_DESC" class="java.lang.String"/>
+	<field name="UPDATED_BY" class="java.lang.String"/>
+	<field name="UPDATED_DATE" class="java.sql.Timestamp"/>
+	<field name="AUTHENTICATED_BY" class="java.lang.String"/>
+	<field name="DUE_FLAG" class="java.lang.String"/>
+	<field name="START_TIME" class="oracle.sql.TIMESTAMP"/>
+	<field name="PAYMENT_MODE_ID" class="java.math.BigDecimal"/>
+	<field name="TEMP_PATIENT_ID" class="java.lang.String"/>
+	<field name="BARCODE" class="oracle.sql.BLOB"/>
+	<field name="QRCODE" class="oracle.sql.BLOB"/>
+	<field name="PHOTO_ID_CARD" class="oracle.sql.BLOB"/>
+	<field name="PATIENT_SOURCE_ID" class="java.math.BigDecimal"/>
+	<field name="ER_ACCOMPANY_ID" class="java.math.BigDecimal"/>
+	<field name="RELATION_ID" class="java.math.BigDecimal"/>
+	<field name="PATIENT_SOURCE_NAME" class="java.lang.String"/>
+	<field name="PATIENT_SOURCE_EMAIL" class="java.lang.String"/>
+	<field name="PATIENT_SOURCE_CONTACTNO" class="java.lang.String"/>
+	<field name="CORR_DISTRICT_ID" class="java.math.BigDecimal"/>
+	<field name="PER_DISTRICT_ID" class="java.math.BigDecimal"/>
+	<field name="PATIENT_SOURCE_ADDRESS" class="java.lang.String"/>
+	<field name="BANK_NAME" class="java.lang.String"/>
+	<field name="CARD_TYPE" class="java.lang.String"/>
+	<field name="CARD_ID" class="java.math.BigDecimal"/>
+	<field name="EXPIRY_DATE" class="java.lang.String"/>
+	<field name="INTER_PAT_CATEGORY_ID" class="java.math.BigDecimal"/>
+	<field name="INVOICE_NO" class="java.lang.String"/>
+	<field name="PAYMENT_NO" class="java.lang.String"/>
+	<field name="CLEARANCE_NO" class="java.lang.String"/>
+	<field name="CHOSEN_FOR" class="java.lang.String"/>
+	<field name="IP_ADDRESS" class="java.lang.String"/>
+	<field name="INVOICE_REF_NO" class="java.lang.String"/>
+	<field name="PAYMENT_REF_NO" class="java.lang.String"/>
+	<field name="PATIENT_REF_NO" class="java.lang.String"/>
+	<field name="MULTI_MODE_PAYMENT_ID" class="java.math.BigDecimal"/>
+	<field name="RECEIPT_ID" class="java.lang.String"/>
+	<field name="BANK_ID" class="java.math.BigDecimal"/>
+	<field name="CARD_HOLDER_NAME" class="java.lang.String"/>
+	<field name="CARD_NO" class="java.lang.String"/>
+	<field name="PAYMENT_MODE_DESC" class="java.lang.String"/>
+	<field name="PAYMENT_MODE_CODE" class="java.lang.String"/>
+	<field name="GL_ACCOUNT_SP_ID" class="java.math.BigDecimal"/>
+	<field name="EPISODE_ID" class="java.lang.String"/>
+	<field name="CLINICAL_RECORD_ID" class="java.lang.String"/>
+	<field name="LOCATION_ID" class="java.math.BigDecimal"/>
+	<field name="STORE_ID" class="java.math.BigDecimal"/>
+	<field name="CUSTOMER_TYPE" class="java.lang.String"/>
+	<field name="PRESCRIBED_BY" class="java.lang.String"/>
+	<field name="TOTAL_AMOUNT" class="java.math.BigDecimal"/>
+	<field name="DISCOUNT_AMOUNT" class="java.math.BigDecimal"/>
+	<field name="DISCOUNT_PER" class="java.math.BigDecimal"/>
+	<field name="VAT_AMOUNT" class="java.math.BigDecimal"/>
+	<field name="RECEIVING_AMOUNT" class="java.math.BigDecimal"/>
+	<field name="NET_AMOUNT" class="java.math.BigDecimal"/>
+	<field name="DISC_AUTHORIZED_BY" class="java.lang.String"/>
+	<field name="CANCEL_FLAG" class="java.lang.String"/>
+	<field name="STOCK_REDUCTION_REF_NO" class="java.lang.String"/>
+	<field name="STOCK_REDUCTION_NO" class="java.lang.String"/>
+	<field name="MATERIAL_DESC" class="java.lang.String"/>
+	<field name="FLAG_MAT_DEL_CLIENT_LEVEL" class="java.lang.String"/>
+	<field name="MATERIAL_GROUP_SP_ID" class="java.lang.String"/>
+	<field name="PRODUCT_HIERARCHY" class="java.lang.String"/>
+	<field name="BASIC_MATERIAL_DESC" class="java.lang.String"/>
+	<field name="HIGHLY_RISKY_DRUGS" class="java.lang.String"/>
+	<field name="RESTRICTED_ANTIBIOTICS" class="java.lang.String"/>
+	<field name="LASL_DRUG" class="java.lang.String"/>
+	<field name="NARCOTICS_DRUGS" class="java.lang.String"/>
+	<field name="METHODOLOGY_SP_ID" class="java.lang.String"/>
+	<field name="SPECIMEN_SP_ID" class="java.lang.String"/>
+	<field name="LABORATORY_SP_ID" class="java.lang.String"/>
+	<field name="MATERIAL_TYPE_SP_ID" class="java.lang.String"/>
+	<field name="MTPOS_MARA" class="java.lang.String"/>
+	<field name="BILL_HEADS_CODE" class="java.lang.String"/>
+	<field name="UOM_SP_CODE" class="java.lang.String"/>
+	<field name="MATERIAL_PACK_GROUP_SP_CODE" class="java.lang.String"/>
+	<field name="FORM_OF_DOSAGE_SP_ID" class="java.lang.String"/>
+	<field name="CARDIAC_IN" class="java.lang.String"/>
+	<field name="DEPT_ID" class="java.math.BigDecimal"/>
+	<field name="DELETE_FLAG" class="java.lang.String"/>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<detail>
+		<band height="20" splitType="Stretch">
+			<textField>
+				<reportElement uuid="2679c41d-47ed-4a58-bc15-32ae0168409e" stretchType="RelativeToTallestObject" isPrintRepeatedValues="false" x="2" y="0" width="100" height="20" isRemoveLineWhenBlank="true"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{PAYMENT_MODE_DESC}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+</jasperReport>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.MedicalCertificateTbl" table="medical_certificate_tbl" lazy="false">
+         <id name="mcId" type="java.lang.Integer">
+            <column name="mc_id"  />
+            <generator class="increment"/>
+        </id>
+        <property name="stdName" type="java.lang.String">
+                <column name="std_name" />
+            </property>
+             <property name="rel" type="java.lang.String">
+                <column name="rel" />
+            </property>
+             <property name="relName" type="java.lang.String">
+                <column name="rel_name" />
+            </property>
+        <property name="dob" type="java.util.Date">
+                <column name="dob" />
+            </property>
+             <property name="idMark" type="java.lang.String">
+                <column name="id_mark" />
+            </property>
+             <property name="reMark1" type="java.lang.String">
+                <column name="re_mark1" />
+            </property>
+             <property name="reMark2" type="java.lang.String">
+                <column name="re_mark2" />
+            </property>
+             <property name="reMark3" type="java.lang.String">
+                <column name="re_mark3" />
+            </property>
+             <property name="reMark4" type="java.lang.String">
+                <column name="re_mark4" />
+            </property>
+             <property name="bloodGroup" type="java.lang.String">
+                <column name="blood_group" />
+            </property>
+            <property name="generatedBy" type="java.lang.String">
+			<column name="GENERATED_BY"  />
+		</property>
+		<property name="generatedDate" type="java.util.Date">
+			<column name="GENERATED_DATE"  />
+		</property>
+		<property name="generatedTime" type="java.util.Date">
+			<column name="GENERATED_TIME"  />
+		</property>
+		<many-to-one name="masterLocationTbl" class="com.cgsl.neura.bean.MasterLocationTbl" fetch="select">
+            <column name="location_id" />
+        </many-to-one>
+           
+             	  
+  </class>
+</hibernate-mapping>

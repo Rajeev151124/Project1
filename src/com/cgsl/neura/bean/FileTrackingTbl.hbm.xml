@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+	<class name="com.cgsl.neura.bean.FileTrackingTbl" table="file_tracking_tbl" lazy="false">
+         <id name="fileTrackingId" type="java.lang.Integer" column="file_tracking_id">
+            <generator class="sequence">
+           		 <param name="sequence">seq_File_tracking_tbl</param>
+            </generator>
+        </id>
+        <many-to-one name="patientDetailsTbl" class="com.cgsl.neura.bean.PatientDetailsTbl" fetch="select">
+            <column name="patient_id" />
+        </many-to-one>
+        <many-to-one name="masterFileLocationTblFromLocation" class="com.cgsl.neura.bean.MasterFileLocationTbl" fetch="select">
+            <column name="from_file_location_id" />
+        </many-to-one>
+          <many-to-one name="masterFileLocationTblToLocation" class="com.cgsl.neura.bean.MasterFileLocationTbl" fetch="select">
+            <column name="to_file_location_id" />
+        </many-to-one>
+        <many-to-one name="masterDepartmentTbl" class="com.cgsl.neura.bean.MasterDepartmentTbl" fetch="select">
+            <column name="dept_id" />
+        </many-to-one>
+        <many-to-one name="empDetailsTbl" class="com.cgsl.neura.bean.EmpDetailsTbl" fetch="select">
+            <column name="doctor_id" />
+        </many-to-one>
+        
+        
+         <property name="status" type="java.lang.String">
+            <column name="status" length="30" />
+        </property>
+         <property name="reason" type="java.lang.String">
+            <column name="reason" length="100" />
+        </property>
+          <property name="fromGeneratedBy" type="java.lang.String">
+            <column name="from_gen_by" length="400" />
+        </property>
+        <property name="toGeneratedBy" type="java.lang.String">
+            <column name="to_gen_by" length="400" />
+        </property>
+        <property name="fromGeneratedDate" type="java.util.Date">
+            <column name="from_gen_date" length="10" />
+        </property>
+        <property name="fromGeneratedTime" type="java.util.Date">
+            <column name="from_gen_time" length="25" />
+        </property>
+        <property name="toGeneratedDate" type="java.util.Date">
+            <column name="to_gen_date" length="25" />
+        </property>
+          <property name="toGeneratedTime" type="java.util.Date">
+            <column name="to_gen_time" length="25" />
+        </property>
+         <property name="cancelledBy" type="java.lang.String">
+            <column name="cancelled_by" length="400" />
+        </property>
+         <property name="cancelledRemarks" type="java.lang.String">
+            <column name="cancelled_remarks" length="100" />
+        </property>
+         <property name="cancelledTime" type="java.util.Date">
+            <column name="cancelled_time" length="25" />
+        </property>
+        <property name="cancelledDate" type="java.util.Date">
+            <column name="cancelled_date" length="25" />
+        </property>
+        <property name="acceptedBy" type="java.lang.String">
+            <column name="accepted_by" length="400" />
+        </property>
+        <property name="acceptedDate" type="java.util.Date">
+            <column name="accepted_date" length="25" />
+        </property>
+        <property name="acceptedTime" type="java.util.Date">
+            <column name="accepted_time" length="25" />
+        </property>
+     </class>
+</hibernate-mapping>

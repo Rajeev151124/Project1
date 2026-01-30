@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.OrganPatientChildBirthDtlsTbl" table="Organ_Patient_Child_Birth_dtls_Tbl" lazy="false">
+        <id name="organId" type="java.lang.Integer" column="organ_id">
+             <generator class="sequence">
+           		 <param name="sequence">organ_patient_child_birth_dtls_seq</param>
+            </generator>            
+        </id>
+         <many-to-one name="patientDetailsTbl" class="com.cgsl.neura.bean.PatientDetailsTbl" fetch="select">
+            <column name="patient_id" />
+        </many-to-one>
+         <many-to-one name="episodeDetailsTbl" class="com.cgsl.neura.bean.EpisodeDetailsTbl" fetch="select">
+            <column name="episode_id" />
+        </many-to-one>
+        <property name="dcId" type="java.lang.String">
+            <column name="dc_id" length="4000" />
+        </property>
+        <property name="monthYear" type="java.lang.Integer">
+            <column name="month_year" length="40" />
+        </property>
+        <property name="methodOfDelivery" type="java.lang.String">
+            <column name="method_of_delivery" length="4000" />
+        </property>
+        <property name="babyGender" type="java.lang.String">
+            <column name="baby_gender" length="4000" />
+        </property>
+        <property name="isDischargePrint" type="java.lang.String">
+            <column name="is_discharge_print" length="4000" />
+        </property>
+        <property name="generatedDate" type="java.util.Date">
+            <column name="generated_date" precision="10" />
+        </property>      
+        <property name="generatedTime" type="java.util.Date">
+            <column name="generated_time" length="10" />
+        </property>
+         <property name="generatedBy" type="java.lang.String">
+            <column name="generated_by" length="4000" />
+        </property>
+         
+        
+    </class>
+</hibernate-mapping>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.UploadCalibrationReportTbl" table="upload_calib_report_tbl" lazy="false">
+        <id name="calibrationReportId" type="java.lang.Integer">
+            <column name="calib_report_id" />
+            <generator class="increment" />
+        </id>
+        <property name="calibrationReportImage" type="binary">
+            <column name="calib_report_image" />
+        </property>
+        <property name="imageName" type="java.lang.String">
+            <column name="image_name" />
+        </property>
+         <property name="generatedBy" type="java.lang.String">
+            <column name="generated_by" length="4000" />
+        </property>
+        <property name="generatedDate" type="java.util.Date">
+            <column name="generated_date" length="10" />
+        </property>
+        <property name="generatedTime" type="java.util.Date">
+            <column name="generated_time" length="19" />
+        </property>		
+    </class>
+</hibernate-mapping>

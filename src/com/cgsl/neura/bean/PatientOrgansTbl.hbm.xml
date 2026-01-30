@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.PatientOrgansTbl" table="patient_organs_tbl" lazy="false">
+        <id name="patientOrganId" type="java.lang.Integer" column="patient_organ_id">
+             <generator class="sequence">
+           		 <param name="sequence">patient_organs_seq</param>
+            </generator>            
+        </id>
+         <many-to-one name="patientDetailsTbl" class="com.cgsl.neura.bean.PatientDetailsTbl" fetch="select">
+            <column name="patient_id" />
+        </many-to-one>  
+         <many-to-one name="patientInitialAssesmentTbl" class="com.cgsl.neura.bean.PatientInitialAssesmentTbl" fetch="select">
+            <column name="patient_assessment_id" />
+        </many-to-one> 
+        <many-to-one name="masterOrganTbl" class="com.cgsl.neura.bean.MasterOrganTbl" fetch="select">
+            <column name="organ_id" />
+        </many-to-one>         
+        <property name="organFlag" type="java.lang.Integer">
+            <column name="organ_flag"  />
+        </property>
+        <property name="organRemarks" type="java.lang.String">
+            <column name="organ_remarks" />
+        </property>          
+        <property name="generatedTime" type="java.util.Date">
+            <column name="generated_time"  />
+        </property>
+         <property name="generatedBy" type="java.lang.String">
+            <column name="generated_by"  />
+        </property>
+        <property name="updatedBy" type="java.lang.String">
+            <column name="updated_by" />
+        </property>
+         <property name="updatedTime" type="java.util.Date">
+            <column name="updated_time" />
+        </property> 
+         <property name="bonesOfTbl" type="java.lang.Integer">
+            <column name="bones_of_tbl"  />
+        </property>
+        <property name="bonesOfRemarks" type="java.lang.String">
+            <column name="bones_of_remarks" />
+        </property> 
+         <property name="regionalLymphosalTbl" type="java.lang.Integer">
+            <column name="regional_lymphosal_tbl"  />
+        </property>
+        <property name="regionalLymphosalRemarks" type="java.lang.String">
+            <column name="regional_lymphosal_remarks" />
+        </property> 
+         <property name="leftBreastTbl" type="java.lang.Integer">
+            <column name="left_breast_tbl"  />
+        </property>
+        <property name="leftBreastRemarks" type="java.lang.String">
+            <column name="left_breast_remarks" />
+        </property> 
+         <property name="rightBreastTbl" type="java.lang.Integer">
+            <column name="right_breast_tbl"  />
+        </property>
+        <property name="rightBreastRemarks" type="java.lang.String">
+            <column name="right_breast_remarks" />
+        </property> 
+         <property name="menstraualStatus" type="java.lang.Integer">
+            <column name="menstraual_status"  />
+        </property>
+        <property name="perAbdomenSpecificExamTbl" type="java.lang.Integer">
+            <column name="per_abdomen_specific_exam_tbl" />
+        </property> 
+         <property name="perAbdomenSpecificExamRemarks" type="java.lang.String">
+            <column name="per_abdomen_specific_exam_remarks"  />
+        </property>
+        <property name="perRectalSpecificExamTbl" type="java.lang.Integer">
+            <column name="per_rectal_specific_exam_tbl" />
+        </property>
+        <property name="perRectalSpecificExamRemarks" type="java.lang.String">
+            <column name="per_rectal_specific_exam_remarks" />
+        </property> 
+         <property name="perAbdomenExterGentaliaExamTbl" type="java.lang.Integer">
+            <column name="per_abdomen_exter_gentalia_exam_tbl"  />
+        </property>
+        <property name="perAbdomenExterGentaliaExamRemarks" type="java.lang.String">
+            <column name="per_abdomen_exter_gentalia_exam_remarks" />
+        </property> 
+         <property name="perRectalExamTbl" type="java.lang.Integer">
+            <column name="per_rectal_exam_tbl"  />
+        </property>
+        <property name="perRectalExamRemarks" type="java.lang.String">
+            <column name="per_rectal_exam_remarks" />
+        </property> 
+         <property name="perVaginalExamTbl" type="java.lang.Integer">
+            <column name="per_vaginal_exam_tbl"  />
+        </property>
+        <property name="perVaginalExamRemarks" type="java.lang.String">
+            <column name="per_vaginal_exam_remarks" />
+        </property> 
+         <property name="abdominalExamTbl" type="java.lang.Integer">
+            <column name="abdominal_exam_tbl"  />
+        </property>
+        <property name="abdominalExamRemarks" type="java.lang.String">
+            <column name="abdominal_exam_remarks" />
+        </property> 
+         <property name="headneckExamTbl" type="java.lang.Integer">
+            <column name="headneck_exam_tbl"  />
+        </property>
+        <property name="headneckExamRemarks" type="java.lang.String">
+            <column name="headneck_exam_remarks" />
+        </property> 
+         <property name="neurologicalExamTbl" type="java.lang.Integer">
+            <column name="neurological_exam_tbl"  />
+        </property>
+        <property name="neurologicalExamRemarks" type="java.lang.String">
+            <column name="neurological_exam_remarks" />
+        </property> 
+         <property name="thoracicExamTbl" type="java.lang.Integer">
+            <column name="thoracic_exam_tbl"  />
+        </property>
+        <property name="thoracicExamRemarks" type="java.lang.String">
+            <column name="thoracic_exam_remarks" />
+        </property> 
+         <property name="metasisTbl" type="java.lang.Integer">
+            <column name="metasis_tbl"  />
+        </property>
+        <property name="metasisRemarks" type="java.lang.String">
+            <column name="metasis_remarks" />
+        </property> 
+        <property name="GenitalExamTbl" type="java.lang.Integer">
+            <column name="genital_exam_tbl"  />
+        </property>
+        <property name="GenitalExamTblRemarks" type="java.lang.String">
+            <column name="genital_exam_tbl_remarks" />
+        </property> 
+        <property name="lifeStyleTbl" type="java.lang.Integer">
+            <column name="life_style_tbl"  />
+        </property>
+        <property name="SystemicExamTbl" type="java.lang.Integer">
+            <column name="systemic_examination"  />
+        </property>
+        <property name="SystemicExamTblRemarks" type="java.lang.String">
+            <column name="systemic_remarks" />
+        </property> 
+    </class>
+</hibernate-mapping>

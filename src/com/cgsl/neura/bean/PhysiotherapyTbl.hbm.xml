@@ -1,0 +1,333 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.PhysiotherapyTbl" table="physiotherapy_tbl" lazy="false">
+	    	 <id name="physioId" type="java.lang.Integer" column="physio_id">
+	            <generator class="sequence">
+	           		 <param name="sequence">PHYSIOTHERAPY_TBL_SEQ</param>
+	            </generator>
+	        </id>
+	        <many-to-one name="episodeDetailsTbl" class="com.cgsl.neura.bean.EpisodeDetailsTbl" fetch="select">
+	            <column name="episode_id" />
+	        </many-to-one>
+	        <many-to-one name="patientDetailsTbl" class="com.cgsl.neura.bean.PatientDetailsTbl" fetch="select">
+	            <column name="patient_id" />
+	        </many-to-one>
+	            <property name="signOff" type="java.lang.String">
+                <column name="sign_off" />
+            </property>
+            <property name="rankinScaleDrop" type="java.lang.String">
+                <column name="rankin_scale_drop"  />
+            </property>
+            <property name="feeding" type="java.lang.String">
+                <column name="feeding" />
+            </property>
+            <property name="bathing" type="java.lang.String">
+                <column name="bathing"  />
+            </property>
+            <property name="grooming" type="java.lang.String">
+                <column name="grooming"  />
+            </property>
+            <property name="dressing" type="java.lang.String">
+                <column name="dressing"  />
+            </property>
+            <property name="bowels" type="java.lang.String">
+                <column name="bowels"  />
+            </property>
+            <property name="bladder" type="java.lang.String">
+                <column name="bladder"  />
+            </property>
+            <property name="toiletUse" type="java.lang.String">
+                <column name="toilet_use"  />
+            </property>
+            <property name="transfers" type="java.lang.String">
+                <column name="transfers"  />
+            </property>
+            <property name="mobility" type="java.lang.String">
+                <column name="mobility"  />
+            </property>
+            <property name="stairs" type="java.lang.String">
+                <column name="stairs"  />
+            </property>
+            <property name="consciousness" type="java.lang.String">
+                <column name="consciousness"  />
+            </property>
+            <property name="patientAge" type="java.lang.String">
+                <column name="patient_age"  />
+            </property>
+            <property name="patientEyes" type="java.lang.String">
+                <column name="patient_eyes"  />
+            </property>
+            <property name="gaze" type="java.lang.String">
+                <column name="gaze"  />
+            </property>
+            <property name="visualField" type="java.lang.String">
+                <column name="visual_field"  />
+            </property>
+            <property name="facialParesis" type="java.lang.String">
+                <column name="facial_paresis"  />
+            </property>
+            <property name="rightArm" type="java.lang.String">
+                <column name="right_arm"  />
+            </property>
+            <property name="lefttArm" type="java.lang.String">
+                <column name="leftt_arm"  />
+            </property>
+            <property name="rightLeg" type="java.lang.String">
+                <column name="right_leg"  />
+            </property>
+            <property name="leftLeg" type="java.lang.String">
+                <column name="left_leg"  />
+            </property>
+            <property name="limbAtaxia" type="java.lang.String">
+                <column name="limb_ataxia"  />
+            </property>
+            <property name="pinprick" type="java.lang.String">
+                <column name="pinprick"  />
+            </property>
+            <property name="language" type="java.lang.String">
+                <column name="language"  />
+            </property>
+            <property name="dysarthria" type="java.lang.String">
+                <column name="dysarthria"  />
+            </property>
+            <property name="inattention" type="java.lang.String">
+                <column name="inattention"  />
+            </property>
+            <property name="impairment" type="java.lang.String">
+                <column name="impairment"  />
+            </property>
+            <property name="disorder" type="java.lang.String">
+                <column name="disorder"  />
+            </property>
+            <property name="depression" type="java.lang.String">
+                <column name="depression"  />
+            </property>
+            <property name="motivation" type="java.lang.String">
+                <column name="motivation"  />
+            </property>
+            <property name="speech" type="java.lang.String">
+                <column name="speech"  />
+            </property>
+            <property name="salivation" type="java.lang.String">
+                <column name="salivation"  />
+            </property>
+            <property name="swallowing" type="java.lang.String">
+                <column name="swallowing"  />
+            </property>
+            <property name="handwriting" type="java.lang.String">
+                <column name="handwriting"  />
+            </property>
+            <property name="utensils" type="java.lang.String">
+                <column name="utensils"  />
+            </property>
+            <property name="updrsDressing" type="java.lang.String">
+                <column name="updrs_dressing"  />
+            </property>
+            <property name="hygiene" type="java.lang.String">
+                <column name="hygiene"  />
+            </property>
+            <property name="bedClothes" type="java.lang.String">
+                <column name="bed_clothes"  />
+            </property>
+            <property name="falling" type="java.lang.String">
+                <column name="falling"  />
+            </property>
+            <property name="freezing" type="java.lang.String">
+                <column name="freezing"  />
+            </property>
+            <property name="walking" type="java.lang.String">
+                <column name="walking"  />
+            </property>
+            <property name="tremor" type="java.lang.String">
+                <column name="tremor"  />
+            </property>
+            <property name="parkinsonism" type="java.lang.String">
+                <column name="parkinsonism"  />
+            </property>
+            <property name="motorSpeech" type="java.lang.String">
+                <column name="motor_speech"  />
+            </property>
+            <property name="motorExpression" type="java.lang.String">
+                <column name="motor_expression"  />
+            </property>
+            <property name="motorTremor" type="java.lang.String">
+                <column name="motor_tremor"  />
+            </property>
+            <property name="motorHands" type="java.lang.String">
+                <column name="motor_hands"  />
+            </property>
+            <property name="motorRigidity" type="java.lang.String">
+                <column name="motor_rigidity"  />
+            </property>
+            <property name="motorFinger" type="java.lang.String">
+                <column name="motor_finger"  />
+            </property>
+            <property name="motorMovements" type="java.lang.String">
+                <column name="motor_movements"  />
+            </property>
+            <property name="motorRapid" type="java.lang.String">
+                <column name="motor_rapid"  />
+            </property>
+            <property name="motorLeg" type="java.lang.String">
+                <column name="motor_leg"  />
+            </property>
+            <property name="motorChair" type="java.lang.String">
+                <column name="motor_chair"  />
+            </property>
+            <property name="motorPosture" type="java.lang.String">
+                <column name="motor_posture"  />
+            </property>
+            <property name="motorGait" type="java.lang.String">
+                <column name="motor_gait"  />
+            </property>
+            <property name="motorStability" type="java.lang.String">
+                <column name="motor_stability"  />
+            </property>
+            <property name="motorHypokinesia" type="java.lang.String">
+                <column name="motor_hypokinesia"  />
+            </property>
+            <property name="dyskinesiasDuration" type="java.lang.String">
+                <column name="dyskinesias_duration"  />
+            </property>
+            <property name="dyskinesiasDisability" type="java.lang.String">
+                <column name="dyskinesias_disability"  />
+            </property>
+            <property name="dyskinesiasPainful" type="java.lang.String">
+                <column name="dyskinesias_painful"  />
+            </property>
+            <property name="dyskinesiasDystonia" type="java.lang.String">
+                <column name="dyskinesias_dystonia"  />
+            </property>
+            <property name="periodsPredictable" type="java.lang.String">
+                <column name="periods_predictable"  />
+            </property>
+            <property name="periodsUnpredictable" type="java.lang.String">
+                <column name="periods_unpredictable"  />
+            </property>
+            <property name="periodsComeonSudden" type="java.lang.String">
+                <column name="periods_comeon_sudden"  />
+            </property>
+            <property name="patientWalking" type="java.lang.String">
+                <column name="patient_walking"  />
+            </property>
+            <property name="anorexia" type="java.lang.String">
+                <column name="anorexia"  />
+            </property>
+            <property name="insomnia" type="java.lang.String">
+                <column name="insomnia"  />
+            </property>
+            <property name="orthostasis" type="java.lang.String">
+                <column name="orthostasis"  />
+            </property>
+            <property name="hoehnAndYahrstaging" type="java.lang.String">
+                <column name="hoehn_and_yahrstaging"  />
+            </property>
+            
+            
+            <property name="saraGait" type="java.lang.String">
+                <column name="sara_gait"  />
+            </property>
+            <property name="saraStance" type="java.lang.String">
+                <column name="sara_stance"  />
+            </property>
+            <property name="saraSitting" type="java.lang.String">
+                <column name="sara_sitting"  />
+            </property>
+            <property name="saraSpeechDisturbance" type="java.lang.String">
+                <column name="sara_speech_disturbance"  />
+            </property>
+            <property name="saraFingerChase" type="java.lang.String">
+                <column name="sara_finger_chase"  />
+            </property>
+            <property name="saraNoseFinger" type="java.lang.String">
+                <column name="sara_nose_finger"  />
+            </property>
+             <property name="saraHandMovements" type="java.lang.String">
+                <column name="sara_hand_movements"  />
+            </property>
+            <property name="saraHeelShin" type="java.lang.String">
+                <column name="sara_heelshin"  />
+            </property>
+             <property name="saraGainTotal" type="java.lang.String">
+                <column name="sara_gain_total"  />
+            </property>
+            <property name="rankinTotal" type="java.lang.String">
+                <column name="rankin_total"  />
+            </property>
+            <property name="barthelIndexTotal" type="java.lang.String">
+                <column name="barthel_index_total"  />
+            </property>
+            <property name="nihStrokeScaleTotal" type="java.lang.String">
+                <column name="nih_stroke_scale_total"  />
+            </property>
+            <property name="updrsMoodTotal" type="java.lang.String">
+                <column name="updrs_mood_total"  />
+            </property>
+            <property name="updrsDailylivingTotal" type="java.lang.String">
+                <column name="updrs_dailyliving_total"  />
+            </property>
+            <property name="updrsMotorexamTotal" type="java.lang.String">
+                <column name="updrs_motorexam_total"  />
+            </property>
+            <property name="updrsDyskinesiasTotal" type="java.lang.String">
+                <column name="updrs_dyskinesias_total"  />
+            </property>
+            <property name="updrsClinicalTotal" type="java.lang.String">
+                <column name="updrs_clinical_total"  />
+            </property>
+            <property name="updrsOtherclinicalTotal" type="java.lang.String">
+                <column name="updrs_otherclinical_total"  />
+            </property>
+            <property name="updrsHoehnandyahrTotal" type="java.lang.String">
+                <column name="updrs_hoehnandyahr_total"  />
+            </property>
+            <property name="generatedDate" type="java.util.Date">
+                <column name="generated_date" />
+            </property>
+            <property name="generatedBy" type="java.lang.String">
+                <column name="generated_by"  />
+            </property>
+            <property name="gradeOneCheck" type="java.lang.String">
+                <column name="is_grade_one"  />
+            </property>
+             <property name="gradeTwoCheck" type="java.lang.String">
+                <column name="is_grade_two"  />
+            </property>
+             <property name="gradeThreeCheck" type="java.lang.String">
+                <column name="is_grade_three"  />
+            </property>
+             <property name="gradeFourCheck" type="java.lang.String">
+                <column name="is_grade_four"  />
+            </property>
+             <property name="gradeFiveCheck" type="java.lang.String">
+                <column name="is_grade_five"  />
+            </property>
+             <property name="gradeSixCheck" type="java.lang.String">
+                <column name="is_grade_six"  />
+            </property>
+             <property name="rankinScaleCheck" type="java.lang.String">
+                <column name="rankin_scale_check"  />
+            </property>
+             <property name="barthelIndexCheck" type="java.lang.String">
+                <column name="barthel_index_check"  />
+            </property>
+             <property name="nihStrokeCheck" type="java.lang.String">
+                <column name="nih_stroke_check"  />
+            </property>
+             <property name="brackmannCheck" type="java.lang.String">
+                <column name="brackmann_check"  />
+            </property>
+             <property name="saraGaitCheck" type="java.lang.String">
+                <column name="sara_gait_check"  />
+            </property>
+             <property name="updrsMoodCheck" type="java.lang.String">
+                <column name="updrs_mood_check"  />
+            </property>
+            
+            
+            
+            
+    </class>
+</hibernate-mapping>

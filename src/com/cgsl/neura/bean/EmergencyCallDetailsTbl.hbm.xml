@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.EmergencyCallDetailsTbl" table="emergency_call_details_tbl" lazy="false">
+         <id name="ecdId" type="java.lang.Integer">
+            <column name="ecd_id" length="15" />
+            <generator class="increment"/>
+        </id>
+        <property name="callRecvDate" type="java.util.Date">
+                <column name="call_recv_date" length="40"/>
+            </property>
+        <property name="callRecvTime" type="java.util.Date">
+                <column name="call_recv_time" length="40"/>
+            </property>
+        <property name="location" type="java.lang.String">
+                <column name="location" length="20"/>
+            </property>
+        <property name="patId" type="java.lang.String">
+                <column name="pat_id" length="20"/>
+            </property>
+        <property name="patName" type="java.lang.String">
+                <column name="pat_name" length="20"/>
+            </property>
+        <property name="mobileNo" type="java.lang.String">
+                <column name="mobile_no" length="20"/>
+            </property>
+             <property name="locationId" type="java.lang.Integer">
+            <column name="LOCATION_ID" length="100"/>
+            </property>
+        <property name="emrgncyType" type="java.lang.String">
+                <column name="emrgncy_type" length="20"/>
+            </property>
+        <property name="numbCslties" type="java.lang.String">
+                <column name="numb_cslties" length="20"/>
+            </property>
+        <property name="natInjury" type="java.lang.String">
+                <column name="nat_injury" length="20"/>
+            </property>
+             <property name="locSite" type="java.lang.String">
+                <column name="loc_site" length="20"/>
+            </property>
+            <property name="dnStaff" type="java.util.Date">
+			<column name="dn_staff" length="40" />
+		</property>
+		<property name="ambDeprt" type="java.util.Date">
+			<column name="amb_deprt" length="40" />
+		</property>
+		<property name="infoMrpl" type="java.util.Date">
+			<column name="info_mrpl" length="40" />
+		</property>
+		<property name="ambreachSite" type="java.util.Date">
+			<column name="ambreach_site" length="40" />
+		</property>
+		<property name="info" type="java.util.Date">
+			<column name="info" length="40" />
+		</property>
+		<property name="ambreachOhc" type="java.util.Date">
+			<column name="ambreach_ohc" length="40" />
+		</property>
+		<property name="infoFire" type="java.util.Date">
+			<column name="info_fire" length="40" />
+		</property>
+		<property name="safeDept" type="java.util.Date">
+			<column name="safe_dept" length="40" />
+		</property>
+            <property name="infoHosDoc" type="java.lang.String">
+			<column name="info_hos_doc" length="40" />
+		</property>
+            <property name="stableInfo" type="java.lang.String">
+			<column name="stable_info" length="40" />
+		</property>
+            <property name="generatedBy" type="java.lang.String">
+			<column name="generated_by" length="40" />
+		</property>
+		<property name="generatedDate" type="java.util.Date">
+			<column name="generated_date" length="40" />
+		</property>
+		<property name="generatedTime" type="java.util.Date">
+			<column name="generated_time" length="40" />
+		</property>  	  
+  </class>
+</hibernate-mapping>

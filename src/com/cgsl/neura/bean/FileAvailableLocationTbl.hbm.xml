@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+	<class name="com.cgsl.neura.bean.FileAvailableLocationTbl" table="file_available_location_tbl" lazy="false">
+         <id name="fileAvailableId" type="java.lang.Integer" column="file_available_id">
+            <generator class="sequence">
+           		 <param name="sequence">file_available_location_seq</param>
+            </generator>
+        </id>
+        <many-to-one name="patientDetailsTbl" class="com.cgsl.neura.bean.PatientDetailsTbl" fetch="select">
+            <column name="patient_id" />
+        </many-to-one>
+        <many-to-one name="masterFileLocationTbl" class="com.cgsl.neura.bean.MasterFileLocationTbl" fetch="select">
+            <column name="file_location_id" />
+        </many-to-one>
+        
+        <property name="generatedDate" type="java.util.Date">
+            <column name="generated_data" length="25" />
+        </property>
+        <property name="generatedBy" type="java.lang.String">
+            <column name="generated_by" length="400" />
+        </property>
+        <property name="transferCheck" type="java.lang.String">
+            <column name="transfer_check" length="10" />
+        </property>
+     </class>
+</hibernate-mapping>

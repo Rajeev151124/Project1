@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- 
+-->
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.MasterDepreciationTbl" table="master_depreciation_tbl" lazy="false">
+        <id name="depreciationid" type="java.lang.Integer">
+            <column name="depreciation_id" />
+            <generator class="increment" />
+        </id>
+        <property name="depreciationdesc" type="java.lang.Double">
+            <column name="depreciation_desc" length="1000"/>
+        </property>
+    </class>
+</hibernate-mapping>

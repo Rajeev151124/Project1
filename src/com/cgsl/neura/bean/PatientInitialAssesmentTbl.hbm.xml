@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.PatientInitialAssesmentTbl" table="patient_initial_assessment_tbl" lazy="false">
+        <id name="patientAssessmentId" type="java.lang.Integer" column="patient_assessment_id">
+             <generator class="sequence">
+           		 <param name="sequence">patient_initial_assessment_seq</param>
+            </generator>            
+        </id>
+         <many-to-one name="patientDetailsTbl" class="com.cgsl.neura.bean.PatientDetailsTbl" fetch="select">
+            <column name="patient_id" />
+        </many-to-one>  
+        <many-to-one name="empDetailsTbl" class="com.cgsl.neura.bean.EmpDetailsTbl" fetch="select">
+            <column name="employee_id" />
+        </many-to-one>         
+        <property name="historyFrom" type="java.lang.String">
+            <column name="history_from" length="4000" />
+        </property>
+        <property name="historyRemarks" type="java.lang.String">
+            <column name="history_remarks" length="4000" />
+        </property>
+          <property name="presentingComplaints" type="java.lang.Integer">
+            <column name="presenting_complaints" length="4000" />
+        </property>      
+         <property name="negHistory" type="java.lang.String">
+            <column name="neg_history" length="4000" />
+        </property>
+          <property name="pastHistory" type="java.lang.Integer">
+            <column name="past_history" length="4000" />
+        </property>
+         <property name="hisOfPresentIllnes" type="java.lang.String">
+            <column name="his_of_present_illnes" length="4000" />
+        </property>
+          <property name="diagnosisCancerOutSide" type="java.lang.Integer">
+            <column name="diagnosis_cancer_outside" length="4000" />
+        </property>
+          <property name="treatmentCancerOutSide" type="java.lang.Integer">
+            <column name="treatment_cancer_outside" length="4000" />
+        </property>
+          <property name="familyHistory" type="java.lang.Integer">
+            <column name="family_history" length="4000" />
+        </property>
+        <property name="comorbidConditions" type="java.lang.Integer">
+            <column name="co_morbid_conditions" length="4000" />
+        </property>
+         <property name="lifestylHabits" type="java.lang.Integer">
+            <column name="lifestyl_habits" length="4000" />
+        </property>
+         
+         <property name="menstrualHistory" type="java.lang.Integer">
+            <column name="menstrual_history" length="4000" />
+        </property>
+         <property name="generalExamination" type="java.lang.Integer">
+            <column name="general_examination" length="4000" />
+        </property>
+         <property name="differentialDiagnosis" type="java.lang.Integer">
+            <column name="differential_diagnosis" length="4000" />
+        </property>
+        <many-to-one name="masterOrganTbl" class="com.cgsl.neura.bean.MasterOrganTbl" fetch="select">
+            <column name="organ_id" />
+        </many-to-one> 
+        <property name="diagnosis" type="java.lang.String">
+            <column name="diagnosis" length="4000" />
+        </property>
+        <property name="icdcode" type="java.lang.String">  
+            <column name="icd_code" length="4000" />
+        </property>
+        <property name="tnmStage" type="java.lang.String">   
+            <column name="tnm_stage" length="4000" />
+        </property>
+        <property name="signOff" type="java.lang.Integer">
+            <column name="sign_off" length="4000" />
+        </property>             
+        <property name="generatedTime" type="java.util.Date">
+            <column name="generated_time" length="10" />
+        </property>
+         <property name="generatedBy" type="java.lang.String">
+            <column name="generated_by" length="4000" />
+        </property>
+        <property name="updatedBy" type="java.lang.String">
+            <column name="updated_by" length="4000" />
+        </property>
+         <property name="updatedTime" type="java.util.Date">
+            <column name="updated_time" length="10" />
+        </property>
+         <property name="signOffBy" type="java.lang.String">
+            <column name="sign_off_by" length="4000" />
+        </property>
+         <property name="signOffTime" type="java.util.Date">
+            <column name="sign_off_time" length="10" />
+        </property>
+        
+        <property name="menstrualhistoryremarks" type="java.lang.String">
+            <column name="menstrual_history_remarks" />
+        </property>
+         <property name="obstetrichistoryremarks" type="java.lang.String">
+            <column name="obstetric_history_remarks" />
+        </property>
+        <property name="hisOfDrugAlrg" type="java.lang.Integer">
+            <column name="his_Of_Drug_Alrg" length="4000" />
+        </property> 
+        <property name="hisOfDrugAlrgRemarks" type="java.lang.String">  
+            <column name="his_Of_Drug_Alrg_Remarks" length="4000" />
+        </property>
+        <property name="planOfCare" type="java.lang.String">  
+            <column name="plan_Of_Care" length="4000" />
+        </property>
+        
+    </class>
+</hibernate-mapping>

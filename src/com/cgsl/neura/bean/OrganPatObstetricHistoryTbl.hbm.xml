@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.OrganPatObstetricHistoryTbl" table="organ_pat_obstetric_history_tbl" lazy="false">
+        <id name="patientobstetrichistoryid" type="java.lang.Integer" column="patient_obstetric_history_id">
+             <generator class="sequence">
+           		 <param name="sequence">organ_pat_obstetric_history_seq</param>
+            </generator>            
+        </id>
+         <many-to-one name="patientDetailsTbl" class="com.cgsl.neura.bean.PatientDetailsTbl" fetch="select">
+            <column name="patient_id" />
+        </many-to-one>  
+         <many-to-one name="patientInitialAssesmentTbl" class="com.cgsl.neura.bean.PatientInitialAssesmentTbl" fetch="select">
+            <column name="patient_assessment_id" />
+        </many-to-one>
+        <property name="gravida" type="java.lang.String">
+            <column name="gravida" />
+        </property> 
+         <property name="para" type="java.lang.String">
+            <column name="para" />
+        </property> 
+        <property name="abortions" type="java.lang.Integer">
+            <column name="abortions" />
+        </property> 
+        <property name="children" type="java.lang.Integer">
+            <column name="children" />
+        </property> 
+        <property name="pregnant" type="java.lang.String">
+            <column name="pregnant" />
+        </property> 
+        
+         <property name="lactating" type="java.lang.String">
+            <column name="lactating" />
+        </property> 
+        
+        <property name="ageatfirstdelivery" type="java.lang.Integer">
+            <column name="age_at_first_delivery" />
+        </property> 
+        
+        <property name="ageatlastdelivery" type="java.lang.Integer">
+            <column name="age_at_last_delivery" />
+        </property> 
+        
+          <property name="breastfeeding" type="java.lang.String">
+            <column name="breast_feeding" />
+        </property> 
+         <property name="duration" type="java.lang.Integer">
+            <column name="duration" />
+        </property> 
+          <property name="molarpregnancy" type="java.lang.String">
+            <column name="molar_pregnancy" />
+        </property> 
+        
+        
+        
+        
+        <property name="generatedTime" type="java.util.Date">
+            <column name="generated_time"  />
+        </property>        
+         <property name="generatedBy" type="java.lang.String">
+            <column name="generated_by"  />
+        </property>
+        <property name="updatedBy" type="java.lang.String">
+            <column name="updated_by" />
+        </property>
+         <property name="updatedTime" type="java.util.Date">
+            <column name="updated_time" />
+        </property>    
+         <property name="durationUom" type="java.lang.String">
+            <column name="duration_uom" />
+        </property>       
+    </class>
+</hibernate-mapping>

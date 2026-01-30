@@ -1,0 +1,362 @@
+#tab1{
+	background:#72b1d9;
+	}
+	#tab9{
+	background:#b1d492;
+	}
+	#tab8{
+	background:#f76766;
+	}
+	#tab2{
+	background:#71d1f2;
+	}
+	#tab4{
+	background:#fbb87d;
+	}
+	#tab3{
+	background:#b1d492;
+	}
+	#tab5{
+	background:#9fd4e0;
+	}
+	#tab6{
+	background:#f6b6cc;
+	}
+	#tab7{
+	background:#e3cde3;
+	} #patientBannerTable{
+						color:#000;
+						background:#f3acac;
+					}
+	div#ccStyle, div#hisIllnessStyle {
+		
+		width:99em;
+		height:150px !important;
+		overflow-y: auto;
+		
+	}.openslot1{background-color:#CCEEFF;line-height: 17px;color:#fff; }1.openslot1 a { color:#fff; text-decoration:none;}.openslot a:hover { color:#0000FF;}.patientBanner1 {   background: transparent url(../images/patientbanner_bg_left.png) repeat;   background-color: #e33d1a6b;  width: 97.5%; height: 89px;   float: left;  padding: 1px 8px 25px 10px;} 
+	.codeSnippetContainer {
+		clear: both;
+		width: 280px;
+	}
+	.codeSnippetContainerTabs {
+		height: 23px;
+		position: relative;
+		vertical-align: middle;
+		z-index: 1;
+	}
+	.codeSnippetContainerTab {
+		color: #2A2A2A;
+		float: left;
+		font-family: 'Segoe UI', 'Lucida Grande', Verdana, Arial, Helvetica, sans-serif !important;
+		font-size: 12px;
+		font-style: normal !important;
+		height: 22px;
+		padding: 0 15px;
+		vertical-align: baseline;
+		width: auto;
+	}
+	.codeSnippetContainerTabActive {
+		background: none repeat scroll 0 0 #F8F8F8;
+		border-left: 1px solid #939393;
+		border-right: 1px solid #939393;
+		border-top: 1px solid #939393;
+		color: #707070;
+		float: left;
+		font-family: 'Segoe UI', 'Lucida Grande', Verdana, Arial, Helvetica, sans-serif !important;
+		font-size: 12px;
+		font-style: normal !important;
+		height: 22px;
+		padding: 0 15px;
+		vertical-align: baseline;
+		width: auto;
+	}
+	.codeSnippetContainerTabPhantom {
+		background: none repeat scroll 0 0 #F8F8F8;
+		border-left: 1px solid #939393;
+		border-right: 1px solid #939393;
+		border-top: 1px solid #939393;
+		color: #C2C2C2;
+		float: left;
+		font-family: 'Segoe UI', 'Lucida Grande', Verdana, Arial, Helvetica, sans-serif !important;
+		font-size: 12px;
+		font-style: normal !important;
+		height: 22px;
+		padding: 0 15px;
+		vertical-align: baseline;
+		width: auto;
+	}
+	.codeSnippetContainerTabSingle {
+		background-color: #FFFFFF;
+		color: #707070;
+		float: left;
+		font-family: 'Segoe UI', 'Lucida Grande', Verdana, Arial, Helvetica, sans-serif !important;
+		font-size: 12px;
+		font-style: normal !important;
+		height: 23px;
+		position: relative;
+		vertical-align: baseline;
+		width: auto;
+	}
+	.codeSnippetContainerTabSingle {
+		border-color: #939393 #939393 #FFFFFF;
+		border-style: solid;
+		border-top-left-radius: 4px;
+		border-top-right-radius: 4px;
+		border-width: 1px;
+	}
+	.codeSnippetContainerTabSingle a {
+		display: inline-block;
+		padding: 0 8px;
+	}
+	.codeSnippetContainerTab a, .codeSnippetContainerTab a:link, .codeSnippetContainerTab a:visited, .codeSnippetContainerTab a:active {
+		color: #000000;
+		font-weight: bold;
+		position: relative;
+		text-decoration: none;
+		top: 2px;
+	}
+	.codeSnippetContainerTabActive a, .codeSnippetContainerTabActive a:link, .codeSnippetContainerTabActive a:visited, .codeSnippetContainerTabActive a:active {
+		color: #707070;
+		position: relative;
+		text-decoration: none;
+		top: 2px;
+	}
+	.codeSnippetContainerTabPhantom a, .codeSnippetContainerTabPhantom a:link, .codeSnippetContainerTabPhantom a:visited, .codeSnippetContainerTabPhantom a:active {
+		color: #8B8B8B !important;
+		position: relative;
+		text-decoration: none;
+		top: 2px;
+	}
+	.codeSnippetContainerTabSingle a, .codeSnippetContainerTabSingle a:link, .codeSnippetContainerTabSingle a:visited, .codeSnippetContainerTabSingle a:active {
+		color: #000000;
+		font-weight: bold;
+		position: relative;
+		text-decoration: none;
+		top: 2px;
+	}
+	.codeSnippetContainerTab a:hover {
+		color: #707070;
+		position: relative;
+		top: 2px;
+	}
+	.codeSnippetContainerTabActive a:hover {
+		color: #707070;
+		position: relative;
+		top: 2px;
+	}
+	.codeSnippetContainerTabPhantom a:hover {
+		color: #C2C2C2;
+		position: relative;
+		top: 2px;
+	}
+	.codeSnippetContainerTabSingle a:hover {
+		color: #707070;
+		position: relative;
+		top: 2px;
+	}
+	.codeSnippetContainerCodeContainer {
+		border-color: #939393;
+		border-left: 1px solid #939393;
+		border-style: solid;
+		border-width: 1px;
+		clear: both;
+		margin-bottom: 12px;
+		position: relative;
+		top: -1px;
+	}
+	.codeSnippetToolBar {
+		height: auto;
+		width: auto;
+	}
+	.codeSnippetToolBarText {
+		background-color: #FFFFFF;
+		float: right;
+		height: 0;
+		padding-left: 0;
+		padding-right: 0;
+		position: relative;
+		top: -8px;
+		vertical-align: top;
+		width: auto;
+	}
+	.codeSnippetToolBarText a:link, .codeSnippetToolBarText a:visited, .codeSnippetToolBarText a:active {
+		background-color: #FFFFFF;
+		color: #2A2A2A;
+		font-family: 'Segoe UI', 'Lucida Grande', Verdana, Arial, Helvetica, sans-serif !important;
+		font-size: 10px;
+		font-style: normal !important;
+		margin-left: 15px;
+		margin-right: 15px;
+		padding-left: 8px;
+		padding-right: 8px;
+		text-decoration: none;
+	}
+	.codeSnippetToolBarText a:hover {
+		color: #3390B1;
+	}
+	.codeSnippetToolBarText a, .codeSnippetToolBarText a:link {
+		color: #1364C4;
+		text-decoration: none;
+	}
+	.codeSnippetToolBarText a:visited, .codeSnippetToolBarText a:active {
+		color: #03697A;
+		text-decoration: none;
+	}
+	.codeSnippetContainerCode {
+		margin: 0;
+		padding: 5px 6px;
+		width: auto;
+	}
+	.codeSnippetContainerCode div {
+		margin: 0;
+		padding: 0;
+	}
+	.codeSnippetContainerCode pre {
+		font-family: Consolas, Courier, monospace !important;
+		font-style: normal;
+		font-weight: normal;
+		margin: 0;
+		overflow: auto;
+		padding: 5px;
+		word-wrap: normal;
+	}
+	.codeSnippetContainerTabSingle {
+		background-color: #FFFFFF;
+		border-right: 1px solid #939393;
+		border-top: 1px solid #939393;
+		font-size: 1em;
+		left: auto;
+		top: auto;
+	}
+	#extraNotes{
+		background-image: url(images/journal_icon.png);
+		background-repeat: no-repeat;
+		border:0px;
+	}
+	
+	div#icdTableStyle{
+				border:1px solid #B2B2B2;
+				width:100%;
+				height:200px;
+				overflow: auto;
+				overflow-x: auto;
+				border-radius: 4px;
+				box-shadow: 0 0 2px 1px rgba(0, 0, 0, 0.1) inset;
+			}
+			
+	.ttip {
+			position: absolute;
+			width: 350px;
+			color: #fff;
+			padding: 20px;
+			-webkit-box-shadow: 0 1px 2px #303030;
+			-moz-box-shadow: 0 1px 2px #303030;
+			box-shadow: 0 1px 2px #303030;
+			border-radius: 8px 8px 8px 8px;
+			-moz-border-radius: 8px 8px 8px 8px;
+			-webkit-border-radius: 8px 8px 8px 8px;
+			-o-border-radius: 8px 8px 8px 8px;
+			/*background-image:-moz-linear-gradient(top, #FFFFFF, #7463AA);
+			background-image: -webkit-gradient(linear, left top, left bottom, from(#F45000), to(#FF8000));
+			filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#F45000', endColorstr='#FF8000', GradientType=0);*/
+			background-color:#a7cfe8;
+			display: none
+		}
+		.large {
+			display: none;
+			position: absolute;
+			background: #FFFFFF;
+			padding: 0px;
+			z-index: 10;
+			min-height: 0px;
+			min-width: 0px;
+			color: #336699;
+				}
+	.filedDesign{
+					width:25px !important;
+				}
+				.errorMsg{
+		color: #990D10;
+		font-weight: bold;
+		text-align: center;
+		font-size: 10px !important;
+		border: 0px !important;
+		box-shadow:unset !important;
+		margin: 0 !important;
+		padding: 4px;
+		width: 170px;
+		background: unset !important;
+		
+				}
+				.errorMsg:focus {
+	  box-shadow:unset !important;
+		outline: medium none !important;
+	}	
+	
+		
+	.eyeSide{
+		position:relative;
+		left:-50em;
+	}    .blockUI-message { white-space: nowrap; width: 100%; overflow: auto; }
+			
+	
+	@media screen and (min-width: 772px) {
+		#medicalAndSurgicalHistoryText, #medicalAndSurgicalHistoryText1, #surgicalHistoryText, #surgicalHistoryText1, #familyHistoryText, #familyHistoryText1, #occupationalHistoryText, #occupationalHistoryText1, #medicationHistoryText, #medicationHistoryText1{
+			width:40% !important;
+		}
+	  }
+	  @media screen and (min-width: 860px) {
+		.codeSnippetContainer{
+			width:100% !important;
+		}
+	  }
+	
+	  .reviews_system tr td:nth-child(3) textarea {
+		width: 97% !important;
+	  }
+	 .chief_complaints tr td:nth-child(3) textarea {
+		width: 100% !important;
+		}
+	.physical_exmination tr td:nth-child(3) textarea {
+		width: 96% !important;
+	}
+	.plan_care tr td:nth-child(2) textarea {
+		width: 75% !important;
+	}
+	/* .impressions tr:nth-child(1) td #icdTableStyle{
+		width: 65% !important;
+	} */
+ @media screen and (max-width: 850px) {
+		.impressions{
+			width:100% !important;
+		}
+	  }
+ @media screen and (min-width: 840px) {
+		.impressions{
+			width: 100% !important;
+		}
+	  }
+.chiefComplaintTbl tbody tr td:nth-child(2){
+		max-width: 100px !important;
+	}	
+
+	.chiefComplaintTbl tbody tr td:nth-child(2) textarea, .chiefComplaintTbl tbody tr td:nth-child(2) select, .chiefComplaintTbl tbody tr td:nth-child(3) textarea{
+		max-width: 84% !important;
+		}	
+  .plan_care tbody tr td:nth-child(2) textarea {
+		width: 40% !important;
+	}
+@media (max-width: 768px) {
+  .drug {
+    width: 53% !important;
+  }
+}
+.allergy tbody tr {
+		width: 40% !important;
+	}
+@media (max-width: 768px) {
+  .allergyTable {
+    width: 78% !important;
+  }
+}

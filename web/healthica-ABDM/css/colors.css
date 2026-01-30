@@ -1,0 +1,97 @@
+:root {
+    --accent: #0062D1;
+
+    /* Black & Dark Shades */
+    --color-black: #000;
+    --color-dark-charcoal: #080808;
+    --color-dark-slate: #0e0e0e;
+    --color-dark-smoke: #1a1a1a;
+    --color-dark-onyx: #1b1b1b;
+    --color-dark-graphite: #252525;
+    --color-dark-steel: #363636;
+    --color-dark-ash: #515151;
+    --color-dark-gray: #595959;
+    --color-dark-burgundy: #802420;
+    --color-dark-wine: #942a25;
+    --color-dark-bronze: #ad6704;
+
+    /* Gray Shades */
+    --color-gray: #808080;
+    --color-light-gray: #b3b3b3;
+    --color-medium-gray: #d4d4d4;
+    --color-silver: #e1e1e8;
+    --color-border-gray: #e5e5e5;
+    --color-footer-gray: #f5f5f5;
+    --color-light-silver: #e3e3e3;
+    --color-platinum: #ebebeb;
+    --color-pale-silver: #ededed;
+    --color-lightest-gray: #eee;
+    --color-cool-gray: #f7f7f9;
+    --color-off-white: #fafafa;
+    --color-white: #fcfcfc;
+
+    /* Blue Shades */
+    --color-dark-navy: #002a80;
+    --color-midnight-blue: #003399;
+    --color-ocean-blue: #003bb3;
+    --color-royal-blue: #006dcc;
+    --color-sky-blue: #0e90d2;
+    --color-teal: #1f6377;
+    --color-steel-blue: #24748c;
+    --color-aqua-blue: #2a85a0;
+    --color-cerulean: #49afcd;
+    --color-light-blue: #4bb1cf;
+    --color-pale-blue: #bce8f1;
+    --color-lightsky-blue: #e1f1f2;
+    --color-ice-blue: #c4e3f3;
+
+    /* Green Shades */
+    --color-forest-green: #387038;
+    --color-deep-green: #408140;
+    --color-emerald: #46a546;
+    --color-olive-green: #499249;
+    --color-bright-green: #5bb75b;
+    --color-light-green: #5eb95e;
+    --color-pastel-green: #a9dba9;
+    --color-soft-green: #d0e9c6;
+    --color-pale-green: #d6e9c6;
+
+    /* Red Shades */
+    --color-dark-red: #d14;
+    --color-blood-red: #da4f49;
+    --color-rose-red: #dd514c;
+    --color-fire-red: #e9322d;
+    --color-light-rose: #ebcccc;
+    --color-hot-pink: #ff0044;
+    --color-bright-red: #ff0404;
+    --color-vivid-red: #ff1111;
+    --color-crimson: #ff1515;
+    --color-cherry-red: #ff4444;
+    --color-soft-pink: #ffe5e5;
+    --color-pale-pink: #ffe6e6;
+    --color-frosty-pink: #fff5f5;
+    --color-lightest-pink: #fff9f9;
+
+    /* Pink/Magenta Shades */
+    --color-vivid-pink: #ff0480;
+    --color-magenta: #ff149b;
+    --color-hot-magenta: #ff2f96;
+    --color-vibrant-magenta: #ff339b;
+    --color-deep-pink: #ff51a3;
+    --color-rose-pink: #ff57a9;
+
+    /* Yellow/Orange Shades */
+    --color-sunshine-yellow: #ffbd36;
+    --color-bright-yellow: #ffc43c;
+    --color-dark-orange: #df8505;
+    --color-pastel-yellow: #faf2cc;
+    --color-warm-beige: #fbeed5;
+    --color-light-rose-gold: #eed3d7;
+
+    /* Alerts & Borders */
+    --color-alert-danger: #e9322d;
+    --color-alert-warning: #ffc43c;
+    --color-border-lightblue: #c4e3f3;
+    --color-border-green: #d6e9c6;
+
+}

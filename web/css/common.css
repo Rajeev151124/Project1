@@ -1,0 +1,245 @@
+body {
+margin:0;
+padding:0
+}
+img{ behavior:url(iepngfix.htc); }
+
+
+ul {
+line-height:22px;
+text-align:left
+}
+
+a img {
+border:none
+}
+
+
+a.link1 {
+color:#000;
+text-decoration:none;
+font:12px Calibri;
+}
+
+#login_wrap {
+width:688px;
+margin:96px auto
+}
+
+
+.resetpassword_bg {
+background:url(../images/resetpassword_bg.jpg) no-repeat;
+height:380px;
+overflow:hidden
+}
+.forgotpassword_username_bg {
+background:url(../images/forgotpassword_username_bg.jpg) no-repeat;
+height:380px;
+overflow:hidden
+}
+.forgotpassword_QA_bg {
+background:url(../images/forgotpassword_QA_bg.jpg) no-repeat;
+height:380px;
+overflow:hidden
+}
+.login_fields {
+width:20px;
+margin-top:186px;
+/*margin-left:74px*/ /*generic*/
+margin-left:90px;
+}
+.resetpasword_fields {
+width:200px;
+margin-left:222px;
+margin-top:145px;
+}
+.forgotpasword_fields {
+width:200px;
+margin-left:210px;
+margin-top:140px;
+color:#fff;
+*margin-top:138px;
+}
+.input_login {
+font:normal 12px Calibri;
+color:#fff;
+border:none;
+background:none;
+width:165px;
+padding-top:2px;
+padding-left:2px;
+}
+.login_fields_QA{
+font:normal 12px Calibri;
+color:#fff;
+border:none;
+background:none;
+width:270px;
+padding-top:2px
+}
+
+.clock {
+color:#fff;
+float:right;
+line-height:25px;
+padding-right:5px
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.box_content2 {
+background:#b5c8d9;
+border-left:solid 1px #7d99b3;
+border-right:solid 1px #7d99b3;
+padding:5px
+}
+
+.bc_heading2 {
+background:url(../images/bc_bg2.gif) repeat-x left top;
+display:block;
+font-family:Calibri;
+font-size:13px;
+color:#fff;
+padding-left:5px;
+font-weight:700;
+text-align:left;
+padding-top:3px;
+line-height:20px
+}
+
+.bc_heading3 {
+background:url(../images/bc_bg3.gif) repeat-x left top;
+display:block;
+font-family:Calibri;
+font-size:13px;
+color:#fff;
+padding-left:5px;
+font-weight:700;
+text-align:left;
+padding-top:3px;
+line-height:20px
+}
+
+.bc_heading4 {
+background:url(../images/bc_bg4.gif) repeat-x left top;
+display:block;
+font-family:Calibri;
+font-size:13px;
+color:#fff;
+padding-left:5px;
+font-weight:700;
+text-align:left;
+padding-top:3px;
+line-height:20px
+}
+
+.mandatory {
+color:red;
+font-size:14px;
+font-weight:700;
+font-family:Calibri;
+}
+
+
+
+
+
+
+.reset-mdropdown {
+-moz-background-clip:border;
+-moz-background-inline-policy:continuous;
+-moz-background-origin:padding;
+background:#01204f none repeat scroll 0 0;
+color:#fff;
+height:27px;
+left:-2px;
+position:absolute;
+top:-2px;
+width:275px;
+}
+.kcontainer {
+	border:0 none;
+height:18px;
+overflow:hidden;
+position:relative;
+width:274px;
+top:3px;
+}
+
+.input_textarea {
+width:205px;
+background:#e9f1f8;
+border:solid 1px #6f90b8;
+color:#666
+}
+
+.input_field_disable {
+width:150px;
+background:#dbdbdb;
+color:#666;
+border:solid 1px #939393
+}
+
+.icon {
+vertical-align:bottom;
+border:0;
+padding-left:3px
+}
+
+form,form,label,textarea,checkbox,radio {
+margin:0;
+padding:0
+}
+
+
+/* IE6 css fixer v0.8: Tue, 28 Sep 2010 14:30:05 +0200 */
+
+/* ============================================= */
+/* safe settings                                 */
+
+/* add display:inline to floated elements */
+.clock,
+.user {display:inline;}
+
+/* add zoom:1 to overflow:hidden */
+.login_bg {zoom:1;}
+.frtpwd {}
+.frtpwd a { text-decoration:underline; color:#000000;}
+.frtpwd a:hover { text-decoration:none;}
+.errorMsg { color:#990D10; font-weight:bold; text-align:center;}
+.errorMsgs { color:#990D10; font-weight:bold; text-align:left;}
+.errorMsg ul{ margin:0px 0px 0px 0px; padding:0px 0 0 10px; list-style:none; }
+.errorMsg ul li { background:transparent url(../images/error.gif) no-repeat left top; padding:0 0 0 29px; display:none;}
+.icon-container { font-size:12px;color:#FFFFFF; font-weight:500;}
+.icon-container td { padding:0px 5px; text-align:center; width:60px;}
+.fieldnoborders {color:#000;border:solid 1px #6f90b8}
+.bluecolor {background:#e9f1f8;}
+fieldset{border:1px ridge;}
+.boxframe{background:#e9f1f8; border:solid 1px #6f90b8;}
+
+/* Product Key*/
+.productkey_fields {
+width:20px;
+margin-top:188px;
+margin-left:90px
+}
+.productkey_login {
+font:normal 12px Calibri;
+color:#fff;
+border:none;
+background:none;
+width:190px;
+padding-top:2px;
+padding-left:2px;
+}

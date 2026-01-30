@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+	<class name="com.cgsl.neura.bean.DischargeSummaryNewTbl" table="discharge_summary_new_tbl" lazy="false">
+		<id name="newDischargeSummaryId" type="java.lang.String">
+			<column name="new_discharge_summary_id" />
+			<!-- <generator class="increment" /> -->
+		</id>
+		<!-- <id name="newDischargeSummaryId" type="java.lang.Integer"> <column 
+			name="new_discharge_summary_id" /> <generator class="sequence"> <param name="sequence">new_discharge_summary_id_seq</param> 
+			</generator> </id> -->
+		<many-to-one name="patientDetailsTbl" class="com.cgsl.neura.bean.PatientDetailsTbl"	fetch="select">
+			<column name="patient_id" length="15" />
+		</many-to-one>
+		<many-to-one name="episodeDetailsTbl" class="com.cgsl.neura.bean.EpisodeDetailsTbl" fetch="select">
+			<column name="episode_id" length="15" />
+		</many-to-one>
+		<many-to-one name="empDetailsTbl" class="com.cgsl.neura.bean.EmpDetailsTbl" fetch="select">
+			<column name="employee_id" length="15" />
+		</many-to-one>
+		<property name="dischargeSumDate" type="java.util.Date">
+			<column name="discharge_summary_date" length="10" />
+		</property>
+		<property name="generatedBy" type="java.lang.String">
+			<column name="generated_by" length="100" />
+		</property>
+		<property name="updatedBy" type="java.lang.String">
+			<column name="updated_by" length="100" />
+		</property>
+		<property name="updateDate" type="java.util.Date">
+			<column name="updated_date" length="19" />
+		</property>
+		<property name="generatedTime" type="java.util.Date">
+            <column name="generated_time" length="19"/>
+        </property>
+		<property name="finalDignosisDesc" type="java.lang.String">
+			<column name="final_dignosis_desc" length="2999" />
+		</property>
+
+		<property name="icdDesc" type="java.lang.String">
+			<column name="icd_desc" length="2999" />
+		</property>
+
+		<property name="chiefComplaintDesc" type="java.lang.String">
+			<column name="chief_complaint_desc" length="2999" />
+		</property>
+
+		<property name="pastHistoryDesc" type="java.lang.String">
+			<column name="past_history_desc" length="2999" />
+		</property>
+
+		<property name="hisAllergyDesc" type="java.lang.String">
+			<column name="his_allergy_desc" length="2999" />
+
+		</property>
+		<property name="tempBasedDesc" type="java.lang.String">
+			<column name="temp_based_desc" length="2999" />
+		</property>
+
+		<property name="procDesc" type="java.lang.String">
+			<column name="proc_desc" length="2999" />
+		</property>
+
+		<property name="operativeNoteDesc" type="java.lang.String">
+			<column name=" operative_notes_desc" length="2999" />
+		</property>
+		<property name="physicaladmin" type="java.lang.String">
+			<column name="physical_admin" length="2999" />
+		</property>
+		<property name="inHospCourse" type="java.lang.String">
+			<column name="in_hosp_course" length="2999" />
+		</property>
+		<property name="refDoctors" type="java.lang.String">
+			<column name="ref_doctors" length="2999" />
+		</property>
+		<property name="transfusion" type="java.lang.String">
+			<column name="transfusion" length="2999" />
+		</property>
+		<property name="conditionDisc" type="java.lang.String">
+			<column name="condition_disc" length="2999" />
+		</property>
+		<property name="dietSpecified" type="java.lang.String">
+			<column name="diet_specified" length="2999" />
+		</property>
+		<property name="review" type="java.lang.String">
+			<column name="review" length="2999" />
+		</property>
+		<property name="dischargeDesc" type="java.lang.String">
+			<column name="discharge_desc" length="2999" />
+		</property>
+		<property name="dischargeType" type="java.lang.String">
+			<column name="discharge_type" length="2999"/>
+		</property>
+		<property name="damaDischarge" type="java.lang.String">
+			<column name="dama_Discharge" length="2999" />
+		</property>
+		<property name="conditionTransfer" type="java.lang.String">
+			<column name="condition_transfer" length="2999" />
+		</property>
+		<property name="foodDrugInteraction" type="java.lang.String">
+			<column name="food_Drug_Interaction" length="2999" />
+		</property>
+		<property name="vitalsOnAdmission" type="java.lang.String">
+			<column name="vitals_on_admission" length="2999" />
+		</property>
+		<property name="timeDateCriticalSituation" type="java.lang.String">
+			<column name="time_date_critical_situation" length="2999" />
+		</property>
+		<property name="declaredToBeCritical" type="java.lang.String">
+			<column name="declared_to_be_critical" length="2999" />
+		</property>
+		<property name="furMngtAftDeclCritical" type="java.lang.String">
+			<column name="fur_mngt_aft_decl_critical" length="2999"></column>
+		</property>
+		<property name="terminalResuscitation" type="java.lang.String">
+			<column name="terminal_resuscitation" length="2999"></column>
+		</property>
+		<property name="caseSummary" type="java.lang.String">
+			<column name="case_summary" length="2999"></column>
+		</property>
+		<property name="causeOfDeathCertificate" type="java.lang.String">
+			<column name="cause_of_death_certificate" length="2999"></column>
+		</property>
+		
+		
+		<property name="digitalFlag"  type="java.lang.Byte">
+			<column name="digital_flag" length="2"></column>
+		</property>
+		<!--  <many-to-one name="DischSummServListTbl" class="com.cgsl.neura.bean.DischSummServListTbl" fetch="select">
+            <column name="disch_summ_serv_list_id" />
+        </many-to-one>
+         <many-to-one name="DischSumNewMedicaTbl" class="com.cgsl.neura.bean.DischSumNewMedicaTbl" fetch="select">
+            <column name="disch_sum_new_medica_id" />
+        </many-to-one> -->
+	</class>
+</hibernate-mapping>

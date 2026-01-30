@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.OrganPresentingComplaintsTbl" table="organ_presenting_complaints_tbl" lazy="false">
+        <id name="organPreId" type="java.lang.Integer" column="organ_pre_id">
+             <generator class="sequence">
+           		 <param name="sequence">ORGAN_PRESENTING_COMPLAINTS_SEQ</param>
+            </generator>            
+        </id>
+         <many-to-one name="patientDetailsTbl" class="com.cgsl.neura.bean.PatientDetailsTbl" fetch="select">
+            <column name="patient_id" />
+        </many-to-one>
+         <many-to-one name="patientInitialAssesmentTbl" class="com.cgsl.neura.bean.PatientInitialAssesmentTbl" fetch="select">
+            <column name="patient_assessment_id" />
+        </many-to-one> 
+        <property name="complaint" type="java.lang.String">
+            <column name="complaint"  />
+        </property>
+          <property name="duration" type="java.lang.Integer">
+            <column name="duration"  />
+        </property>
+          <property name="durationUom" type="java.lang.String">
+            <column name="duration_uom" />
+        </property>
+        <property name="generatedDate" type="java.util.Date">
+            <column name="generated_date"  />
+        </property>      
+        <property name="generatedTime" type="java.util.Date">
+            <column name="generated_time"  />
+        </property>
+         <property name="generatedBy" type="java.lang.String">
+            <column name="generated_by"  />
+        </property>
+         <property name="laterality" type="java.lang.String">
+            <column name="laterality" />
+        </property>
+        
+    </class>
+</hibernate-mapping>

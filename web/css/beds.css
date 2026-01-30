@@ -1,0 +1,73 @@
+
+.floor {
+    border: 1px solid #000000;
+    display: inline-block;
+    padding: 0 4px;
+    width: 99%;
+}
+.nursingStation {
+    border: 1px solid #808080;
+    display: inline-block;
+    float: left;
+    margin: 10px 5px;
+    width: 48%;
+}
+.category {
+    border: 1px solid #C7C7C7;
+    margin: 9px;
+}
+.category ul {
+    display: block;
+    margin: 0;
+    padding: 0;
+	line-height: 10px;
+}
+.category ul li {
+    background-repeat: no-repeat;
+    border: 1px solid #CECECE;
+    cursor: pointer;
+    display: inline-block;
+    height: 75px;
+    margin: 2px;
+    width: 130px;
+	text-align: center;
+}
+.category ul li a {
+    background-repeat: no-repeat;
+    background-size: 82px 40px;
+    display: inline-block;
+    height: 40px;
+    margin-top: 14px;
+    width: 82px;
+}
+.B {
+    background-image: url("../images/full.png");
+}
+.A {
+    background-image: url("../images/empty.png");
+}
+.M{
+    background-image: url("../images/maintanence.png");
+}
+.I{
+    background-image: url("../images/in.png");
+}
+.O{
+    background-image: url("../images/Occupied.png");
+}
+.A.S {
+    background-image: url("../images/selected.png");
+}
+.MD{
+    background-image: url("../images/Medical_Discharge.png");
+}
+.FD{
+    background-image: url("../images/Finance_Discharge.png");
+}
+.RC{
+    background-image: url("../images/Room_Cleaning.png");
+}
+
+#priority_bookbed_table {
+    display: none;
+}

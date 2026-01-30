@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.VendorValidityDetailsTbl" table="vendor_validity_details_tbl" lazy="false">
+        <id name="vendorValidityId" type="java.lang.Integer">
+            <column name="vendor_validty_id" />
+             <generator class="increment" />
+        </id>
+        <many-to-one name="masterVendorTbl" class="com.cgsl.neura.bean.MasterVendorTbl" fetch="select">
+            <column name="vendor_id" />
+        </many-to-one>
+        <property name="fromValidity" type="java.util.Date">
+            <column name="from_validty" />
+        </property>
+        <property name="toValidity" type="java.util.Date">
+            <column name="to_validty" />
+        </property>
+        <property name="workOrderNo" type="java.lang.String">
+            <column name="work_order_no" />
+        </property>
+        <property name="contractValue" type="java.lang.String">
+            <column name="contract_value" />
+        </property>
+        <property name="status" type="java.lang.String">
+            <column name="status" />
+        </property>
+        <property name="generatedBy" type="java.lang.String">
+            <column name="generated_by" />
+        </property>
+       <property name="generatedDate" type="java.util.Date">
+            <column name="generated_date" />
+        </property>
+    </class>
+</hibernate-mapping>

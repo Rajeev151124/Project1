@@ -1,0 +1,28 @@
+curl -X POST https://dev.abdm.gov.in/api/hiecm/data-flow/v3/health-information/notify \
+-H "Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICJBbFJiNVdDbThUbTlFSl9JZk85ejA2ajlvQ3Y1MXBLS0ZrbkdiX1RCdkswIn0.eyJleHAiOjE3MjkzMDYzNTIsImlhdCI6MTcyOTMwNTE1MiwianRpIjoiYTBlNjNjNmUtNTI5Zi00YzZjLTgyNzctYjRiYTIyM2U3ZTYwIiwiaXNzIjoiaHR0cHM6Ly9kZXYubmRobS5nb3YuaW4vYXV0aC9yZWFsbXMvY2VudHJhbC1yZWdpc3RyeSIsImF1ZCI6ImFjY291bnQiLCJzdWIiOiIyNThmNzlhZi0xNjMzLTQ4MDMtODg3Yi1iZjg4NTE0OWQ5NDkiLCJ0eXAiOiJCZWFyZXIiLCJhenAiOiJTQlhfMDAyNzU1Iiwic2Vzc2lvbl9zdGF0ZSI6ImMwNmUyY2U0LTgwODItNDM5Zi1iNjJmLTM1OTdjMjE4ZmJhYiIsImFjciI6IjEiLCJhbGxvd2VkLW9yaWdpbnMiOlsiaHR0cDovL2xvY2FsaG9zdDo5MDA3Il0sInJlYWxtX2FjY2VzcyI6eyJyb2xlcyI6WyJoaXUiLCJvZmZsaW5lX2FjY2VzcyIsImhlYWx0aElkIiwiT0lEQyIsImhpcCJdfSwicmVzb3VyY2VfYWNjZXNzIjp7IlNCWF8wMDI3NTUiOnsicm9sZXMiOlsidW1hX3Byb3RlY3Rpb24iXX0sImFjY291bnQiOnsicm9sZXMiOlsibWFuYWdlLWFjY291bnQiLCJtYW5hZ2UtYWNjb3VudC1saW5rcyIsInZpZXctcHJvZmlsZSJdfX0sInNjb3BlIjoib3BlbmlkIGVtYWlsIHByb2ZpbGUiLCJjbGllbnRJZCI6IlNCWF8wMDI3NTUiLCJjbGllbnRIb3N0IjoiMTAwLjY1LjE2MC4yMTQiLCJlbWFpbF92ZXJpZmllZCI6ZmFsc2UsInByZWZlcnJlZF91c2VybmFtZSI6InNlcnZpY2UtYWNjb3VudC1zYnhfMDAyNzU1IiwiY2xpZW50QWRkcmVzcyI6IjEwMC42NS4xNjAuMjE0In0.E_QKqJ0alzpVhA8qZ6DdNCflVFTJlTaGPXZfPcZpHyPyjFCEuTXFTk0e6woxLAodGuNZEqkJOtsGB90_FigplsjdUWN6vLU-8OG-t4eVt12r3_6Le5gMhOHz45NBMntfJtQ1N7R1ReS_b3lPuoCk8hGPYVZrq4udEynyXZ2KLvd4DshJ1kd84rs_cVzF5BZ2Ms7hynMCCykzyl8vzWjp-8Ai8t14fiHBENMIeOLIk7IM9sP6UIWg6wUegg8jwfoSmStznuqYTFmxcOSkeFdqfzDwMFvjIpGDvCC1rFSTv72s4wpCzQAJryMOmlArlCrnDw0i6bjbjLQ01VEpmPgdCg" \
+-H "Content-Type: application/json" \
+-H "REQUEST-ID: e75e3d77-4bfc-4de7-adfe-5cb8f4ce9244" \
+-H "TIMESTAMP: 2024-10-19T02:32:56.000Z" \
+-H "X-CM-ID: sbx" \
+-d '{
+  "notification": {
+    "consentId": "a8cde047-4da5-443b-a3f3-00880fc599c8",
+    "transactionId": "b0ffd96c-b02c-43a1-8f8a-ce4f0a485079",
+    "doneAt": "2024-10-19T02:32:56.000Z",
+    "notifier": {
+      "type": "HIP",
+      "id": "IN1910000520"
+    },
+    "statusNotification": {
+      "sessionStatus": "TRANSFERRED",
+      "hipId": "IN1910000520",
+      "statusResponses": [
+        {
+          "careContextReference": "AAAA-0000-0000-0001",
+          "hiStatus": "OK",
+          "description": "Care Management"
+        }
+      ]
+    }
+  }
+}'

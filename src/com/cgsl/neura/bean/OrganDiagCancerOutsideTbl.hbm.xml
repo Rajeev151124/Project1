@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.OrganDiagCancerOutsideTbl" table="organ_diag_cancer_outside_tbl" lazy="false">
+        <id name="organdiaId" type="java.lang.Integer" column="organ_dia_id">
+             <generator class="sequence">
+           		 <param name="sequence">ORGAN_DIAG_CANCER_OUTSIDE_SEQ</param>
+            </generator>            
+        </id>
+         <many-to-one name="patientDetailsTbl" class="com.cgsl.neura.bean.PatientDetailsTbl" fetch="select">
+            <column name="patient_id" />
+        </many-to-one>
+        <many-to-one name="patientInitialAssesmentTbl" class="com.cgsl.neura.bean.PatientInitialAssesmentTbl" fetch="select">
+            <column name="patient_assessment_id" />
+        </many-to-one> 
+        <property name="investigation" type="java.lang.String">
+            <column name="investigation" />
+        </property>
+        <property name="impression" type="java.lang.String">
+            <column name="impression"  />
+        </property>
+          <property name="HospitalLaboratory" type="java.lang.String">
+            <column name="hospital_laboratory"  />
+        </property>
+        <property name="generatedDate" type="java.util.Date">
+            <column name="generated_date" />
+        </property>
+        <property name="generatedBy" type="java.lang.String">
+            <column name="generated_by"  />
+        </property>
+        <property name="generatedTime" type="java.util.Date">
+            <column name="generated_time"  />
+        </property>
+        <property name="diagcancerdate" type="java.util.Date">
+            <column name="diag_cancer_date"  />
+        </property>
+          <property name="description" type="java.lang.String">
+            <column name="description"  />
+        </property>
+        
+    </class>
+</hibernate-mapping>

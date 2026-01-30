@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.AmbulanceServiceManagementTbl" table="ambulance_serv_mgmt_tbl" lazy="false">
+         <id name="asmId" type="java.lang.Integer">
+            <column name="asm_id" length="15" />
+            <generator class="increment"/>
+        </id>
+             <property name="vehicleNumber" type="java.lang.String">
+                <column name="vehicle_number" />
+            </property>
+            <property name="itemName" type="java.lang.String">
+                <column name="item_name" />
+            </property>
+             <many-to-one name="masterLocationTbl" class="com.cgsl.neura.bean.MasterLocationTbl" fetch="select">
+            <column name="location_id" />
+        </many-to-one>
+           
+             <property name="model" type="java.lang.String">
+                <column name="model"   />
+            </property>
+             <property name="company" type="java.lang.String">
+                <column name="company" />
+            </property>
+             <property name="serviceProviderNo" type="java.lang.String">
+                <column name="service_provider_no" />
+            </property>
+             <property name="insuranceUpto" type="java.util.Date">
+		            <column name="insurance_upto" length="40" />
+			</property>
+			 <property name="fcUpto" type="java.util.Date">
+		            <column name="fc_upto" length="40" />
+			</property>
+			 <property name="servicedOn" type="java.util.Date">
+		            <column name="serviced_on" length="40" />
+			</property>
+			 <property name="nextServiceDue" type="java.util.Date">
+		            <column name="next_service_due" length="40" />
+			</property>
+			
+             <property name="remarks" type="java.lang.String">
+                <column name="remarks" />
+            </property>
+        <property name="generatedBy" type="java.lang.String">
+            <column name="generated_by" length="40" />
+		</property>
+		<property name="generatedDate" type="java.util.Date">
+		            <column name="generated_date" length="40" />
+		</property>
+		<property name="generatedTime" type="java.util.Date">
+		            <column name="generated_time" length="40" />
+		</property>
+		
+		
+        
+  </class>
+</hibernate-mapping>

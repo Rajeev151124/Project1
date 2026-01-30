@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.OrganPatHrtHistoryTbl" table="organ_patient_hrt_history_tbl" lazy="false">
+        <id name="patienthrthistoryid" type="java.lang.Integer" column="patient_hrt_history_id">
+             <generator class="sequence">
+           		 <param name="sequence">organ_patient_hrt_history_seq</param>
+            </generator>            
+        </id>
+         <many-to-one name="patientDetailsTbl" class="com.cgsl.neura.bean.PatientDetailsTbl" fetch="select">
+            <column name="patient_id" />
+        </many-to-one>  
+         <many-to-one name="patientInitialAssesmentTbl" class="com.cgsl.neura.bean.PatientInitialAssesmentTbl" fetch="select">
+            <column name="patient_assessment_id" />
+        </many-to-one>
+        <property name="hormone" type="java.lang.String">
+            <column name="hormone" />
+        </property> 
+         <property name="from" type="java.util.Date">
+            <column name="from" />
+        </property> 
+        <property name="to" type="java.util.Date">
+            <column name="to" />
+        </property> 
+        <property name="routeofadmin" type="java.lang.String">
+            <column name="route_of_admin" />
+        </property> 
+        <property name="forindexcancer" type="java.lang.String">
+            <column name="for_index_cancer" />
+        </property> 
+        
+         <property name="others" type="java.lang.String">
+            <column name="others" />
+        </property> 
+        
+        
+        <property name="generatedTime" type="java.util.Date">
+            <column name="generated_time"  />
+        </property>        
+         <property name="generatedBy" type="java.lang.String">
+            <column name="generated_by"  />
+        </property>
+        <property name="updatedBy" type="java.lang.String">
+            <column name="updated_by" />
+        </property>
+         <property name="updatedTime" type="java.util.Date">
+            <column name="updated_time" />
+        </property>        
+    </class>
+</hibernate-mapping>

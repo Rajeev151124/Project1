@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+	<class name="com.cgsl.neura.bean.HivMopngReportTbl" table="HIV_MOPNG_REPORT_TBL"
+		lazy="false">
+		<id name="hivReportId" type="java.lang.Integer">
+			<column name="HIV_REPORT_ID" length="10" />
+			<generator class="increment" />
+		</id>
+		<property name="reportingYear" type="java.lang.String">
+			<column name="REPORTING_YEAR" length="10" />
+		</property>
+		 <property name="locationId" type="java.lang.Integer">
+            <column name="LOCATION_ID" length="100"/>
+            </property>
+		<property name="rq1" type="java.lang.String">
+			<column name="rq1" length="20" />
+		</property>
+		<property name="rq2" type="java.lang.String">
+			<column name="rq2" length="20" />
+		</property>
+		<property name="rq3" type="java.lang.String">
+			<column name="rq3" length="20" />
+		</property>
+		<property name="rq4" type="java.lang.String">
+			<column name="rq4" length="20" />
+		</property>
+		<property name="rq5" type="java.lang.String">
+			<column name="rq5" length="20" />
+		</property>
+		<property name="cn1" type="java.lang.String">
+			<column name="cn1" length="20" />
+		</property>
+		<property name="cn2" type="java.lang.String">
+			<column name="cn2" length="20" />
+		</property>
+		<property name="cn3" type="java.lang.String">
+			<column name="cn3" length="20" />
+		</property>
+		<property name="cn4" type="java.lang.String">
+			<column name="cn4" length="20" />
+		</property>
+		<property name="cn5" type="java.lang.String">
+			<column name="cn5" length="20" />
+		</property>
+		<property name="generatedBy" type="java.lang.String">
+			<column name="GENERATED_BY" length="40" />
+		</property>
+		<property name="generatedDate" type="java.util.Date">
+			<column name="GENERATED_DATE" length="40" />
+		</property>
+		<property name="generatedTime" type="java.util.Date">
+			<column name="GENERATED_TIME" length="40" />
+		</property>
+	</class>
+</hibernate-mapping>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.HealthRegisterDetailsTbl" table="Health_Register_detail_tbl" lazy="false">
+         <id name="HealthRegisterId" type="java.lang.Integer">
+            <column name="health_register_id" length="15" />
+            <generator class="increment"/>
+        </id>
+        <property name="wkrName" type="java.lang.String">
+                <column name="worker_name" length="20"/>
+            </property>
+             <property name="department" type="java.lang.String">
+                <column name="department" length="40"/>
+            </property>
+        <property name="consName" type="java.lang.String">
+                <column name="cons_name" length="20"/>
+            </property>
+            <property name="age" type="java.lang.String">
+                <column name="age" length="20"/>
+            </property>
+            <property name="gender" type="java.lang.String">
+                <column name="gender" length="8" />
+            </property>
+             <property name="locationId" type="java.lang.Integer">
+            <column name="LOCATION_ID" length="100"/>
+            </property>
+        <property name="depw" type="java.util.Date">
+		            <column name="depw_date" length="10" />
+		</property>
+        <property name="distransferDate" type="java.util.Date">
+		            <column name="distransfer_date" length="10" />
+		</property>
+        <property name="distransfer" type="java.lang.String">
+                <column name="distransfer" length="40"/>
+            </property>
+        <property name="jobNature" type="java.lang.String">
+                <column name="job_nature" length="15"/>
+            </property>
+        <property name="rawMaterials" type="java.lang.String">
+                <column name="raw_materials" length="40"/>
+            </property>
+        <property name="medExamDate" type="java.util.Date">
+		            <column name="medexam_date" length="10" />
+		</property>
+		 <property name="result" type="java.lang.String">
+                <column name="result" length="8" />
+            </property>
+		 <property name="signSymtoms" type="java.lang.String">
+                <column name="sign_symtoms" length="40" />
+            </property>
+		 <property name="testResults" type="java.lang.String">
+                <column name="test_results" length="40" />
+            </property>
+		 <property name="reason" type="java.lang.String">
+                <column name="reason" length="40" />
+            </property>
+		 <property name="fitWork" type="java.lang.String">
+                <column name="fitwork" length="40" />
+            </property>
+        <property name="resDate" type="java.util.Date">
+		            <column name="res_date" length="10" />
+		</property>
+             	  <property name="generatedBy" type="java.lang.String">
+            <column name="generated_by" length="40" />
+        </property>
+        <property name="generatedDate" type="java.util.Date">
+			<column name="generated_date" length="40" />
+		</property>
+        <property name="generatedTime" type="java.util.Date">
+            <column name="generated_time" length="30"/>
+        </property>
+  </class>
+</hibernate-mapping>

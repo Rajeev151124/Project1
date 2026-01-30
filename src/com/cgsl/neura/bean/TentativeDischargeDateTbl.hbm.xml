@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.TentativeDischargeDateTbl" table="tentative_discharge_date_tbl" lazy="false">
+	    	 <id name="tentativeId" type="java.lang.Integer" column="tentative_id">
+	            <generator class="sequence">
+	           		 <param name="sequence">tentative_discharge_date_tbl_seq</param>
+	            </generator>
+	        </id>
+	        <many-to-one name="episodeDetailsTbl" class="com.cgsl.neura.bean.EpisodeDetailsTbl" fetch="select">
+	            <column name="episode_id" />
+	        </many-to-one>
+	        <many-to-one name="patientDetailsTbl" class="com.cgsl.neura.bean.PatientDetailsTbl" fetch="select">
+	            <column name="patient_id" />
+	        </many-to-one>
+	        <many-to-one name="masterBedTbl" class="com.cgsl.neura.bean.MasterBedTbl" fetch="select">
+	            <column name="bed_id" />
+	        </many-to-one>
+	        
+	        <property name="tentativeDischargeDate" type="java.util.Date">
+                <column name="tentative_discharge_date" />
+            </property>
+            <property name="tentativeRemarks" type="java.lang.String">
+                <column name="tentative_remarks"  />
+            </property>
+	        <property name="generatedTime" type="java.util.Date">
+                <column name="generated_date_time" />
+            </property>
+            <property name="generatedBy" type="java.lang.String">
+                <column name="generated_by"  />
+            </property>
+             <property name="activeFlag" type="java.lang.Byte">
+            <column name="active_flag" />
+        </property>
+                        
+    </class>
+</hibernate-mapping>

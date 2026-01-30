@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.WorkOrderRequestTbl" table="work_order_request_tbl" lazy="false">
+        <id name="workOrderRequestId" type="java.lang.Integer">
+            <column name="work_order_request_id" />
+            <generator class="increment" />
+        </id>
+        <property name="workOrderName" type="java.lang.String">
+            <column name="work_order_name" length="4000" />
+        </property>
+        <property name="description" type="java.lang.String">
+            <column name="description" length="4000" />
+        </property>
+        <property name="requestedBy" type="java.lang.String">
+            <column name="requested_by" length="4000" />
+        </property>
+       
+        <property name="generatedBy" type="java.lang.String">
+            <column name="generated_by" length="4000" />
+        </property>
+        <property name="updatedBy" type="java.lang.String">
+            <column name="updated_by" length="4000" />
+        </property>
+        <property name="genDate" type="java.util.Date">
+            <column name="generated_date" length="4000" />
+        </property>
+        <property name="upDate" type="java.util.Date">
+            <column name="updated_date" length="4000" />
+        </property>
+        <property name="createdDate" type="java.util.Date">
+            <column name="created_date" length="4000" />
+        </property>
+        <property name="costEstimation" type="java.lang.Double">
+            <column name="cost_estimation" length="4000" />
+        </property>
+        <many-to-one name="masterLocationTbl" class="com.cgsl.neura.bean.MasterLocationTbl" fetch="select">
+            <column name="location_id" />
+        </many-to-one>
+        <many-to-one name="masterFloorTbl" class="com.cgsl.neura.bean.MasterFloorTbl" fetch="select">
+            <column name="floor_id" />
+        </many-to-one>
+        <many-to-one name="masterNursingStationTbl" class="com.cgsl.neura.bean.MasterNursingStationTbl" fetch="select">
+            <column name="nursing_station_id" />
+        </many-to-one>
+        <many-to-one name="masterCompanyTbl" class="com.cgsl.neura.bean.MasterCompanyTbl" fetch="select">
+            <column name="company_id" />
+        </many-to-one>
+        <many-to-one name="masterPriorityTbl" class="com.cgsl.neura.bean.MasterPriorityTbl" fetch="select">
+            <column name="priority_id" />
+        </many-to-one>
+        <many-to-one name="empDetailsTbl" class="com.cgsl.neura.bean.EmpDetailsTbl" fetch="select">
+            <column name="employee_id" />
+        </many-to-one>
+        <many-to-one name="masterStatusTbl" class="com.cgsl.neura.bean.MasterStatusTbl" fetch="select">
+            <column name="master_status_id" />
+        </many-to-one>
+         <many-to-one name="masterWorkOrderNameTbl" class="com.cgsl.neura.bean.MasterWorkOrderNameTbl" fetch="select">
+            <column name="work_order_id" />
+        </many-to-one>
+        <many-to-one name="masterBuildingTbl" class="com.cgsl.neura.bean.MasterBuildingTbl" fetch="select">
+            <column name="building_id" />
+        </many-to-one>
+    </class>
+</hibernate-mapping>

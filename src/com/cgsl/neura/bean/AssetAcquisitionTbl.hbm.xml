@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- 
+-->
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.AssetAcquisitionTbl" table="asset_acquisition_tbl" lazy="false">
+        <id name="assetAcquisitionId" type="java.lang.Integer">
+            <column name="asset_acquisition_id" />
+            <generator class="increment" />
+        </id>
+        <property name="amount" type="java.lang.Long">
+            <column name="amount" length="1000"/>
+        </property>
+        <property name="assetAcquisitionDesc" type="java.lang.String">
+            <column name="asset_acquisition_desc" length="1000"/>
+        </property>
+        <property name="documentDate" type="java.util.Date">
+            <column name="document_date" length="1000"/>
+        </property>
+        <property name="expiryDate" type="java.util.Date">
+            <column name="expiry_date" length="1000"/>
+        </property>
+        <property name="postingDate" type="java.util.Date">
+            <column name="posting_date" length="1000"/>
+        </property>
+         <many-to-one name="masterAssetCompanyCodeTbl" class="com.cgsl.neura.bean.MasterAssetCompanyCodeTbl" fetch="select">
+            <column name="asset_company_code_id"  />
+        </many-to-one>
+         <many-to-one name="masterAssetPartyNameTbl" class="com.cgsl.neura.bean.MasterAssetPartyNameTbl" fetch="select">
+            <column name="asset_party_id"  />
+        </many-to-one>
+        
+        
+    </class>
+</hibernate-mapping>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.PayerWiseServicesTbl" table="Payer_wise_services_Alias_tbl" lazy="false">
+         <id name="payerWiseServicesId" type="java.lang.Integer" column="Payer_wise_services_id">
+            <generator class="sequence">
+           		 <param name="sequence">payer_wise_services_alias_seq</param>
+            </generator>
+     </id>
+        <many-to-one name="msCustAcctGrpSpTbl" class="com.cgsl.neura.bean.MsCustAcctGrpSpTbl" fetch="select">
+            <column name="cust_acct_grp_sp_code"/>
+        </many-to-one>
+        
+         <many-to-one name="msCustomerSpTbl" class="com.cgsl.neura.bean.MsCustomerSpTbl" fetch="select">
+            <column name="customer_sp_code"/>
+        </many-to-one>
+        
+         <many-to-one name="masterBillHeadsTbl" class="com.cgsl.neura.bean.MasterBillHeadsTbl" fetch="select">
+            <column name="bill_heads_id"/>
+        </many-to-one>
+        
+         <many-to-one name="msMatServiceHeaderSpTbl" class="com.cgsl.neura.bean.MsMatServiceHeaderSpTbl" fetch="select">
+            <column name="material_service_sp_id"/>
+        </many-to-one>
+        
+        <property name="serviceAliasCode" type="java.lang.String">
+            <column name="service_alias_code"/>
+        </property>
+        
+        
+        <property name="serviceAliasName" type="java.lang.String">
+            <column name="service_alias_name"/>
+        </property>
+        
+        
+         <property name="generatedBy" type="java.lang.String">
+            <column name="Generated_by"/>
+        </property>
+        
+         
+         <property name="updatedBy" type="java.lang.String">
+            <column name="updated_by"/>
+        </property>
+        
+        
+        <property name="updatedDate" type="java.util.Date">
+            <column name="updated_date" length="10" />
+        </property>
+        
+        <property name="activeFlag" type="java.lang.String">
+            <column name="active_Flag"  />
+        </property>
+         <property name="generatedDate" type="java.util.Date">
+            <column name="generated_date" length="10" />
+        </property>
+        
+         </class>
+</hibernate-mapping>
+        
+        

@@ -1,0 +1,137 @@
+@charset "utf-8";
+/* CSS Document */
+/*
+
+bright: rgb(234,242,255);
+normal: rgb(120,172,255);
+dark:  rgb(0,66,174);
+
+*/
+.dynamic-tab-pane-control.tab-pane {
+  position:  relative;
+  width:    100%;
+}
+
+.dynamic-tab-pane-control .tab-row .tab {
+  font-family:  Verdana, Helvetica, Arial;
+  font-size:    12px;
+  cursor:      Default;
+  display:    inline;
+  margin:      1px -5px 1px 4px;
+  float:      left;
+  padding:    3px 6px 3px 6px;
+  /*background:    rgb(234,242,255);*/
+  /* padding: 4px 4px 3px 2px;
+  margin: 1px -5px 8px 4px; */
+  border:      1px solid;
+  border-color:  rgb(120,172,255);
+  border-left:  0;
+  border-bottom:  0;
+  border-top:    0;
+  
+  cursor:      hand;
+  cursor:      pointer;
+  
+  z-index:    1;
+  position:    relative;
+  top:      0;
+}
+
+.dynamic-tab-pane-control .tab-row .tab.selected {
+  border:      1px solid rgb(120,172,255);
+  border-bottom:  0;
+  z-index:    3;
+  padding:    2px 6px 5px 6px;
+  margin:      1px -6px -2px 0px;
+  top:      -2px;
+  background:    white;
+}
+
+.dynamic-tab-pane-control .tab-row .tab a {
+  font-family:    Verdana, Helvetica, Arial;
+  font-size:      13px;
+  font-weight:200;
+ /* color:        rgb(0,66,174);*/
+  text-decoration:  none;
+  cursor:      hand;
+  cursor:      pointer;  
+}
+
+.dynamic-tab-pane-control .tab-row .hover a {
+  color:  rgb(0,66,174);
+}
+
+.dynamic-tab-pane-control .tab-row .tab.selected a {
+  font-weight:  400;
+  background:#FFFFFF;
+  padding:2px 8px 5px;
+  margin:0 -6px;
+  border-top:1px solid rgb(120,172,255);
+}
+
+.dynamic-tab-pane-control .tab-page {
+  clear:      both;
+  border:      1px solid rgb(120,172,255);
+  background:    White;
+  z-index:    2;
+  position:    relative;
+  top:      -2px;
+  color:      Black;
+  font-family:  Verdana, Helvetica, Arial;
+  font-size:    13px;
+  padding:    10px;
+  padding-bottom:22px;
+}
+
+.dynamic-tab-pane-control .tab-row {
+  z-index:    1;
+  white-space:  nowrap;
+  background:    rgb(234,242,255);
+  height:      1.85em;
+  width:      100%;
+}
+
+</style>
+<style type="text/css">
+
+.dynamic-tab-pane-control .tab-page {
+  height:    500px;
+  width:    635px;
+  overflow:  auto;
+}
+
+.dynamic-tab-pane-control .tab-page .dynamic-tab-pane-control .tab-page {
+  height:    100px;
+}
+
+
+form {
+  margin:    0;
+  padding:  0;
+}
+
+/* over ride styles from webfxlayout */
+
+.dynamic-tab-pane-control.tab-pane {
+  margin:  10px;
+ /* width:  664px;*/
+ width: 100%;
+}
+
+.dynamic-tab-pane-control h2 {
+  text-align:  center;
+  width:    auto;
+}
+
+.dynamic-tab-pane-control h2 a {
+  display:  inline;
+  width:    auto;
+}
+
+.dynamic-tab-pane-control a:hover {
+  background: transparent;
+}
+
+.dynamic-tab-pane-control .tab-page h2 {
+  text-align:  left;
+}

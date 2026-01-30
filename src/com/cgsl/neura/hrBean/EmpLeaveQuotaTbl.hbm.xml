@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+    <class name="com.cgsl.neura.hrBean.EmpLeaveQuotaTbl" table="emp_leave_quota_tbl" >
+        <id name="leaveId" type="java.lang.Long">
+            <column name="leave_id" />
+            <generator class="increment" />
+        </id>
+        <many-to-one name="employeeProfDetailsTbl" class="com.cgsl.neura.hrBean.EmployeeProfDetailsTbl" fetch="select">
+            <column name="employee_id" length="15" />
+        </many-to-one>
+        <property name="employeeName" type="java.lang.String">
+            <column name="employee_name" length="35" />
+        </property>
+        <property name="cl" type="java.lang.Double">
+            <column name="cl" />
+        </property>
+        <property name="sl" type="java.lang.Double">
+            <column name="sl" />
+        </property>
+        <property name="compOff" type="java.lang.Double">
+            <column name="comp_off" />
+        </property>
+        <property name="maternityLeave" type="java.lang.Long">
+            <column name="maternity_leave" />
+        </property>
+        <property name="paternityLeave" type="java.lang.Long">
+            <column name="paternity_leave" />
+        </property>
+        <property name="lop" type="java.lang.Long">
+            <column name="lop" />
+        </property>
+        <property name="halfDayLeave" type="java.lang.Long">
+            <column name="half_day_leave" />
+        </property>
+         <property name="al" type="java.lang.Double">
+            <column name="al" />
+        </property>
+         <property name="updatedBy" type="java.lang.String">
+            <column name="updated_by" length="250" />
+        </property>
+        <property name="updatedDate" type="java.util.Date">
+            <column name="updated_dt" length="10" />
+        </property>
+        <property name="updatedTime" type="java.util.Date">
+            <column name="updated_time" length="23" />
+        </property>
+         <property name="generatedBy" type="java.lang.String">
+            <column name="generated_by" length="250" />
+        </property>
+        <property name="generatedDt" type="java.util.Date">
+            <column name="generated_dt" length="10" />
+        </property>
+        <property name="generatedTime" type="java.util.Date">
+            <column name="generated_time" length="23" />
+        </property>
+        <property name="optionalLeave" type="java.lang.Double">
+            <column name="Optional_leave" />
+        </property>
+        <property name="generalLeave" type="java.lang.Double">
+            <column name="General_leave" />
+        </property>
+    </class>
+</hibernate-mapping>

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.CovidScreenTbl" table="covid_screen_tbl" lazy="false">
+         <id name="covidScreenId" type="java.lang.Integer">
+            <column name="covid_screen_id"  />
+            <generator class="increment"/>
+        </id>
+	        <many-to-one name="episodeDetailsTbl" class="com.cgsl.neura.bean.EpisodeDetailsTbl" fetch="select">
+	            <column name="episode_id" />
+	        </many-to-one>
+	        <many-to-one name="patientDetailsTbl" class="com.cgsl.neura.bean.PatientDetailsTbl" fetch="select">
+	            <column name="patient_id" />
+	        </many-to-one>
+	            <property name="signOff" type="java.lang.String">
+                <column name="sign_off" />
+            </property>
+             <property name="historyOfTravel" type="java.lang.String">
+                <column name="history_of_travel" />
+            </property>
+             <property name="anyCovidTesting" type="java.lang.String">
+                <column name="Any_covid_testing" />
+            </property>
+            <property name="contactWithCovid" type="java.lang.String">
+                <column name="Contact_with_covid" />
+            </property>
+            <property name="quarantienedCareTaker" type="java.lang.String">
+                <column name="Quarantiened_caretaker" />
+            </property>
+             <property name="foreignTraveler" type="java.lang.String">
+                <column name="foreign_traveler" />
+            </property>
+             <property name="fever" type="java.lang.String">
+                <column name="fever" />
+            </property>
+             <property name="dryCough" type="java.lang.String">
+                <column name="Dry_cough" />
+            </property>
+            
+             <property name="runningNose" type="java.lang.String">
+                <column name="running_nose" />
+            </property>
+             <property name="soreThroat" type="java.lang.String">
+                <column name="sore_throat" />
+            </property>
+             <property name="shortnessOfBreath" type="java.lang.String">
+                <column name="shortness_of_breath" />
+            </property>
+             <property name="temperature" type="java.lang.Double">
+            <column name="temperature" />
+        </property>
+        <property name="spo2" type="java.lang.String">
+            <column name="spo2" />
+        </property>
+        <property name="generatedBy" type="java.lang.String">
+            <column name="GENERATED_BY"  />
+		</property>
+		<property name="generatedDate" type="java.util.Date">
+		            <column name="GENERATED_DATE"  />
+		</property>
+		
+		<property name="travelDate" type="java.util.Date">
+		            <column name="travel_date"  />
+		</property>
+		<property name="prBox" type="java.lang.String">
+                <column name="pr_box" />
+        </property>
+        <property name="doctorSign" type="java.lang.String">
+                <column name="doctor_sign" />
+        </property>
+        <property name="hisTraFlag" type="java.lang.String">
+                <column name="history_flag"  />
+        </property>
+        <property name="contCovidFlag" type="java.lang.String">
+ <column name="cont_covid_flag"  /> 
+ </property> 
+<property name="stayCovidPatFlag" type="java.lang.String"> 
+ <column name="stay_covid_pat_flag"  />
+</property>  
+ <property name="conForgienFlag" type="java.lang.String">
+ <column name="con_forgien_flag"  /> 
+ </property> 
+<property name="shortBreatFlag" type="java.lang.String"> 
+ <column name="short_breat_flag"  /> 
+ </property> 
+<property name="soreThroFlag" type="java.lang.String"> 
+ <column name="sore_thro_flag"  /> 
+</property>  
+ <property name="runNoseFlag" type="java.lang.String">
+ <column name="run_nose_flag"  />  
+ </property> 
+ <property name="dryCoughFlag" type="java.lang.String">
+ <column name="dry_cough_flag"  /> 
+</property>  
+ <property name="feverFlag" type="java.lang.String">
+ <column name="fever_flag"  /> 
+ </property> 
+        
+  </class>
+</hibernate-mapping>

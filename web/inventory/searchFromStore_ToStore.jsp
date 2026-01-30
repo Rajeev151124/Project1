@@ -1,0 +1,368 @@
+<%@page import="org.apache.struts.Globals"%>
+<%@page import="org.apache.struts.util.TokenProcessor"%>
+<%@page import="org.apache.struts.taglib.html.Constants"%>
+<%@page import="org.apache.struts.action.Action"%>
+<%@ page import="com.cgsl.neura.bean.IndentVO" %>
+<%@ page import="java.util.ArrayList"%>
+<%@ page import="java.util.Date"%>
+<%@ page import="java.util.Iterator"%>
+<%@ page import="java.text.SimpleDateFormat" %>
+<%@ page import="com.cgsl.neura.utility.Utility" %>
+<%@ page import="java.util.Hashtable"%>
+
+<%
+	TokenProcessor tp		=	TokenProcessor.getInstance();
+	Utility util 			= 	Utility.getInstance();
+	SimpleDateFormat sdf	=	new SimpleDateFormat("dd/MM/yyyy");
+	SimpleDateFormat sdf1	=	new SimpleDateFormat(util.getDateFormat());
+	SimpleDateFormat sdfDate=	new SimpleDateFormat("dd/MM/yyyy HH:mm");
+	Date d = new Date();
+	String currDate=sdf.format(d);
+	tp.saveToken(request);
+%>
+
+	<head>
+		<script language="javaScript" type="text/javaScript" src="js/ajax.js"></script>
+		<script type="text/javascript" src="js/validations.js"></script>
+		<script type="text/javascript" src="js/ajax.js"></script>
+		<script type="text/javascript"src="js/vfs_fonts.js"></script>
+		<script type="text/javascript"src="js/generic.js"></script>
+		<script type="text/javascript">
+			
+			
+			$(function() {
+				$('#fromDate').datepicker({
+					maxDate: new Date,
+					dateFormat: 'dd/mm/yy',
+					changeMonth: true,
+					changeYear: true,
+				});
+				$('#toDate').datepicker({
+					maxDate: new Date,
+					dateFormat: 'dd/mm/yy',
+					changeMonth: true,
+					changeYear: true,
+				});
+					//gridRefresh();	
+			});
+			$(function() {
+				$( "#dialog_form" ).dialog({
+					autoOpen: false,
+					height: 180,
+					width: 375,
+					modal: true,
+					buttons: {
+						Cancel: function() {
+							$( this ).dialog( "close" );
+						},
+						"OK": function() {
+							var flag = $("#dialForm").validationEngine('validate');								
+							if(flag){
+								document.getElementById("reasonForCancellation").value=document.getElementById("reason").value;
+								document.getElementById("transferHeaderId").value=document.getElementById("transferHeaderId1").value;
+								if(document.getElementById("reasonForCancellation").value==""){
+									alert('Please Enter Reason For Cancellation');
+								}else{
+									var jqxhr = $.post("searchFromStoretoToStoreAction.do?dispatch=cancelRequestForStoreToStore", {type: "data", id:document.getElementById("transferHeaderId").value,reason:document.getElementById("reasonForCancellation").value,success: function (data){} })
+										.done(function(responseText) { 
+											if(responseText == "success") {
+												oTable.fnDraw();
+											} 
+										})
+									$( this ).dialog( "close" );
+								}
+							}	
+						}
+					},
+					close: function() {
+					
+					}
+				});
+			});
+		
+			$(document).ready(function () {
+				$("#searchForm").validationEngine({autoHidePrompt: true,autoHideDelay: 3000,fadeDuration: 0.3});	
+				$('#fromDate').val('<%=currDate%>');
+				$('#toDate').val('<%=currDate%>');
+				gridRefresh();
+				<%	if(request.getAttribute("printTransferHeaderId") != null){
+					String id = request.getAttribute("printTransferHeaderId").toString(); %>					
+					printFile('<%=id%>');
+
+				<%	}	%>
+				
+				<%	if(request.getAttribute("printTransferHeaderIdAck") != null){
+					String id = request.getAttribute("printTransferHeaderIdAck").toString(); %>					
+					printFileAck('<%=id%>');
+
+				<%	}	%>
+				
+			});	
+			
+			function printFile(prId){			
+				window.open("Prints/GoodsIssueOrder"+prId+".pdf","Report","toolbar=yes,scrollbars=yes,resizable=yes,top=0,left=0,menubar=yes");
+				window.focus();
+			}
+			
+			function printFileAck(prId){			
+				 window.open("Prints/GoodsIssueOrderAck"+prId+".pdf","Report","toolbar=yes,scrollbars=yes,resizable=yes,top=0,left=0,menubar=yes");
+				window.focus();
+			}
+			
+			function search(){
+			var fromStore 		= 	$('#fromStore').val();
+			var indentID 		= 	$('#indentId').val();
+			if((fromStore == 0 || fromStore==""|| fromStore=="null") && indentID==""){
+				
+			}else{
+				 gridRefresh();
+			}
+		}
+		function gridRefresh() {
+			var fromDate=	document.getElementById("fromDate").value;
+			var toDate	=	document.getElementById("toDate").value;
+			var fromStore=	document.getElementById("fromStore").value;
+			var oTable1 = $("#searchIndent").dataTable();
+			oTable1.fnDestroy();
+			oTable		=	$("#searchIndent").dataTable({
+										"bServerSide": true,
+										"sAjaxSource": "searchFromStoretoToStoreAction.do?dispatch=searchStore&fromDate="+fromDate+"&toDate="+toDate+"&fromStore="+fromStore,
+										"bProcessing": true,
+										"sPaginationType": "full_numbers",
+										"bJQueryUI": true,
+										"aoColumns": [	{  "sName": "transferId","bSortable": true},										
+														{ "sName": "from Strore"},
+														{ "sName": "to Store"},
+														{ "sName": "from Store Status"},
+														{ "sName": "to Store Status"},
+														{ "sName": "generated by"},
+														{ "sName": " req time"},
+														{
+															"aTargets": [0],
+															"fnCreatedCell" : function(nTd, sData, oData, iRow, iCol){
+																var b = $('<button style="margin:0">Print</button>');
+																b.button();
+																b.on('click',function(){
+																	document.getElementById("transferHeaderId").value=oData[0];
+																	document.getElementById("genby").value=oData[5];
+																	if(oData[3].trim() != "Cancelled"){
+																		if(oData[1] == "0"){
+																			document.searchForm.dispatch.value	=	'printFromStore';
+																			$("#searchForm")[0].submit();
+																		}else{
+																			document.searchForm.dispatch.value	=	'printFromStore';
+																			$("#searchForm")[0].submit();
+																		}
+																	}else{
+																		jQuery.blockUI({ 
+																			theme:     true, 
+																			title:    'Store To Store Cancel', 
+																			message:  'You can not take print out for cancelled request..', 
+																			timeout:   2000 
+																		});
+																		return false;
+																	}
+																});
+																$(nTd).empty();
+																$(nTd).prepend(b);
+															
+															},"bSortable": false
+														},
+														{
+													       "aTargets": [0],
+													       "fnCreatedCell" : function(nTd, sData, oData, iRow, iCol){
+															var fromStorestatus = oData[3].trim();
+															console.log("if---"+fromStorestatus);
+															var b = $('<button style="margin:0">Ack Print</button>');
+															if(fromStorestatus === 'intrasit' || fromStorestatus === 'pending' || fromStorestatus === 'Cancelled'){
+																	b.prop('disabled', true);
+														     }
+															b.button();
+															b.on('click',function(){
+																 console.log("sdsd---"+oData[3]);																	 
+																document.getElementById("transferHeaderId").value=oData[0];
+																if(oData[1] == "0"){
+																//  console.log("if---"+oData[1]);
+																  document.searchForm.dispatch.value	=	'printFromStoreAck';
+																  $("#searchForm")[0].submit();
+																}else{
+																	console.log("Else---"+oData[1]);
+																	document.searchForm.dispatch.value	=	'printFromStoreAck';
+																	$("#searchForm")[0].submit();
+																}
+																//$("#searchForm")[0].submit();
+																//return false;	
+															});
+															$(nTd).empty();
+															$(nTd).prepend(b);
+													        },
+													        "bSortable": false
+												        },
+														{
+															"aTargets": [0],
+															"fnCreatedCell" : function(nTd, sData, oData, iRow, iCol){
+																if(oData[8]=="1"){
+																var b = $('<button style="margin:0">Cancel</button>');
+																b.button();
+																b.on('click',function(){
+																	if(oData[3].trim() == "pending"){
+																		reasonForCanc(oData[0]);
+																		return false;
+																	}else if(oData[3].trim() == "Cancelled"){
+																		jQuery.blockUI({ 
+																			theme:     true, 
+																			title:    'Store To Store Cancel', 
+																			message:  'Its already cancelled..', 
+																			timeout:   2000 
+																		});
+																		return false;
+																	}else{
+																		jQuery.blockUI({ 
+																			theme:     true, 
+																			title:    'Store To Store Cancel', 
+																			message:  'You can not cancel the request after issued', 
+																			timeout:   2000 
+																		});
+																		return false;
+																	}
+																});
+																$(nTd).empty();
+																$(nTd).prepend(b);
+															
+															}
+																},"bSortable": false
+														}
+														
+													],
+															
+								} );
+		}
+		$('#searchIndent tbody tr').live('dblclick', function (event) {
+			/*change the color of the row which is selected*/
+			$(oTable.fnSettings().aoData).each(function () {
+				$(this.nTr).removeClass('row_selected');
+			});
+			$(event.target.parentNode).addClass('row_selected');
+		});
+		$('#search').live('click', function (event) {
+			$('#fromStore').removeClass('validate[required]');
+			$('#toStore').removeClass('validate[required]');
+			var formStatus = $('#searchForm').validationEngine('validate');
+			if(formStatus) {
+				gridRefresh();
+			}
+		});
+		var oTable;
+		
+		function refresh(){
+			gridRefresh();
+		}
+		function reasonForCanc(transferHeaderId){
+			$('#dialog_form').empty();
+			var hElement = document.createElement("h3");
+				hElement.innerHTML ="Reason For Cancellation";
+			var divTag1 = document.createElement("div");
+				divTag1.className = 'formContainer';
+			var ccLabel = document.createElement("div");
+				ccLabel.className = 'label';
+				ccLabel.setAttribute("style","margin-top:30px");
+				ccLabel.innerHTML = "Reason";
+			var mandatorySpan = document.createElement("span");
+                mandatorySpan.className = 'mandatory';
+                mandatorySpan.innerHTML = "*";
+                ccLabel.appendChild(mandatorySpan);
+                divTag1.appendChild(ccLabel);
+			var divTag2 = document.createElement("div");
+				divTag2.className = 'formContainer';
+			var ccElement = document.createElement("input");
+				ccElement.setAttribute("type", "text");
+				ccElement.setAttribute("name", "reason");
+				ccElement.setAttribute("id", "reason");
+				ccElement.setAttribute("class", "validate[required]");
+			//Patient Id
+			var ccHidElement1 = document.createElement("input");
+				ccHidElement1.setAttribute("type", "hidden");
+				ccHidElement1.setAttribute("name", "transferHeaderId1");
+				ccHidElement1.setAttribute("id","transferHeaderId1" );
+				ccHidElement1.setAttribute("value", transferHeaderId);
+			var formEl = document.createElement("form");
+				formEl.setAttribute("name","dialForm");
+				formEl.setAttribute("id","dialForm");
+			ccLabel.appendChild(ccElement);
+			ccLabel.appendChild(ccHidElement1);
+			divTag1.appendChild(ccLabel);
+			formEl.appendChild(divTag1);
+			$('#dialog_form').append(formEl);
+			$("#dialForm").validationEngine();
+			$( "#dialog_form" ).dialog( "open" );
+		}
+		
+	</script>
+	</head>
+	<body>
+		<div id="dialog_form" title="Store To Store Cancel"></div>
+		<div id="content">            
+			<div id="wrapper">
+				<div style="" id="titletxt">
+					<h3>Search From Store To: To Store</h3>    
+				</div>
+				<form id="searchForm" name="searchForm" action="searchFromStoretoToStoreAction.do" method="post">	
+					<div id="container">	
+						<div>
+							<table width="100%">
+								<tr>
+									<td>From Date<span class="mandatory">*</span></td>
+									<td><input type="text" id="fromDate" name="fromDate" class="input_field_medium validate[required,custom[custdate],past[now]] text-input datepicker" /></td>
+									<td>To Date<span class="mandatory">*</span></td>
+									<td><input type="text" id="toDate" name="toDate" class="input_field_medium validate[required,custom[custdate],future[#fromDate],past[now]] text-input datepicker" /></td>
+									<td>From Store</td>
+									<td>
+										<select name="fromStore" id="fromStore" class=" input_field_ldropdown" >
+											<option value="">Select</option>
+											<% try {	    
+														Hashtable ht		= 	util.getFromStore();
+														ArrayList listOfIds =	(ArrayList) ht.get("Ids");
+														String   id			=	"";
+														String desc			=	"";
+														for(int i=0;i<listOfIds.size();i++) {
+															id 				= 	listOfIds.get(i).toString();
+															desc 			= 	ht.get(id).toString();%>
+															<option value="<%=id%>" > <%=desc%></option>
+											<%				}
+												} catch (Exception e) {
+													e.printStackTrace();
+												} 	%>
+										</select>
+									</td>
+									<td align="right"><input type="button" id="search" name="search" value="Search" /></td>
+								</tr>
+							</table>
+						</div>				
+						<div id="demo_jui">
+							<table id="searchIndent"  class="display" width="100%">
+								<thead>
+									<tr>
+										 <th>S.No.</th>
+										 <th>From Store</th>
+										 <th>To Store</th>
+										 <th>From Store Status</th>
+										 <th>To Store Status</th>
+										 <th>Generated By</th>
+										 <th>Requested Date/Time</th>
+										 <th>Print</th>
+										 <th>Ack Print</th>
+										 <th>Cancel</th>
+									</tr>
+								</thead>
+								<tbody> </tbody>
+							</table>
+						</div>
+					</div>	
+						<input type="hidden" name="dispatch" id="dispatch"/>
+						<input type="hidden" name="transferHeaderId" id="transferHeaderId"/>
+						<input type="hidden" name="genby" id="genby"/>
+						<input type="hidden" name="reasonForCancellation" id="reasonForCancellation"/>
+				</form>
+			</div>
+		</div>
+	</body>

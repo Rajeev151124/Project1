@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+
+<hibernate-mapping>
+<class name="com.cgsl.neura.bean.PatientFinalDignosisTbl" table="patient_final_dignosis_tbl" lazy="false">
+        <id name="finaldignosisid" type="java.lang.Integer">
+            <column name="final_dignosis_id" length="15" />
+        </id>
+        
+         <many-to-one name="patientDetailsTbl" class="com.cgsl.neura.bean.PatientDetailsTbl" fetch="select">
+            <column name="patient_id" length="15" />
+        </many-to-one>
+        
+        <many-to-one name="diagnosisIcdCodesTbl" class="com.cgsl.neura.bean.DiagnosisIcdCodesTbl" fetch="select">
+            <column name="diag_icd_id" length="15" />
+        </many-to-one>
+        
+         <property name="majorcode" type="java.lang.String">
+            <column name="majorcode" />
+        </property>
+        
+        <property name="majordescription" type="java.lang.String">
+            <column name="majordescription"/>
+        </property>
+        
+        <property name="minorcode" type="java.lang.String">
+            <column name="minorcode"/>
+        </property>
+        
+        <property name="minordescription" type="java.lang.String">
+            <column name="minordescription"/>
+        </property>
+        
+        <property name="tnmstage" type="java.lang.String">
+            <column name="tnm_stage"/>
+        </property>
+        
+        <property name="generatedTime" type="java.util.Date">
+            <column name="generated_time"/>
+        </property>
+        
+        <property name="generatedBy" type="java.lang.String">
+            <column name="generated_by"/>
+        </property>
+       
+    </class>
+
+
+
+
+</hibernate-mapping>

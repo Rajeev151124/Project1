@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.MasterEpisodePatientTypeTbl" table="master_Episode_Patient_Type_Tbl" lazy="false">
+        <id name="episodeTypeId" type="java.lang.Integer">
+            <column name="episode_type_id    " length="15" />
+            <!-- <generator class="assigned" /> -->
+        </id>
+        <property name="episodeTypeDesc" type="java.lang.String">
+            <column name="episode_type_desc  " />
+        </property>
+        <property name="encounterType" type="java.lang.String">
+            <column name="encounter_type" />
+        </property>
+         <property name="activeflag" type="java.lang.Integer">
+            <column name="Active_flag" />
+        </property>
+        
+     </class>
+</hibernate-mapping>

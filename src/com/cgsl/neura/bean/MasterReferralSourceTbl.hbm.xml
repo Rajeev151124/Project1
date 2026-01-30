@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- 
+-->
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.MasterReferralSourceTbl" table="master_referral_source_tbl" lazy="false">
+        <id name="referralSourceId" type="java.lang.Integer">
+            <column name="referral_source_id" />
+            <generator class="increment" />
+        </id>
+        <property name="referralSourceCode" type="java.lang.String">
+            <column name="referral_source_code" length="1000"/>
+        </property>
+        <property name="referralSourceDesc" type="java.lang.String">
+            <column name="referral_source_desc" length="500"/>
+        </property>
+        
+    </class>
+</hibernate-mapping>

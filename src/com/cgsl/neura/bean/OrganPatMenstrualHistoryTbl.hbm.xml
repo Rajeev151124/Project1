@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.OrganPatMenstrualHistoryTbl" table="organ_pat_menstrual_history_tbl" lazy="false">
+        <id name="patmenstrualhistoryid" type="java.lang.Integer" column="pat_menstrual_history_id">
+             <generator class="sequence">
+           		 <param name="sequence">organ_pat_menstrual_history_seq</param>
+            </generator>            
+        </id>
+         <many-to-one name="patientDetailsTbl" class="com.cgsl.neura.bean.PatientDetailsTbl" fetch="select">
+            <column name="patient_id" />
+        </many-to-one>  
+         <many-to-one name="patientInitialAssesmentTbl" class="com.cgsl.neura.bean.PatientInitialAssesmentTbl" fetch="select">
+            <column name="patient_assessment_id" />
+        </many-to-one>
+        <property name="menstrualstatus" type="java.lang.String">
+            <column name="menstrual_status" />
+        </property> 
+         <property name="lump" type="java.lang.String">
+            <column name="lump" />
+        </property> 
+        <property name="lumpdate" type="java.util.Date">
+            <column name="lump_date" />
+        </property> 
+        <property name="ageatmenarche" type="java.lang.Integer">
+            <column name="age_at_menarche" />
+        </property> 
+        <property name="others" type="java.lang.String">
+            <column name="others" />
+        </property> 
+        <property name="generatedTime" type="java.util.Date">
+            <column name="generated_time"  />
+        </property>        
+         <property name="generatedBy" type="java.lang.String">
+            <column name="generated_by"  />
+        </property>
+        <property name="updatedBy" type="java.lang.String">
+            <column name="updated_by" />
+        </property>
+         <property name="updatedTime" type="java.util.Date">
+            <column name="updated_time" />
+        </property>        
+        <property name="ageAtMenoPause" type="java.lang.Integer">
+            <column name="age_at_meno_pause" />
+        </property>
+    </class>
+</hibernate-mapping>

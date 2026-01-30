@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.CovidScreenDetailsTbl" table="covid_screen_detail_tbl" lazy="false">
+         <id name="covidDetailId" type="java.lang.Integer">
+            <column name="covid_detail_id" length="15" />
+            <generator class="increment"/>
+        </id>
+        <property name="covidDate" type="java.util.Date">
+		            <column name="covid_date" length="10" />
+		</property>
+             <property name="patName" type="java.lang.String">
+                <column name="patient_name" />
+            </property>
+            <property name="age" type="java.lang.String">
+                <column name="age" />
+            </property>
+             <property name="locationId" type="java.lang.Integer">
+            <column name="LOCATION_ID" length="100"/>
+            </property>
+            <property name="gender" type="java.lang.String">
+                <column name="gender" />
+            </property>
+             <property name="mobile" type="java.lang.String">
+                <column name="mobile" length="10"  />
+            </property>
+             <property name="aadharNo" type="java.lang.String">
+                <column name="aadhar_no" />
+            </property>
+             <property name="localAddress" type="java.lang.String">
+                <column name="local_address" />
+            </property>
+            
+             <property name="contractName" type="java.lang.String">
+                <column name="CONTRACT_NAME" />
+            </property>
+             <property name="superviserName" type="java.lang.String">
+                <column name="SUPERVISER_NAME" />
+            </property>
+            <property name="supMobileNo" type="java.lang.String">
+                <column name="sup_mod_no" />
+            </property>
+             <property name="newPass" type="java.lang.String">
+                <column name="new_pass" />
+            </property>
+             <property name="shutdown" type="java.lang.String">
+                <column name="SHUTDOWN" />
+            </property>
+             <property name="sympamatic" type="java.lang.String">
+            <column name="SYMPTPMATIC" />
+        </property>
+        <property name="travelHistory" type="java.lang.String">
+            <column name="TRAVEL_HISTORY" />
+        </property>
+        <property name="rtpcrDetails" type="java.lang.String">
+                <column name="RT_PCR_HIS" />
+        </property>
+        <property name="vaccineDetais" type="java.lang.String">
+                <column name="VACCINE_DETAILS" />
+        </property>
+        <property name="leaveType" type="java.lang.String">
+                <column name="leave_type" length="50" />
+        </property>
+        <property name="leaveFrom" type="java.util.Date">
+		            <column name="leave_from" length="40" />
+		</property>
+        <property name="leaveTo" type="java.util.Date">
+		            <column name="leave_to" length="40" />
+		</property>
+		 <property name="heartRate" type="java.lang.Integer">
+                <column name="heart_rate" length="10" />
+        </property>
+         <property name="spO2" type="java.lang.Integer">
+                <column name="spo2" length="10" />
+        </property>
+         <property name="temp" type="java.lang.Float">
+                <column name="temp" length="126" />
+        </property>
+         <property name="signOff" type="java.lang.String">
+                <column name="sign_off" length="1" />
+        </property>
+         <property name="employeeId" type="java.lang.String">
+                <column name="employee_id"  />
+        </property>
+        <property name="generatedBy" type="java.lang.String">
+            <column name="GENERATED_BY" length="40" />
+		</property>
+		<property name="generatedDate" type="java.util.Date">
+		            <column name="GENERATED_DATE" length="40" />
+		</property>
+		<property name="generatedTime" type="java.util.Date">
+		            <column name="GENERATED_TIME" length="40" />
+		</property>
+		
+		
+        
+  </class>
+</hibernate-mapping>

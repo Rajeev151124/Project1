@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- 
+-->
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.AssetSalesTbl" table="asset_sales_tbl " lazy="false">
+        <id name="assetSalesId" type="java.lang.Integer">
+            <column name="asset_sales_id" />
+            <generator class="increment" />
+        </id>
+        <many-to-one name="masterAssetCompanyCodeTbl" class="com.cgsl.neura.bean.MasterAssetCompanyCodeTbl" fetch="select">
+            <column name="asset_company_code_id"  />
+        </many-to-one>
+          <many-to-one name="masterAssetClassTbl" class="com.cgsl.neura.bean.MasterAssetClassTbl" fetch="select">
+            <column name="asset_class_id"  />
+        </many-to-one>
+        <property name="assetManagementDesc" type="java.lang.String">
+            <column name="asset_management_desc" length="1000"/>
+        </property>
+        <property name="amount" type="java.lang.Double">
+            <column name="amount" length="1000"/>
+        </property>
+        <property name="sellingPrice" type="java.lang.Double">
+            <column name="selling_price" length="1000"/>
+        </property>
+        <property name="profitAmount" type="java.lang.Double">
+            <column name="profit_amt" length="1000"/>
+        </property>
+        <property name="lossAmount" type="java.lang.Double">
+            <column name="loss_amt" length="1000"/>
+        </property>
+        <property name="customerName" type="java.lang.String">
+            <column name="customer_name" length="1000"/>
+        </property>
+        <property name="generatedBy" type="java.lang.String">
+            <column name="generated_by" length="4000" />
+        </property>
+         <property name="generatedDateTime" type="java.util.Date">
+            <column name="generated_datetime" length="7" />
+        </property>
+        <property name="updatedBy" type="java.lang.String">
+            <column name="updated_by" />
+        </property>
+        <property name="updatedDateTime" type="java.util.Date">
+            <column name="updated_datetime" />
+            </property>
+    </class>
+</hibernate-mapping>

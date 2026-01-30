@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.NurseShiftHandOverFormTbl" table="nurse_shift_handover_form_tbl" lazy="false">
+         <id name="shiftHandoverId" type="java.lang.Integer">
+            <column name="shift_handover_id" length="15" />
+            <generator class="increment"/>
+        </id>
+		<property name="shiftType" type="java.lang.String">
+			<column name="shift_type" />
+		</property>
+        <property name="shiftDate" type="java.util.Date">
+			<column name="shift_date" length="10" />
+		</property>
+		<property name="fir" type="java.lang.String">
+			<column name="fir" />
+        </property>
+		<property name="remarks" type="java.lang.String">
+			<column name="remarks" />
+		</property> 
+		   <property name="locationId" type="java.lang.Integer">
+            <column name="LOCATION_ID" length="100"/>
+            </property>
+		<property name="dressingMaterials" type="java.lang.String">
+			<column name="dressing_materials" />
+		</property>
+			<property name="medStock" type="java.lang.String">
+			<column name="med_stock" />
+		</property>
+		<property name="logiService" type="java.lang.String">
+			<column name="logi_service" />
+		</property>
+		<property name="letterDoc" type="java.lang.String">
+			<column name="letter_doc" />
+		</property>
+		<property name="complaints" type="java.lang.String">
+			<column name="complaints" />
+		</property>
+		<property name="callEmail" type="java.lang.String">
+			<column name="call_email" />
+		</property>
+		<property name="dutyChange" type="java.lang.String">
+			<column name="duty_change" />
+        </property>
+        <property name="laundry" type="java.lang.String">
+            <column name="laundry" />
+        </property>
+        <property name="ambulanceCall" type="java.lang.String">
+			<column name="ambulance_call" />
+        </property>
+        <property name="deathInfo" type="java.lang.String">
+			<column name="death_info" />
+        </property>
+        <property name="infoDoc" type="java.lang.String">
+			<column name="info_doc" />
+        </property>
+        <property name="givenName" type="java.lang.String">
+			<column name="given_name" />
+        </property>
+        <property name="givenTime" type="java.util.Date">
+			<column name="given_time" length="40" />
+		</property>
+		 <property name="recName" type="java.lang.String">
+			<column name="rec_name" />
+        </property>
+         <property name="recTime" type="java.util.Date">
+			<column name="rec_time" length="40" />
+		</property>
+        <property name="generatedBy" type="java.lang.String">
+			<column name="generated_by" length="40" />
+		</property>
+		<property name="generatedDate" type="java.util.Date">
+			<column name="generated_date" length="40" />
+		</property>
+		<property name="generatedTime" type="java.util.Date">
+			<column name="generated_time" length="40" />
+		</property>
+		
+		
+        
+  </class>
+</hibernate-mapping>

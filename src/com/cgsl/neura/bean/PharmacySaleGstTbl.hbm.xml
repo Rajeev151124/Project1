@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.PharmacySaleGstTbl" table="pharmacy_sale_gst_tbl" lazy="false" >
+        <id name="pharSaleGstId" type="java.lang.Integer">
+            <column name="pharmacy_sale_gst_id" />
+            <generator class="sequence">
+           		 <param name="sequence">pharmacy_sale_gst_tbl_seq</param>
+            </generator>
+        </id>
+		 <many-to-one name="episodeDetailsTbl" class="com.cgsl.neura.bean.EpisodeDetailsTbl" fetch="select">
+            <column name="episode_id" length="15" />
+        </many-to-one>
+		 <many-to-one name="patientDetailsTbl" class="com.cgsl.neura.bean.PatientDetailsTbl" fetch="select">
+            <column name="patient_id" length="15" />
+        </many-to-one>
+		<many-to-one name="cgstTaxId" class="com.cgsl.neura.bean.MasterGstTaxTbl" fetch="select">
+            <column name="cgst_id" />
+        </many-to-one>
+        <many-to-one name="sgstTaxId" class="com.cgsl.neura.bean.MasterGstTaxTbl" fetch="select">
+            <column name="sgst_id" />
+        </many-to-one>
+        <many-to-one name="igstTaxId" class="com.cgsl.neura.bean.MasterGstTaxTbl" fetch="select">
+            <column name="igst_id" />
+        </many-to-one>
+        <property name="cgstItemAmt" type="java.lang.Double">
+            <column name="cgst_amt" />
+        </property>
+         <property name="sgstItemAmt" type="java.lang.Double">
+            <column name="sgst_amt" />
+        </property>
+         <property name="igstItemAmt" type="java.lang.Double">
+            <column name="igst_amt" />
+         </property>
+        <property name="rateWithOutGst" type="java.lang.Double">
+            <column name="rate_without_gst" precision="10" />
+        </property>
+        <property name="captureFrom" type="java.lang.String">
+            <column name="capture_from" length="40" />
+        </property>
+    </class>
+</hibernate-mapping>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- 
+-->
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.AssetServiceSheetTbl" table="asset_Service_Sheet_tbl" lazy="false">
+        <id name="assetServiceSheetid" type="java.lang.Integer">
+            <column name="Asset_Service_Sheet_id" />
+            <generator class="increment" />
+        </id>
+      <property name="warrantyYear" type="java.lang.String">
+            <column name="warranty_year" length="1000"/>
+        </property>
+        <property name="warrantyMonth" type="java.lang.String">
+            <column name="warranty_month" length="1000"/>
+        </property>
+        <property name="serviceStartDate" type="java.util.Date">
+            <column name="service_start_date" length="1000"/>
+        </property>
+        <property name="serviceEndDate" type="java.util.Date">
+            <column name="service_end_date" length="1000"/>
+        </property>
+        <property name="serviceName" type="java.lang.String">
+            <column name="service_company_name" length="1000"/>
+        </property>
+        <property name="mailId" type="java.lang.String">
+            <column name="email_id" length="1000"/>
+        </property>
+        <property name="contactNumber" type="java.lang.String">
+            <column name="contact_no" length="1000"/>
+        </property>
+        <property name="assetAcquisitionDesc" type="java.lang.String">
+            <column name="asset_acquisition_desc" length="1000"/>
+        </property>
+        
+         <many-to-one name="masterAssetCompanyCodeTbl" class="com.cgsl.neura.bean.MasterAssetCompanyCodeTbl" fetch="select">
+            <column name="asset_company_code_id"  />
+        </many-to-one>
+          <many-to-one name="assetManagementTbl" class="com.cgsl.neura.bean.AssetManagementTbl" fetch="select">
+            <column name="asset_management_id"  />
+        </many-to-one>
+         
+        
+    </class>
+</hibernate-mapping>

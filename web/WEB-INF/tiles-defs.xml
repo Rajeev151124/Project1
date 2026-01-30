@@ -1,0 +1,3603 @@
+<?xml version="1.0" encoding="ISO-8859-1" ?>
+<!DOCTYPE tiles-definitions PUBLIC
+          "-//Apache Software Foundation//DTD Tiles Configuration 1.3//EN"
+          "http://jakarta.apache.org/struts/dtds/tiles-config_1_3.dtd">
+<tiles-definitions>
+	<definition name="neuralogin" template="/login/loginPage.jsp">
+		<put name="body" value="/login/loginPage.jsp"/>
+	</definition>	
+	<definition name="logindef" template="/myLayout.jsp">
+		<put name="header" value="/login/header.jsp"/>
+		<put name="menu" value="/login/menu.jsp"/>
+		<put name="footer" value="/login/footer.jsp"/>
+		<put name="body" value="/login/content.jsp"/>
+	</definition>
+	<definition name="forgotPassworddef" template="/login/forgetPassword.jsp">
+		<put name="body" value="/login/forgetPassword.jsp"/>
+	</definition>
+	<definition name="initialdef" template="/login/initialPassword.jsp">
+		<put name="body" value="/login/initialPassword.jsp"/>
+	</definition>
+	 <definition name="superindentDBdef" extends="logindef">		
+		<put name="body" value="/login/superindentDashboard.jsp"/>
+	</definition>
+	<definition name="superindentDBdef1" extends="logindef">		
+		<put name="body" value="/login/superindentCeoDashboard.jsp"/>
+	</definition>
+	 <definition name="superindentDBJimsdef" extends="logindef">		
+		<put name="body" value="/login/jimssuperindentDashboard.jsp"/>
+	</definition>
+	<!--MMFi Integration-->
+	<definition name="mmfiIntegrationdef" extends="logindef">
+		<put name="body" value="/configuration/mmfiIntegration.jsp"/>
+	</definition>
+	<definition name="mmfiIntegrationSearchdef" extends="logindef">
+		<put name="body" value="/configuration/mmfiIntegrationSearch.jsp"/>
+	</definition>
+	<!--Account Determination-->
+	<definition name="accountDeterminationdef" extends="logindef">	
+		<put name="body" value="/configuration/accountDetermination.jsp"/>
+	</definition>
+	<definition name="accountDeterminationSearchdef" extends="logindef">
+		<put name="body" value="/configuration/accountDeterminationSearch.jsp"/>
+	</definition>
+	<definition name="saveManufacturerNamedef" extends="logindef">
+		<put name="body" value="/configuration/manufacturerName.jsp"/>
+	</definition>
+	<definition name="searchManufacturerNamedef" extends="logindef">
+		<put name="body" value="/configuration/manufacturerNameSearch.jsp"/>
+	</definition>
+	<!--Purchse Conditions-->
+	<definition name="purchaseConditionsdef" extends="logindef">
+		<put name="body" value="/configuration/purchseConditions.jsp"/>
+	</definition>
+	<definition name="purchaseConditionsSearchdef" extends="logindef">
+		<put name="body" value="/configuration/purchaseConditionsSearch.jsp"/>
+	</definition>
+	<!--Request For Quotation-->
+	<definition name="reqForQuotdef" extends="logindef">
+		<put name="body" value="/operations/requestForQuotation.jsp"/>
+	</definition>
+	<definition name="reqForQuotSearchdef" extends="logindef">
+		<put name="body" value="/operations/requestForQuotationSearch.jsp"/>
+	</definition>
+	<!--Contract--> <!-- Rk -->
+	<definition name="contractdef" extends="logindef">
+		<put name="body" value="/operations/contract.jsp"/>
+	</definition>
+	<definition name="contractUpdatedef" extends="logindef">
+		<put name="body" value="/operations/contractUpdate.jsp"/>
+	</definition>
+	<!--Purchase Order-->
+	<definition name="purchaseOrderdef" extends="logindef">
+		<put name="body" value="/operations/purchaseOrder.jsp"/>
+	</definition>
+	<definition name="purchaseOrderUpdatedef" extends="logindef">
+		<put name="body" value="/operations/purchaseOrderUpdate.jsp"/>
+	</definition>
+	<!--Invoice Verification-->
+	<definition name="invocieVerificationdef" extends="logindef">
+		<put name="body" value="/operations/invoiceVerification.jsp"/>
+	</definition>
+	<!--Post Out Going Payment-->
+	<definition name="postOutGoinggPaymentdef" extends="logindef">
+		<put name="body" value="/operations/postOutGoingPayment.jsp"/>
+	</definition>
+	<!--Account Document View Payment-->
+	<definition name="accountDocumentViewdef" extends="logindef">
+		<put name="body" value="/finance/accountDocumentView.jsp"/>
+	</definition>
+	<definition name="groupdef" extends="logindef">
+		<put name="body" value="/configuration/group.jsp"/>
+	</definition>
+	<definition name="groupSearchdef" extends="logindef">
+		<put name="body" value="/configuration/groupSearch.jsp"/>
+	</definition>
+	<definition name="serviceEntitydef" extends="logindef">
+		<put name="body" value="/configuration/serviceEntity.jsp"/>
+	</definition>
+	<definition name="serviceEntitySearchdef" extends="logindef">
+		<put name="body" value="/configuration/serviceEntitySearch.jsp"/>
+	</definition>
+	<definition name="serviceEntityAssigndef" extends="logindef">
+		<put name="body" value="/configuration/serviceEntityAssignment.jsp"/>
+	</definition>
+	<definition name="clinicaldef" extends="logindef">
+		<put name="body" value="/clinical/clinicalrecord.jsp"/>
+	</definition>  
+	<definition name="patientdef" extends="logindef">
+		<put name="body" value="/administration/addpatient.jsp"/>
+	</definition>
+	<!-- Department Tiles paths starting -->
+	<definition name="departmentdef" extends="logindef">
+		<put name="body" value="/configuration/department.jsp"/>
+	</definition>
+	<definition name="departmentSearchdef" extends="logindef">
+		<put name="body" value="/configuration/departmentSearch.jsp"/>
+	</definition>
+	<definition name="deptToDivdef" extends="logindef">
+		<put name="body" value="/configuration/departmentAssignment.jsp"/>
+	</definition>
+	<definition name="storedef" extends="logindef">
+		<put name="body" value="/configuration/store.jsp"/>
+	</definition>
+	<definition name="searchStoredef" extends="logindef">
+		<put name="body" value="/configuration/storeSearch.jsp"/>
+	</definition>
+	<definition name="storeToLocdef" extends="logindef">
+		<put name="body" value="/configuration/storeAssignmentToLocation.jsp"/>
+	</definition>
+	<definition name="wardToDeptdef" extends="logindef">
+		<put name="body" value="/configuration/wardAssignmentToDepartment.jsp"/>
+	</definition>
+	<definition name="beddef" extends="logindef">
+		<put name="body" value="/configuration/bed.jsp"/>
+	</definition>
+	<definition name="bedSearchdef" extends="logindef">
+		<put name="body" value="/configuration/bedSearch.jsp"/>
+	</definition>
+	<definition name="bedToActivityAreadef" extends="logindef">
+		<put name="body" value="/configuration/bedToActivityArea.jsp"/>
+	</definition>	
+	<definition name="reasoncodeDef" extends="logindef">
+		<put name="body" value="/configuration/reasonCodes.jsp"/>
+	</definition>
+	<definition name="reasoncodeSerDef" extends="logindef">
+		<put name="body" value="/configuration/reasonCodesSearch.jsp"/>
+	</definition>
+	<!-- Start Phani Configurations Mappings -->
+	<!-- Location -->
+	<definition name="locationDef" extends="logindef">
+		<put name="body" value="/configuration/location.jsp"/>
+	</definition>
+	<definition name="locationSearchDef" extends="logindef">
+		<put name="body" value="/configuration/locationSearch.jsp"/>
+	</definition>
+	<definition name="locToSeAssignDef" extends="logindef">
+		<put name="body" value="/configuration/locToSeAssign.jsp"/>
+	</definition>
+	<definition name="divToLocAssignDef" extends="logindef">
+		<put name="body" value="/configuration/divToLocAssign.jsp"/>
+	</definition>
+	<!-- Activity Area -->
+	<definition name="activityAreaDef" extends="logindef">
+		<put name="body" value="/configuration/activityArea.jsp"/>
+	</definition>
+	<definition name="activityAreaSearchDef" extends="logindef">
+		<put name="body" value="/configuration/activityAreaSearch.jsp"/>
+	</definition>
+	<definition name="activityAreaToWardAssignDef" extends="logindef">
+		<put name="body" value="/configuration/activityAreaToWardAssign.jsp"/>
+	</definition>
+	<!-- Profit Center Hierarchy -->
+	<definition name="profitCenterHierarchyDef" extends="logindef">
+		<put name="body" value="/configuration/profitCenterHierarchy.jsp"/>
+	</definition>
+	<definition name="profitCenterHierarchySearchDef" extends="logindef">
+		<put name="body" value="/configuration/profitCenterHierarchySearch.jsp"/>
+	</definition>
+	<definition name="pchToGroupAssignDef" extends="logindef">
+		<put name="body" value="/configuration/pchToGroupAssign.jsp"/>
+	</definition>
+	<!-- Profit Center Group -->
+	<definition name="profitCenterGroupDef" extends="logindef">
+		<put name="body" value="/configuration/profitCenterGroup.jsp"/>
+	</definition>
+	<definition name="profitCenterGroupSearchDef" extends="logindef">
+		<put name="body" value="/configuration/profitCenterGroupSearch.jsp"/>
+	</definition>
+	<definition name="pcgToPchAssignDef" extends="logindef">
+		<put name="body" value="/configuration/pcgToPchAssign.jsp"/>
+	</definition>
+	<!-- Cost Center Hierarchy -->
+	<definition name="costCenterHierarchyDef" extends="logindef">
+		<put name="body" value="/configuration/costCenterHierarchy.jsp"/>
+	</definition>
+	<definition name="costCenterHierarchySearchDef" extends="logindef">
+		<put name="body" value="/configuration/costCenterHierarchySearch.jsp"/>
+	</definition>
+	<definition name="cchToGroupAssignDef" extends="logindef">
+		<put name="body" value="/configuration/cchToGroupAssign.jsp"/>
+	</definition>
+	<!-- Cost Center Group -->
+	<definition name="costCenterGroupDef" extends="logindef">
+		<put name="body" value="/configuration/costCenterGroup.jsp"/>
+	</definition>
+	<definition name="costCenterGroupSearchDef" extends="logindef">
+		<put name="body" value="/configuration/costCenterGroupSearch.jsp"/>
+	</definition>
+	<definition name="ccgToCchAssignDef" extends="logindef">
+		<put name="body" value="/configuration/ccgToCchAssign.jsp"/>
+	</definition>
+	<!-- Cost Center -->
+	<definition name="costCenterDef" extends="logindef">
+		<put name="body" value="/configuration/costCenter.jsp"/>
+	</definition>
+	<definition name="costCenterSearchDef" extends="logindef">
+		<put name="body" value="/configuration/costCenterSearch.jsp"/>
+	</definition>
+	<!-- Cost Center Assignment -->
+	<definition name="ccToCcgAssignDef" extends="logindef">
+		<put name="body" value="/configuration/costCenterAssignment.jsp"/>
+	</definition>
+	<!-- Condition Types -->
+	<definition name="conditionTypesDef" extends="logindef">
+		<put name="body" value="/configuration/conditionTypes.jsp"/>
+	</definition>
+	<definition name="conditionTypesSearchDef" extends="logindef">
+		<put name="body" value="/configuration/conditionTypesSearch.jsp"/>
+	</definition>
+	<!-- Price Conditions -->
+	<definition name="priceConditionsDef" extends="logindef">
+		<put name="body" value="/configuration/priceConditions.jsp"/>
+	</definition>
+	<definition name="priceConditionsSearchDef" extends="logindef">
+		<put name="body" value="/configuration/priceConditionsSearch.jsp"/>
+	</definition>
+	<!-- Employee To Ward Assignment -->
+	<definition name="employeeToWardAssignDef" extends="logindef">
+		<put name="body" value="/configuration/employeeToWardAssign.jsp"/>
+	</definition>
+	<!-- Vendor ACcount Group -->
+	<definition name="vendorAccountGroupDef" extends="logindef">
+		<put name="body" value="/configuration/vendorAccountGroup.jsp"/>
+	</definition>
+	<definition name="vendorAccountGroupSearchDef" extends="logindef">
+		<put name="body" value="/configuration/vendorAccountGroupSearch.jsp"/>
+	</definition>
+	<!-- End Phani Configurations Mappings --><!-- Start Phani Masters Mappings -->
+	<!-- Customer Master -->
+	<!-- <definition name="customerMasterDef" extends="logindef">
+		<put name="body" value="/master/customerMaster.jsp"/>
+	</definition>
+	<definition name="customerMasterSearchDef" extends="logindef">
+		<put name="body" value="/master/customerMasterSearch.jsp"/>
+	</definition> -->
+	<!-- Material Master -->
+	<definition name="materialMasterDef" extends="logindef">
+		<put name="body" value="/master/materialMaster.jsp"/>
+	</definition>
+	<!--New Material Master flow by vijay(Govind)-->
+	<definition name="mmDef" extends="logindef">
+		<put name="body" value="/master/msMat.jsp"/>
+	</definition>
+	<definition name="materialMasterSearchDef" extends="logindef">
+		<put name="body" value="/master/materialMasterSearch.jsp"/>
+	</definition>
+	<!-- Tax Master -->
+	<definition name="taxMasterDef" extends="logindef">
+		<put name="body" value="/master/taxMaster.jsp"/>
+	</definition>
+	<definition name="taxMasterSearchDef" extends="logindef">
+		<put name="body" value="/master/taxMasterSearch.jsp"/>
+	</definition>
+	<!-- End Phani Masters Mappings --><!-- Start Phani Transactions Mappings -->
+	<!-- Episode -->
+	<definition name="episodeDef" extends="logindef">
+		<put name="body" value="/clinical/episode.jsp"/>
+	</definition>
+	<definition name="episodeSearchDef" extends="logindef">
+		<put name="body" value="/clinical/episodeSearch.jsp"/>
+	</definition>
+	<definition name="episodeClosureDef" extends="logindef">
+		<put name="body" value="/clinical/episodeClosure.jsp"/>
+	</definition>
+	<!-- start of ramu -->
+	<definition name="closedencounterViewDef" extends="logindef">
+		<put name="body" value="/clinical/episodeClosedView.jsp"/>
+	</definition>
+	<!-- end of ramu -->
+	<!-- Doctor WorkList -->
+	<definition name="doctorWorklistDef" extends="logindef">		
+		<put name="body" value="/administration/doctorWorkList.jsp"/>
+	</definition>
+	<!-- PRA WorkList -->
+	<definition name="praWorklistDef" extends="logindef">		
+		<put name="body" value="/administration/praWorkList.jsp"/>
+	</definition>
+	<!-- PA WorkList -->
+	<definition name="paWorklistDef" extends="logindef">		
+		<put name="body" value="/administration/paWorkList.jsp"/>
+	</definition>
+	<definition name="clinicalRecordDashBoardDef" template="/clinical/clinicalRecordDashBoard.jsp">		
+		<put name="body" value="/clinical/clinicalRecordDashBoard.jsp"/>
+	</definition>
+	<definition name="clinicalRecordImagesDef" template="/clinical/clinicalRecordImages.jsp">		
+		<put name="body" value="/clinical/clinicalRecordImages.jsp"/>
+	</definition>
+	<!-- BloodBank WorkList -->
+	<definition name="bloodBankWorklistDef" extends="logindef">		
+		<put name="body" value="/bloodBank/bloodBankWorkList.jsp"/>
+	</definition>
+	<!-- Sandeep -->
+	<definition name="sndTriageDef" template="/clinical/secondaryTriage.jsp">		
+		<put name="body" value="/clinical/secondaryTriage.jsp"/>
+	</definition>
+	<definition name="erCheckOutDef" template="/clinical/erCheckOut.jsp">		
+		<put name="body" value="/clinical/erCheckOut.jsp"/>
+	</definition>
+	<definition name="showClinicalRecordDef" template="/clinical/clinicalNote.jsp">		
+		<put name="body" value="/clinical/clinicalNote.jsp"/>
+	</definition>
+	<definition name="showNeuroClinicalRecordDef" template="/clinical/clinicalNeuroNote.jsp">		
+		<put name="body" value="/clinical/clinicalNeuroNote.jsp"/>
+	</definition>
+	<definition name="showDischargeNoteDef" template="/clinical/dischargeNote.jsp">		
+		<put name="body" value="/clinical/dischargeNote.jsp"/>
+	</definition>
+	<definition name="showMealNoteDef" template="/clinical/mealPlan.jsp">		
+		<put name="body" value="/mealPlan.jsp"/>
+	</definition>
+	<definition name="showRylesTubeFeedDef" template="/clinical/rylesTubeFeedNote.jsp">		
+		<put name="body" value="/rylesTubeFeedNote.jsp"/>
+	</definition>
+	<definition name="showPhysiotherapyDef" template="/clinical/physiotherapyNote.jsp">		
+		<put name="body" value="/physiotherapyNote.jsp"/>
+	</definition>
+	<definition name="closedEpisodeDischargeNoteDef" template="/closedEpisodeDischargePrint.jsp">		
+		<put name="body" value="/closedEpisodeDischargePrint.jsp"/>
+	</definition>
+	<definition name="showIONursingDef" template="/clinical/ioNursing.jsp">		
+		<put name="body" value="/clinical/ioNursing.jsp"/>
+	</definition>
+	<definition name="pharmaWorkListDef" extends="logindef">		
+		<put name="body" value="/administration/pharmacyWorkList.jsp"/>
+	</definition>
+	<definition name="opPharmaWorkListDef" extends="logindef">		
+		<put name="body" value="/administration/opPharmacyWorkList.jsp"/>
+	</definition>
+	<definition name="outPatientPharmacyWLDef" extends="logindef">		
+		<put name="body" value="/administration/outPatientPharmacyWL.jsp"/>
+	</definition>
+	<definition name="ipPharmaWorkListDef" extends="logindef">		
+		<put name="body" value="/administration/ipPharmacyWorkList.jsp"/>
+	</definition>
+	<definition name="ipConsumablesWorkListDef" extends="logindef">		
+		<put name="body" value="/administration/ipConsumablesWorkList.jsp"/> 
+	</definition>
+	<definition name="ipAdmissionDef" extends="logindef">
+		<put name="body" value="/clinical/saveIpAdmission.jsp"/>
+	</definition>
+	<definition name="searchUpdateIpDef" extends="logindef">
+		<put name="body" value="/clinical/searchUpdateIpAdmission.jsp"/>
+	</definition>
+	<definition name="erPharmaWorkListDef" extends="logindef">		
+		<put name="body" value="/administration/erPharmacyWorkList.jsp"/>
+	</definition>
+	<definition name="laboratoryWorkListDef" extends="logindef">		
+		<put name="body" value="/administration/laboratoryWorkList.jsp"/>
+	</definition>
+	<!-- Lab Histopathology Wl -->
+	<definition name="labHistopathologyWLDef" extends="logindef">		
+		<put name="body" value="/clinical/labHistopathologyWorkList.jsp"/>
+	</definition>
+	<definition name="radiotheraphyWorkListDef" extends="logindef">		
+		<put name="body" value="/administration/radiotheraphyWorkList.jsp"/>
+	</definition>
+	
+	<definition name="labsampledetailsWLDef" extends="logindef">		
+		<put name="body" value="/administration/laboratorySampleDetailWorkList.jsp"/>
+	</definition>
+	<definition name="radiologyWorkListDef" extends="logindef">		
+		<put name="body" value="/administration/radiologyWorkList.jsp"/>
+	</definition>
+	<definition name="cardiologyWorkListDef" extends="logindef">		
+		<put name="body" value="/administration/cardiologyWorkList.jsp"/>
+	</definition>
+	<definition name="cardiologydef" template="/cardiologyResults.jsp">		
+		<put name="body" value="/cardiologyResults.jsp"/>
+	</definition>
+	<definition name="cardioPrintResultDef" extends="logindef">		
+		<put name="body" value="/administration/cardiologyPrintResult.jsp"/>
+	</definition>
+	<definition name="cardiologyPrintResultDef" template="/cardiologyResults.jsp">		
+		<put name="body" value="/cardiologyResults.jsp"/>
+	</definition>
+	<!-- Nurse WorkList -->
+	<definition name="nursedef" extends="logindef">		
+		<put name="body" value="/clinical/nursingWorkList.jsp"/>
+	</definition>
+	<!-- Ward Nurse WorkList For OT -->
+	<definition name="otNursedef" extends="logindef">		
+		<put name="body" value="/administration/otWorkListForWard.jsp"/>
+	</definition>
+	<!-- Surgeon WorkList For OT -->
+	<definition name="otSurgeondef" extends="logindef">		
+		<put name="body" value="/administration/otWorkList.jsp"/>
+	</definition>
+	<!-- Advice Admission WorkList -->
+	<definition name="adviceAdmissiondef" extends="logindef">		
+		<put name="body" value="/administration/adviceAdmissions.jsp"/>
+	</definition>
+	<!-- Scrub Nurse WorkList For OT -->
+	<definition name="otScrubNursedef" extends="logindef">		
+		<put name="body" value="/administration/otWorkListForNurse.jsp"/>
+	</definition>
+	<!-- Anaesthetist WorkList For OT -->
+	<definition name="otAnaesthetistdef" extends="logindef">		
+		<put name="body" value="/administration/otWorkListForAnesthesist.jsp"/>
+	</definition>
+	<!-- Operation Theater Mappings -->
+	<!-- PreAnesthesiaCheckup -->
+	<definition name="preAnesthesiaCheckupDef" extends="logindef">
+		<put name="body" value="/clinical/preAnesthesiaCheckup.jsp"/>
+	</definition>
+	<definition name="preAnesthesiaCheckupSearchDef" extends="logindef">
+		<put name="body" value="/clinical/preAnesthesiaCheckupSearch.jsp"/>
+	</definition>
+	<!-- Nursing preOP -->
+	<definition name="nursingPreOPDef" extends="logindef">
+		<put name="body" value="/clinical/nursingPreOP.jsp"/>
+	</definition>
+	<definition name="nursingPreOPSearchDef" extends="logindef">
+		<put name="body" value="/clinical/nursingPreOPSearch.jsp"/>
+	</definition>
+	<!-- Nursing preOP CheckList -->
+	<definition name="nursingPreOPChecklistDef" extends="logindef">
+		<put name="body" value="/clinical/nursingPreOPChecklist.jsp"/>
+	</definition>
+	<definition name="nursingPreOPChecklistSearchDef" extends="logindef">
+		<put name="body" value="/clinical/nursingPreOPChecklistSearch.jsp"/>
+	</definition>
+	<!-- PreOperativeAssessment -->
+	<definition name="preOperativeAssessmentDef" extends="logindef">
+		<put name="body" value="/clinical/preOperativeAssessment.jsp"/>
+	</definition>
+	<definition name="preOperativeAssessmentSearchDef" extends="logindef">
+		<put name="body" value="/clinical/preOperativeAssessmentSearch.jsp"/>
+	</definition>
+	<!-- Nursing IntraOP CheckList -->
+	<definition name="nursingIntraOPChecklistDef" extends="logindef">
+		<put name="body" value="/clinical/nursingIntraOPChecklist.jsp"/>
+	</definition>
+	<!-- Nursing IntraOperative Task -->
+	<definition name="nursingIntraOPTaskDef" extends="logindef">
+		<put name="body" value="/clinical/nursingIntraOPTask.jsp"/>
+	</definition>
+	<!-- AnesthesiaIntraOperativeTask -->
+	<definition name="anesthesiaIntraOPTaskDef" extends="logindef">
+		<put name="body" value="/clinical/anesthesiaIntraOPTask.jsp"/>
+	</definition>
+	<!-- SurgeonNotes -->
+	<!--  <definition name="surgeonNotesDef" extends="logindef">
+		<put name="body" value="/clinical/surgeonNotes.jsp"/>
+	</definition>-->
+	<!-- PACU -->
+	<definition name="pacuDef" extends="logindef">
+		<put name="body" value="/clinical/pacu.jsp"/>
+	</definition>
+	<!-- Nursing PostOP Care -->
+	<definition name="nursingPostOPCareDef" extends="logindef">
+		<put name="body" value="/clinical/nursingPostOPCare.jsp"/>
+	</definition>
+	<!-- End Operation Theater Mappings -->
+	<!-- Financial Discharge WorkList Mappings -->
+	<definition name="financialDischargeWorkListDef" extends="logindef">
+		<put name="body" value="/administration/financialDischargeWorkList.jsp"/>
+	</definition>
+	<definition name="onlinePayWLDef" extends="logindef">
+		<put name="body" value="/administration/onlinePayWL.jsp"/>
+	</definition>
+	<!-- Payment Apportionment WorkList Mappings -->
+	<definition name="paymentApportionmentWorkListDef" extends="logindef">
+		<put name="body" value="/administration/paymentApportionmentWorkList.jsp"/>
+	</definition>
+	<!--  User_Role -->
+	<definition name="roleDef" extends="logindef">
+		<put name="body" value="/administration/role.jsp"/>
+	</definition>
+	<definition name="roleSearchDef" extends="logindef">
+		<put name="body" value="/administration/roleSearch.jsp"/>
+	</definition>
+	<definition name="assgnreportUserDef" extends="logindef">
+		<put name="body" value="/administration/assignReportToUser.jsp"/>
+	</definition>
+	<definition name="roleAssignDef" extends="logindef">
+		<put name="body" value="/administration/roleAssign.jsp"/>
+	</definition>
+	<definition name="employeeDef" extends="logindef">
+		<put name="body" value="/administration/employee.jsp"/>
+	</definition>	
+	<definition name="employeeSearchDef" extends="logindef">
+		<put name="body" value="/administration/employeeSearch.jsp"/>
+	</definition>
+	<definition name="userProfileDef" extends="logindef">
+		<put name="body" value="/administration/userProfile.jsp"/>
+	</definition>	
+	<definition name="userProfileSearchDef" extends="logindef">
+		<put name="body" value="/administration/userProfileSearch.jsp"/>
+	</definition>
+	<!-- End Phani Transactions Mappings--><!-- Start Phani Operations Mappings -->
+	<!-- Pharmacy Stock Issue -->
+	<definition name="pharmacyStockIssueDef" extends="logindef">
+		<put name="body" value="/operations/pharmacyStockIssue.jsp"/>
+	</definition>
+	<!-- Pharmacy Stock Issue OPD-->
+	<definition name="pharmacyStockIssueOPDDef" extends="logindef">
+		<put name="body" value="/operations/pharmacyStockIssueOPD.jsp"/>
+	</definition>
+	<definition name="pharmacyStockIssueOutPatientDef" extends="logindef">
+		<put name="body" value="/operations/pharmacyStockIssueForOPatient.jsp"/>
+	</definition>
+	<definition name="pharmacyStockIssueIPPatientDef" extends="logindef">
+		<put name="body" value="/operations/pharmacyStockIssueForIPPatient.jsp"/>
+	</definition>
+	<definition name="pharmacyStockIssueEMGPatientDef" extends="logindef">
+		<put name="body" value="/operations/pharmacyStockIssueForEmgPatient.jsp"/>
+	</definition>
+	<!-- Pharmacy Stock Return -->
+	<definition name="pharmacyStockReturnDef" extends="logindef">
+		<put name="body" value="/operations/pharmacyStockReturn.jsp"/>
+	</definition>
+	<!-- Pharmacy Stock Issue IPD -->
+	<definition name="pharmacyStockIssueIPDDef" extends="logindef">
+		<put name="body" value="/operations/pharmacyStockIssueIPD.jsp"/>
+	</definition>
+	<!-- Pharmacy Stock Issue Emg -->
+	<definition name="pharmacyStockIssueEMGDef" extends="logindef">
+		<put name="body" value="/operations/pharmacyStockIssueEmg.jsp"/>
+	</definition>
+	<!-- Pharmacy Stock Return IPD -->
+	<definition name="ipPharmacyStockReturnDef" extends="logindef">
+		<put name="body" value="/operations/ipPharmacyStockReturn.jsp"/>
+	</definition>
+	<definition name="ipPharmacyStockReturnConfirmDef" extends="logindef">
+		<put name="body" value="/operations/ipPharmacyStockReturnConfirm.jsp"/>
+	</definition>
+	<!-- End Phani Operations Mappings--><!-- Start Phani Finance Mappings -->
+	<definition name="glAccountPostingDef" extends="logindef">
+		<put name="body" value="/finance/glAccountPosting.jsp"/>
+	</definition>
+	<definition name="changePayerPlanDef" extends="logindef">
+		<put name="body" value="/finance/changePayerPlan.jsp"/>
+	</definition>
+	<!-- End Phani Finance Mappings  -->
+	<!-- End Phani Mappings -->	
+	<definition name="chartOfAccdef" extends="logindef">
+		<put name="body" value="/configuration/chartOfAccount.jsp"/>
+	</definition>
+	<definition name="chartOfAccSearchdef" extends="logindef">
+		<put name="body" value="/configuration/chartOfAccountSearch.jsp"/>
+	</definition>
+	<definition name="assignCOAtoSerEtydef" extends="logindef">
+		<put name="body" value="/configuration/serviceEntityToCOAssignment.jsp"/>
+	</definition>
+	<definition name="accountGroupdef" extends="logindef">
+		<put name="body" value="/configuration/accountGroup.jsp"/>
+	</definition>
+	<definition name="accountGroupSearchdef" extends="logindef">
+		<put name="body" value="/configuration/accountGroupSearch.jsp"/>
+	</definition>
+	<definition name="accountGroupAssigndef" extends="logindef">
+		<put name="body" value="/configuration/accountGroupToGLAssignment.jsp"/>
+	</definition>
+	<definition name="glAccountdef" extends="logindef">
+		<put name="body" value="/configuration/glAccount.jsp"/>
+	</definition>
+	<definition name="glAccountSearchdef" extends="logindef">
+		<put name="body" value="/configuration/gLAccountSearch.jsp"/>
+	</definition>
+	<definition name="documentTypedef" extends="logindef">
+		<put name="body" value="/configuration/documentType.jsp"/>
+	</definition>
+	<definition name="documentTypeSearchdef" extends="logindef">
+		<put name="body" value="/configuration/documentTypeSearch.jsp"/>
+	</definition>
+	<definition name="transactionTypedef" extends="logindef">
+		<put name="body" value="/configuration/transactionType.jsp"/>
+	</definition>
+	<definition name="transactionTypeSearchdef" extends="logindef">
+		<put name="body" value="/configuration/transactionTypeSearch.jsp"/>
+	</definition>
+	<definition name="transTyptToDocTypeAssigndef" extends="logindef">
+		<put name="body" value="/configuration/transationDocumentAssignment.jsp"/>
+	</definition>
+	<definition name="paymentTermdef" extends="logindef">
+		<put name="body" value="/configuration/paymentTerms.jsp"/>
+	</definition>
+	<definition name="paymentTermSearchdef" extends="logindef">
+		<put name="body" value="/configuration/paymentTermsSearch.jsp"/>
+	</definition>
+	<definition name="fiscalVariantdef" extends="logindef">
+		<put name="body" value="/configuration/fiscalVariant.jsp"/>
+	</definition>
+	<definition name="fiscalVariantSearchdef" extends="logindef">
+		<put name="body" value="/configuration/fiscalVariantSearch.jsp"/>
+	</definition>
+	<definition name="companyToFydef" extends="logindef">
+		<put name="body" value="/configuration/companyToFVAssignment.jsp"/>
+	</definition>
+	<definition name="accountKeydef" extends="logindef">
+		<put name="body" value="/configuration/accountKey.jsp"/>
+	</definition>
+	<definition name="accountKeySearchdef" extends="logindef">
+		<put name="body" value="/configuration/accountKeySearch.jsp"/>
+	</definition>
+	<definition name="movementTypedef" extends="logindef">
+		<put name="body" value="/configuration/movementType.jsp"/>
+	</definition>
+	<definition name="movementTypeSearchdef" extends="logindef">
+		<put name="body" value="/configuration/movementTypeSearch.jsp"/>
+	</definition>
+	<definition name="movementTypeAssigndef" extends="logindef">
+		<put name="body" value="/configuration/movementTypeAssign.jsp"/>
+	</definition>
+	<definition name="movementTypeAssignSearchdef" extends="logindef">
+		<put name="body" value="/configuration/movementTypeAssignSearch.jsp"/>
+	</definition>
+	<definition name="valuationClassdef" extends="logindef">
+		<put name="body" value="/configuration/valuationClass.jsp"/>
+	</definition>
+	<definition name="valuationClassSearchdef" extends="logindef">
+		<put name="body" value="/configuration/valuationClassSearch.jsp"/>
+	</definition>
+	<definition name="buyingGroupdef" extends="logindef">
+		<put name="body" value="/configuration/buyingGroup.jsp"/>
+	</definition>
+	<definition name="buyingGroupSearchdef" extends="logindef">
+		<put name="body" value="/configuration/buyingGroupSearch.jsp"/>
+	</definition>
+	<definition name="statusTypesdef" extends="logindef">
+		<put name="body" value="/configuration/statusTypes.jsp"/>
+	</definition>
+	<definition name="statusTypesSearchdef" extends="logindef">
+		<put name="body" value="/configuration/statusTypesSearch.jsp"/>
+	</definition>
+	<definition name="postingPerioddef" extends="logindef">
+		<put name="body" value="/configuration/postingPeriod.jsp"/>
+	</definition>
+	<definition name="postingPeriodSearchdef" extends="logindef">
+		<put name="body" value="/configuration/postingPeriodSearch.jsp"/>
+	</definition>	
+	<definition name="postingPeriodVardef" extends="logindef">
+		<put name="body" value="/configuration/postingPeriodVariant.jsp"/>
+	</definition>
+	<definition name="postingPeriodVarSearchdef" extends="logindef">
+		<put name="body" value="/configuration/postingPeriodVariantSearch.jsp"/>
+	</definition>	
+	<definition name="companyToPydef" extends="logindef">
+		<put name="body" value="/configuration/companyToPPVAssignment.jsp"/>
+	</definition>	
+	<definition name="openPostingPerioddef" extends="logindef">
+		<put name="body" value="/configuration/openclosepostingPeriod.jsp"/>
+	</definition>
+	<definition name="openPostingPeriodSearchdef" extends="logindef">
+		<put name="body" value="/configuration/openclosePostingPeriodSearch.jsp"/>
+	</definition>	
+	<definition name="testGroupdef" extends="logindef">
+		<put name="body" value="/configuration/testGroup.jsp"/>
+	</definition>
+	<definition name="testGroupSearchdef" extends="logindef">
+		<put name="body" value="/configuration/testGroupSearch.jsp"/>
+	</definition>
+	<definition name="testdef" extends="logindef">
+		<put name="body" value="/configuration/test.jsp"/>
+	</definition>
+	<definition name="testSearchdef" extends="logindef">
+		<put name="body" value="/configuration/testSearch.jsp"/>
+	</definition>
+	<definition name="accountAssignmentdef" extends="logindef">
+		<put name="body" value="/configuration/accountAssignment.jsp"/>
+	</definition>
+	<definition name="accountAssignmentSearchdef" extends="logindef">
+		<put name="body" value="/configuration/accountAssignmentSearch.jsp"/>
+	</definition>
+	<definition name="testParameterdef" extends="logindef">
+		<put name="body" value="/configuration/testParameter.jsp"/>
+	</definition>
+	<definition name="dischargeSummarydef" extends="logindef">
+		<put name="body" value="/configuration/dischargeSummary.jsp"/>
+	</definition>
+	<!--  Added for Search/Update DS by TALLA.SAIRAM -->
+	<definition name="searchDischargeSummaryDisdef" extends="logindef">
+		<put name="body" value="/configuration/dischargeSumSearchDis.jsp"/>
+	</definition>
+	<definition name="dischargeSummaryDisdef" extends="logindef">
+		<put name="body" value="/configuration/dischargeSummaryDis.jsp"/>
+	</definition>
+	<!--  END of Search/Update DS by TALLA.SAIRAM -->
+	<definition name="testParameterSearchdef" extends="logindef">
+		<put name="body" value="/configuration/testParameterSearch.jsp"/>
+	</definition>
+	<definition name="searchDischargeSummaryNewdef" template="/configuration/dischargeSumSearch.jsp">
+		<put name="body" value="/configuration/dischargeSumSearch.jsp"/>
+	</definition>
+	<definition name="testParameterAssigndef" extends="logindef">
+		<put name="body" value="/configuration/testParameterAssignment.jsp"/>
+	</definition>
+	<!-- Start Ramesh Mappings -->
+	<definition name="materialGrupdef" extends="logindef">
+		<put name="body" value="/configuration/materialGroup.jsp"/>
+	</definition>
+	<definition name="materialGroupSearchDef" extends="logindef">
+		<put name="body" value="/configuration/materialGroupSearch.jsp"/>
+	</definition>
+	<definition name="materialGroupSearchDef" extends="logindef">
+		<put name="body" value="/configuration/materialGroupSearch.jsp"/>
+	</definition>
+	<definition name="materialGroupToLocationDef" extends="logindef">
+		<put name="body" value="/configuration/materialGroupToLocation.jsp"/>
+	</definition>
+	<!-- Start Customer Account Group Action Mappings -->
+		<definition name="customerAccountGroupDef" extends="logindef">
+		<put name="body" value="/configuration/customerAccountGroup.jsp"/>
+	</definition>
+	<definition name="customerAccountGroupSearchDef" extends="logindef">
+		<put name="body" value="/configuration/customerAccountGroupSearch.jsp"/>
+	</definition>
+	<!--  End of Customer Account Group Action Mappings -->	
+	<!-- End Ramesh Mappings -->
+	<!-- Material Type -->
+	<!-- <definition name="materialTypedef" extends="logindef">
+		<put name="body" value="/configuration/materialType.jsp"/>
+	</definition>	 -->
+	 <!-- start of varshini code -->
+    <definition name="materialTypedef" extends="logindef">
+	   <put name="body" value="/configuration/materialTypeSp.jsp"/>
+    </definition>
+	 <definition name="materialTypeSearchdef" extends="logindef">
+		<put name="body" value="/configuration/materialTypeSpSearch.jsp"/>
+	</definition> 
+	<!-- Unit Of Measure -->
+	 <definition name="uomSpdef" extends="logindef">
+	   <put name="body" value="/configuration/unitOfMeasure.jsp"/>
+    </definition>
+	<definition name="uomSearchdef" extends="logindef">
+	   <put name="body" value="/configuration/unitOfMeasureSearch.jsp"/>
+    </definition>
+    <!-- Antibiotics -->
+    <definition name="antibioticsDef" extends="logindef">
+	   <put name="body" value="/configuration/antibiotic.jsp"/>
+    </definition>
+    <definition name="antibioticsSearchDef" extends="logindef">
+	   <put name="body" value="/configuration/antibioticSearch.jsp"/>
+    </definition>
+     <definition name="orgaAntibioticDef" extends="logindef">
+	   <put name="body" value="/configuration/orgaAntibiotic.jsp"/>
+    </definition>
+	<!-- <definition name="materialTypeSearchdef" extends="logindef">
+		<put name="body" value="/configuration/materialTypeSearch.jsp"/>
+	</definition>	 -->
+	<!--  Start Controlling Area Mapping -->
+	<definition name="contrlAreaDef" extends="logindef">
+		<put name="body" value="/configuration/controllingArea.jsp"/>
+	</definition>
+	<definition name="contrlAreaSearchdef" extends="logindef">
+		<put name="body" value="/configuration/controllingAreaSearch.jsp"/>
+	</definition>
+	<definition name="seToContAreadef" extends="logindef">
+		<put name="body" value="/configuration/serviceEntityToControlAreaAssignment.jsp"/>
+	</definition>
+	<!--  End Of Controlling Area Mapping -->
+	<definition name="costCompStructuredef" extends="logindef">
+		<put name="body" value="/configuration/costComponentStructure.jsp"/>
+	</definition>
+	<definition name="costCompStructureSearchdef" extends="logindef">
+		<put name="body" value="/configuration/costComponentStructureSearch.jsp"/>
+	</definition>
+	<definition name="costComponentdef" extends="logindef">
+		<put name="body" value="/configuration/costComponent.jsp"/>
+	</definition>
+	<definition name="costComponentSearchdef" extends="logindef">
+		<put name="body" value="/configuration/costComponentSearch.jsp"/>
+	</definition>
+	<definition name="costCompToGlAccAssigndef" extends="logindef">
+		<put name="body" value="/configuration/costCompToGLAccAssignment.jsp"/>
+	</definition>
+	<definition name="costCompToGlAccAssignSearchdef" extends="logindef">
+		<put name="body" value="/configuration/costCompToGLAccAssignmentSearch.jsp"/>
+	</definition>
+	<definition name="costCompToValClassdef" extends="logindef">
+		<put name="body" value="/configuration/costComponentToValClassAssign.jsp"/>
+	</definition>
+	<definition name="costCompToValClassSearchdef" extends="logindef">
+		<put name="body" value="/configuration/costComponentToValClassAssignSearch.jsp"/>
+	</definition>
+	<!--  Start purchaseUnit Mapping -->
+	<definition name="purchaseUnitDef" extends="logindef">
+		<put name="body" value="/configuration/purchasingUnit.jsp"/>
+	</definition>
+	<definition name="purchaseUnitSearchdef" extends="logindef">
+		<put name="body" value="/configuration/purchasingUnitSearch.jsp"/>
+	</definition>
+	<definition name="seToPunitdef" extends="logindef">
+		<put name="body" value="/configuration/purchasingUnitAssignment.jsp"/>
+	</definition>
+	<!--  End Of purchaseUnit Mapping -->
+	<!--  Start Sales Organization Mapping -->
+	<definition name="salesOrgDef" extends="logindef">
+		<put name="body" value="/configuration/salesOrganization.jsp"/>
+	</definition>
+	<definition name="salesOrgSearchdef" extends="logindef">
+		<put name="body" value="/configuration/salesOrgSearch.jsp"/>
+	</definition>	
+	<definition name="salesOrgDivDef" extends="logindef">
+		<put name="body" value="/configuration/salesToDivAssign.jsp"/>
+	</definition>
+	<definition name="seTosalesOrgdef" extends="logindef">
+		<put name="body" value="/configuration/seToSalesOrgAssign.jsp"/>
+	</definition>
+	<definition name="salesOrgRefDef" extends="logindef">
+		<put name="body" value="/configuration/salesToRefMediumAssign.jsp"/>
+	</definition>
+	<!--  End Of Sales Organization Mapping -->
+    <!-- Ramesh mapping Start -->
+		<!--  Start Roster module mapping  -->
+		<definition name="rosterDef" extends="logindef">
+		<put name="body" value="/administration/roasterCreation.jsp"/>
+		</definition>
+		<definition name="rosterupDef" extends="logindef">
+		<put name="body" value="/administration/roasterUpdate.jsp"/>
+		</definition>
+		<definition name="rosterSearchDef" extends="logindef">
+		<put name="body" value="/administration/rosterSearch.jsp"/>
+		</definition>
+		<!--  Ending Roster module mapping  -->
+		<!--  start   Patient Allergy in Clinical Module  -->
+		<definition name="allergyDef" extends="logindef">
+		<put name="body" value="/clinical/patientAllergy.jsp"/>
+		</definition>
+		<!--  Ending Patient Allergy in Clinical Module  -->
+	<!-- Ramesh mapping Ending  -->
+  	<!-- Administation module started -->
+	<!-- Patient registration-->
+	<definition name="patientRegistrationdef" extends="logindef">
+		<put name="body" value="/administration/patientRegistration.jsp"/>
+	</definition>
+	<definition name="patientRegistrationSearchdef" extends="logindef">
+		<put name="body" value="/administration/patientRegistrationSearch.jsp"/>
+	</definition>
+	<definition name="dietDef" extends="logindef">
+		<put name="body" value="/clinical/dietPlan.jsp"/>
+	</definition>
+	<definition name="dietPlanSerDef" extends="logindef">
+		<put name="body" value="/clinical/dietPlanSearch.jsp"/>
+	</definition>
+	<definition name="equipDef" extends="logindef">
+		<put name="body" value="/master/equipment.jsp"/>
+	</definition>
+	<definition name="equipSerDef" extends="logindef">
+		<put name="body" value="/master/equipmentSearch.jsp"/>
+	</definition>
+	<definition name="payerPlanDef" extends="logindef">
+		<put name="body" value="/configuration/payerplan.jsp"/>
+	</definition>
+	<definition name="payerPlanSerDef" extends="logindef">
+		<put name="body" value="/configuration/searchPayerPlan.jsp"/>
+	</definition>
+	<definition name="vendorDef" extends="logindef">
+		<put name="body" value="/master/vendorMaster.jsp"/>
+	</definition>
+	<definition name="vendorSerDef" extends="logindef">
+		<put name="body" value="/master/vendorSearch.jsp"/>
+	</definition>
+	<!-- End of Patient registration-->
+	<!-- Book Bed-->
+	<definition name="bookBeddef" extends="logindef">
+		<put name="body" value="/administration/bookBed.jsp"/>
+	</definition>
+	<!-- Book Bed-->
+	<!-- Cancel Bed-->
+	<definition name="cancelbeddef" extends="logindef">
+		<put name="body" value="/administration/cancelBed.jsp"/>
+	</definition>
+	<!-- End of cancel Bed-->
+	<!--  start   Clinical Record -->
+	<definition name="clinicalRecordDef" extends="logindef">
+		<put name  ="body" value="/clinical/clinicalRecord.jsp"/>
+	</definition>
+	<definition name="icdCodeSearchdef" extends="logindef">
+		<put name="body" value="/ICDSearchSFS.jsp"/>
+	</definition>
+	<definition name="cptCodeSearchdef" extends="logindef">
+		<put name="body" value="/procedureSearchSFS.jsp"/>
+	</definition>
+	<definition name="clinicalRecordSearchDef" extends="logindef">
+		<put name  ="body" value="/clinical/clinicalRecordSearch.jsp"/>
+	</definition>
+	<definition name="clinicalRecordSearchDef" extends="logindef">
+		<put name  ="body" value="/clinical/clinicalRecordSearch.jsp"/>
+	</definition>
+	<definition name="clinicalRecordDisplayDef" extends="logindef">
+		<put name  ="body" value="/clinical/dispalyclinicalrecord.jsp"/>
+	</definition>
+	<!--   End of  Clinical Record -->
+	<!-- Transfer Bed-->
+	<definition name="transferbeddef" extends="logindef">
+		<put name="body" value="/administration/transferBed.jsp"/>
+	</definition>
+	<!-- End of Transfer Bed-->
+	<!--Payment-->
+<!--   	<definition name="paymentdef" extends="logindef">
+		<put name="body" value="/finance/payment.jsp"/>
+	</definition> -->
+	<definition name="ipdPaymentdef" extends="logindef">
+		<put name="body" value="/finance/payment.jsp"/>
+	</definition> 
+ 	<definition name="paymentdef" extends="logindef">
+		<put name="body" value="/finance/billPayment.jsp"/>
+	</definition>
+	<definition name="Rtpaymentdef" extends="logindef">
+		<put name="body" value="/finance/RtbillPayment.jsp"/>
+	</definition>
+	<definition name="RTbillingDef" extends="logindef">
+		<put name="body" value="/finance/RtPatientBilling.jsp"/>
+	</definition>
+ 	<definition name="billReprintdef" extends="logindef">
+		<put name="body" value="/finance/billReprint.jsp"/>
+	</definition>	
+	<!-- dischargeSumPrint Added by Bimal-->
+	<definition name="dischargeSummaryPrintdef" extends="logindef">
+		<put name="body" value="/clinical/dischargeSummaryPrint.jsp"/>
+	</definition>	
+   <!-- added for insurance cover letter by vijaykumar.t -->
+	<definition name="InsuranceCoverletterdef" extends="logindef">
+		<put name="body" value="/finance/InsuranceCoverletter.jsp"/>
+	</definition> 	
+	<definition name="SaveInsuranceCoverAddressdef" extends="logindef">
+		<put name="body" value="/configuration/saveInsuranceCoverAddress.jsp"/>
+	</definition> 
+	<definition name="SearchUpdateInsuranceCoverAddressdef" extends="logindef">
+		<put name="body" value="/configuration/searchUpdateInsuranceCoverAddress.jsp"/>
+	</definition> 	
+	<!-- added for insurance cover letter by vijaykumar.t -->
+ 	<definition name="corporateDef" extends="logindef">
+		<put name="body" value="/finance/corporate.jsp"/>
+	</definition>
+	<definition name="changeSerPriceDef" extends="logindef">
+		<put name="body" value="/finance/changeServicePrice.jsp"/>
+	</definition>
+	<definition name="partialPaymentDef" template="/finance/partialPayment.jsp">
+		<put name="body" value="/finance/partialPayment.jsp"/>
+	</definition> 	
+	<definition name="opSavepaymentdef" extends="logindef">
+		<put name="body" value="/finance/outPatientReceipt.jsp"/>
+	</definition>
+	<definition name="ipSavepaymentdef" extends="logindef">
+		<put name="body" value="/finance/receipt.jsp"/>
+	</definition>
+	<definition name="ipAdvSavepaymentdef" extends="logindef">
+		<put name="body" value="/finance/inPatientAdvanceReceipt.jsp"/>
+	</definition>
+	<definition name="RtSavepaymentdef" extends="logindef">
+		<put name="body" value="/finance/receipt.jsp"/>
+	</definition>
+	<definition name="RtAdvSavepaymentdef" extends="logindef">
+		<put name="body" value="/finance/inPatientAdvanceReceipt.jsp"/>
+	</definition>
+<!-- 	<definition name="disHeaddef" extends="logindef">
+		<put name="body" value="/finance/discountType.jsp"/>
+	</definition> -->
+	<definition name="disHeaddef" extends="logindef">
+		<put name="body" value="/finance/discountTypes.jsp"/>
+	</definition>	
+	<definition name="outBillingdef" extends="logindef">
+		<put name="body" value="/finance/PatientBilling.jsp"/>
+	</definition>
+	<definition name="refunddef" extends="logindef">
+		<put name="body" value="/finance/refund.jsp"/>
+	</definition>
+<!-- 	<definition name="ceditNotedef" extends="logindef">
+		<put name="body" value="/finance/creditNote.jsp"/>
+	</definition> -->
+	<definition name="ipdRefundDef" extends="logindef">
+		<put name="body" value="/finance/ipdRefund.jsp"/>
+	</definition>
+	<definition name="pharmacyBillingdef" extends="logindef">
+		<put name="body" value="/finance/pharmacyBilling.jsp"/>
+	</definition>
+	<definition name="InPatBillingDef" extends="logindef">	
+		<put name="body" value="/finance/inPatientBilling.jsp"/>
+	</definition>
+	<definition name="finalBillDef" extends="logindef">	
+		<put name="body" value="/finance/finalBill.jsp"/>
+	</definition>
+	<definition name="payerBillDef" extends="logindef">	
+		<put name="body" value="/finance/payerBill.jsp"/>
+	</definition>
+	<definition name="finalRecieptDef" extends="logindef">	
+		<put name="body" value="/finance/finalReceipt.jsp"/>
+	</definition>
+	<definition name="authorizeBillingDef" extends="logindef">	
+		<put name="body" value="/finance/authorize.jsp"/>
+	</definition>
+	<!-- Gopi For Op Pharmacy Authorization -->
+	<definition name="authorizeBillingOpPharmacyDef" extends="logindef">	
+		<put name="body" value="/finance/authorizeOpPharmacy.jsp"/>
+	</definition>
+	<definition name="ipauthorizeBillingDef" extends="logindef">	
+		<put name="body" value="/finance/ipAuthorizePayment.jsp"/>
+	</definition>
+	<!--End of Payment-->
+	<!--lab Start -->
+	<!-- <definition name="labSampleDif" extends="logindef">
+		<put name="body" value="/clinical/searchLabSamplecollection.jsp"/>
+	</definition> -->
+	<definition name="labSampleDif" extends="logindef">
+		<put name="body" value="/clinical/labSamleCollection.jsp"/>
+	</definition>
+	<definition name="labSampleAckDef" extends="logindef">
+		<put name="body" value="/clinical/labAcknowledgement.jsp"/>
+	</definition>
+	<definition name="labSampleAckIntigraDef" extends="logindef">
+		<put name="body" value="/clinical/labAcknowledge.jsp"/>
+	</definition>
+	<definition name="labResultIntigraDef" extends="logindef">
+		<put name="body" value="/clinical/labResultSearch.jsp"/>
+	</definition>
+	<definition name="labAuthIntigraDef" extends="logindef">
+		<put name="body" value="/clinical/labAuthorizationSearch.jsp"/>
+	</definition>
+	<definition name="labPrintResultDef" extends="logindef">
+		<put name="body" value="/clinical/labPrintResult.jsp"/>
+	</definition>
+	<!--lab end -->
+	<!-- Start Scheduling -->
+	<definition name="scheduledef" extends="logindef">
+		<put name="body" value="/administration/bookScheduling.jsp"/>
+	</definition>
+	<definition name="otRequestdef" extends="logindef">
+		<put name="body" value="/administration/otRequestForm.jsp"/>
+	</definition>
+	<definition name="otRequestSearchdef" extends="logindef">
+		<put name="body" value="/administration/otRequestSearch.jsp"/>
+	</definition>
+	<definition name="otScheduledef" extends="logindef">
+		<put name="body" value="/administration/otBookingStatus.jsp"/>
+	</definition>	
+	<!-- End Scheduling -->
+	<!-- Start Worklist -->
+	<definition name="cashierdef" extends="logindef">
+		<put name="body" value="/administration/cashierWorkList.jsp"/>
+	</definition>
+	<definition name="servicedef" extends="logindef">
+		<put name="body" value="/administration/serviceWorkList.jsp"/> 
+	</definition>
+	<definition name="pharmacydef" extends="logindef">
+		<put name="body" value="/administration/pharmacyWorkList.jsp"/> 
+	</definition>
+	<!-- End Worklist -->
+	<!-- Theme -->
+	<definition name="themedef" extends="logindef">
+		<put name="body" value="/theme/theme.jsp"/>
+	</definition>
+	<!-- End Theme -->
+	<!-- Start Radiology mappings -->
+	<definition name="radiologydef" extends="logindef">
+		<put name="body" value="/clinical/radiologyAcknowledgement.jsp"/>
+	</definition>
+	<definition name="radiologAuthoriResultdef" extends="logindef">
+		<put name="body" value="/clinical/radiologyAuthorization.jsp"/>
+	</definition>
+	<definition name="radiologyAuthoriDef" extends="logindef">
+		<put name="body" value="/clinical/radiologyAuthorization.jsp"/>
+	</definition>
+	<definition name="radiologyPrintdef" extends="logindef">
+		<put name="body" value="/clinical/radiologyPrintSearch.jsp"/>
+	</definition>
+	<definition name="radiologyResultDef" extends="logindef">
+		<put name="body" value="/clinical/radResultsEntrySearch.jsp"/>
+	</definition>
+	<!-- End Radiology mappings -->
+	
+	
+	
+	<!-- Start Cardiology mappings -->
+	<definition name="cardiologyModuledef" extends="logindef">
+		<put name="body" value="/clinical/cardiologyAcknowledgement.jsp"/>
+	</definition>
+	<definition name="cardiologAuthoriResultdef" extends="logindef">
+		<put name="body" value="/clinical/cardiologyAuthorization.jsp"/>
+	</definition>
+	<definition name="cardiologyAuthoriDef" extends="logindef">
+		<put name="body" value="/clinical/cardiologyAuthorization.jsp"/>
+	</definition>
+	<definition name="cardiologyPrintdef" extends="logindef">
+		<put name="body" value="/clinical/cardiologyPrintSearch.jsp"/>
+	</definition>
+	<definition name="cardiologyResultDef" extends="logindef">
+		<put name="body" value="/clinical/cardResultsEntrySearch.jsp"/>
+	</definition>
+	<!-- End of Cardiology mappings -->
+	
+	
+	<!--Anil Radiology-->
+	<definition name="radResultDef" extends="logindef">
+		<put name="body" value="/clinical/radiologyResultSearch.jsp"/>
+	</definition>
+	<!--Stock Overview-->
+	<definition name="stockOverviewReportDef" extends="logindef">
+		<put name="body" value="/Reports/stockOverViewReport.jsp"/>
+	</definition>	
+	<!-- Start Nursing  mappings -->
+	<definition name="nurseAssessmentDef" extends="logindef">
+		<put name="body" value="/clinical/nurseAssessment.jsp"/>
+	</definition>
+	<definition name="nurseAssessmentSearchDef" extends="logindef">
+		<put name  ="body" value="/clinical/nurseAssessmentSearch.jsp"/>
+	</definition>
+	<definition name="nursingVitalsDef" extends="logindef">
+		<put name  ="body" value="/clinical/vitals.jsp"/>
+	</definition>	
+	<definition name="erWorkListDef" extends="logindef">
+		<put name  ="body" value="/clinical/erworklist.jsp"/>
+	</definition>
+	<definition name="erCheckOutWLDef" extends="logindef">
+		<put name  ="body" value="/administration/erCheckOutWorkList.jsp"/>
+	</definition>
+	<definition name="recentListDef" extends="logindef">
+		<put name  ="body" value="/clinical/recentaccesspatient.jsp"/>
+	</definition>	
+	<definition name="nursingWorkListDef" extends="logindef">
+		<put name  ="body" value="/clinical/nursingWorkList.jsp"/>
+	</definition>
+	<definition name="erToIpTransferDef" extends="logindef">
+		<put name  ="body" value="/administration/eRToIpTransferWL.jsp"/>
+	</definition>
+	<definition name="opNursingWorkListDef" extends="logindef">
+		<put name  ="body" value="/administration/opNursingWorkList.jsp"/>
+	</definition>
+	<definition name="nursingIODef" extends="logindef">
+		<put name  ="body" value="/clinical/createIONursing.jsp"/>
+	</definition>
+	<definition name="nurseIOSearchDef" extends="logindef">
+		<put name  ="body" value="/clinical/ioNursingSearch.jsp"/>
+	</definition>
+	<!--  End Nursing  mappings -->
+	<definition name="admissioncheckDef" extends="logindef">
+		<put name="body" value="/clinical/admissionCheckList.jsp"/>
+	</definition>
+	<definition name="admissioncheckSearchDef" extends="logindef">
+		<put name="body" value="/clinical/admissionCheckListSearch.jsp"/>
+	</definition>
+    <definition name="laborChecklistDef" extends="logindef">
+		<put name="body" value="/clinical/laborCheckList.jsp"/>
+	</definition>
+	 <definition name="searchLaborChecklistDef" extends="logindef">
+		<put name="body" value="/clinical/laborCheckListSearch.jsp"/>
+	</definition>
+    <definition name="stage1Def" extends="logindef">
+		<put name="body" value="/clinical/stageOne.jsp"/>
+	</definition>
+	 <definition name="stage2Def" extends="logindef">
+		<put name="body" value="/clinical/stageTwo.jsp"/>
+	</definition>
+	 <definition name="allStagesDef" extends="logindef">
+		<put name="body" value="/clinical/maternitySearch.jsp"/>
+	</definition>		
+    <definition name="diabeticChartDef" extends="logindef">
+		<put name="body" value="/clinical/nursingDiabeticChart.jsp"/>
+	</definition>
+	<definition name="diabeticChartSearchDef" extends="logindef">
+		<put name="body" value="/clinical/diabeticChartSearch.jsp"/>
+	</definition>
+	<!--Start of Payment Apportument-->
+	<definition name="paymentapportionmentDef" extends="logindef">
+		<put name="body" value="/administration/payerAdjustment.jsp"/>
+	</definition>
+	<definition name="antiCoagulantChartDef" extends="logindef">
+		<put name="body" value="/clinical/antiCoagulantChart.jsp"/>
+	</definition>
+	<definition name="antiCoagulantChartSearchDef" extends="logindef">
+		<put name="body" value="/clinical/antiCoagulantChartSearch.jsp"/>
+	</definition>	
+	<!--End of Payment Apportument-->
+	<!-- start of Profit center -->
+	<definition name="profitCenterDef" extends="logindef">
+		<put name="body" value="/configuration/profitCenter.jsp"/>
+	</definition>
+	<definition name="opNurseNotesDef" extends="logindef">
+		<put name="body" value="/clinical/opNursingNotes.jsp"/>
+	</definition>
+	<!--start of zero stock reports-->
+	<definition name="zeroStockItemReportDef" extends="logindef">
+	    <put name="body" value="/Reports/zeroStockItemReport.jsp"/>
+    </definition>
+    <!--End of zero stock reports-->
+    <!--start of stock reconciliation reports-->
+    <definition name="stockReconciliationReportsDef" extends="logindef">
+		<put name="body" value="/operations/stockReconciliationReports.jsp"/>
+	</definition>
+	<!--End of stock reconciliation reports-->
+	<definition name="nurseNotesDef" extends="logindef">
+		<put name="body" value="/clinical/nursingNotes.jsp"/>
+	</definition>
+	<definition name="profitCenterSearchDef" extends="logindef">
+		<put name="body" value="/configuration/profitCenterSearch.jsp"/>
+	</definition>
+	<definition name="assignProfitCenterDef" extends="logindef">
+		<put name="body" value="/configuration/profitCenterAssignment.jsp"/>
+	</definition>
+	<definition name="dischargeListDef" extends="logindef">
+		<put name="body" value="/clinical/dischargeCheckListForm.jsp"/>
+	</definition>
+	<definition name="dischargeListSearchDef" extends="logindef">
+		<put name="body" value="/clinical/dischargeCheckListSearch.jsp"/>
+	</definition>
+	<!-- end of profit center -->
+	<!--Scheme Service Package-->
+	<definition name="schemeServicePackageDef" extends="logindef">
+		<put name="body" value="/configuration/schemeServicePackage.jsp"/>
+	</definition>
+	<definition name="schemeServicePackageSearchDef" extends="logindef">
+		<put name="body" value="/configuration/schemeServicePackageSearch.jsp"/>
+	</definition>
+	<!--End of Scheme Service Package-->
+	<!--IPD Package-->
+	<definition name="ipdPackageMasterDef" extends="logindef">
+		<put name="body" value="/configuration/ipdPackageMasters.jsp"/>
+	</definition>
+	<definition name="assgnIPDPackOTDef" extends="logindef">
+		<put name="body" value="/configuration/assignServToPackage.jsp"/>
+	</definition>
+	<definition name="ipdPackageDef" extends="logindef">
+		<put name="body" value="/configuration/ipdPackage.jsp"/>
+	</definition>
+	<definition name="ipdPackageSearchDef" extends="logindef">
+		<put name="body" value="/configuration/ipdPackageSearch.jsp"/>
+	</definition>
+	<definition name="ipdPackagePayerRateDef" extends="logindef">
+		<put name="body" value="/configuration/ipdPackagePayerRate.jsp"/>
+	</definition>
+	<definition name="ipdPackagePayerRateSearchDef" extends="logindef">
+		<put name="body" value="/configuration/ipdPackagePayerRateSearch.jsp"/>
+	</definition>
+	<definition name="ipdPackagePatientDef" extends="logindef">
+		<put name="body" value="/finance/ipdPackagePatientAssign.jsp"/>
+	</definition>
+	<definition name="ipdPackagePatientAssignhDef" extends="logindef">
+		<put name="body" value="/finance/ipdPackagePatientSearch.jsp"/>
+	</definition>
+	
+	<!--End of IPD Package-->
+	<!--Primary Cost Element-->
+	<definition name="priCostEleDef" extends="logindef">
+		<put name="body" value="/configuration/primaryCostElement.jsp"/>
+	</definition>
+	<definition name="priCostEleSearchDef" extends="logindef">
+		<put name="body" value="/configuration/primaryCostElementSearch.jsp"/>
+	</definition>
+	<!--Secondary Cost Element-->
+	<definition name="secCostEleDef" extends="logindef">
+		<put name="body" value="/configuration/secondaryCostElement.jsp"/>
+	</definition>
+	<definition name="secCostEleSearchDef" extends="logindef">
+		<put name="body" value="/configuration/secondaryCostElementSearch.jsp"/>
+	</definition>
+	<definition name="medicalDisDef" extends="logindef">
+		<put name="body" value="/administration/medicalDischarge.jsp"/>
+	</definition>
+	<definition name="initiateDisDef" template="/administration/initiateDischarge.jsp">
+		<put name="body" value="/administration/initiateDischarge.jsp"/>
+	</definition>
+	<definition name="initiateDisConDef" template="/medicalDischargeConfirm.jsp">
+		<put name="body" value="/medicalDischargeConfirm.jsp"/>
+	</definition>
+	<definition name="initiateDef" extends="logindef">
+		<put name="body" value="/administration/initiateDischargeWorkList.jsp"/>
+	</definition>
+	<definition name="medicalDisSearchDef" extends="logindef">
+		<put name="body" value="/administration/medicalDisSearch.jsp"/>
+	</definition>
+	<definition name="financialDef" extends="logindef">
+		<put name="body" value="/administration/financialDischarge.jsp"/> 
+	</definition>
+	<!--Operations Mappings-->
+	 <definition name="purchaseRequisitionDef" extends="logindef">
+		<put name="body" value="/operations/purchaseRequisition.jsp"/>
+	</definition>
+	<!-- Start  Quotation for RFQ   mappings -->
+	<definition name="quotationRFQDef" extends="logindef">
+		<put name="body" value="/operations/quotation.jsp"/>
+	</definition>
+	<definition name="quotationRFQSecDef" extends="logindef">
+		<put name="body" value="/operations/quotationForRFQSearch.jsp"/>
+	</definition>
+	<!-- End  Quotation for RFQ   mappings -->
+	<!-- Start  Goods    mappings -->
+	<definition name="goodsDef" extends="logindef">
+		<put name="body" value="/operations/goodsReceive.jsp"/>
+	</definition>
+	<definition name="goodsExcelDef" extends="logindef">
+		<put name="body" value="/operations/goodsReceiveWithExcel.jsp"/>
+	</definition>
+	<definition name="directGRNDefUpdate" extends="logindef">
+		<put name="body" value="/operations/directGRNUpdate.jsp"/>
+	</definition>
+	<definition name="goodsDefUpdate" extends="logindef">
+		<put name="body" value="/operations/goodsReceiveUpdate.jsp"/>
+	</definition>
+	<definition name="goodsReceiveApprovaldef" extends="logindef">
+		<put name="body" value="/operations/goodsReceiveApproval.jsp"/>
+	</definition>
+	<definition name="inventorySearchDef" extends="logindef">
+		<put name  ="body" value="/inventoryBatchSearch.jsp"/>
+	</definition>
+	<definition name="inventorySearchDef" extends="logindef">
+		<put name  ="body" value="/inventoryBatchSearch.jsp"/>
+	</definition>
+	<definition name="materialSearchDef" extends="logindef">
+		<put name  ="body" value="/materialDocumentIDSearch.jsp"/>
+	</definition>
+	<!--  End  Goods    mappings -->
+	<!-- end of Operations Mappings-->	
+	<definition name="confirmDeathDef" extends="logindef">
+		<put name="body" value="/administration/confirmDeath.jsp"/>  
+	</definition>
+	<definition name="reserveDef" extends="logindef">
+		<put name="body" value="/operations/reservation.jsp"/>
+	</definition>
+	<definition name="serSheetDef" extends="logindef">
+		<put name="body" value="/operations/serviceEntrySheet.jsp"/>
+	</definition>
+	<definition name="compareDef" extends="logindef">
+		<put name="body" value="/operations/comparePrice.jsp"/>
+	</definition>
+	<definition name="mrpDef" extends="logindef">
+		<put name="body" value="/operations/mrp.jsp"/>
+	</definition>
+	<definition name="stockrequiDef" extends="logindef">
+		<put name="body" value="/operations/stockRequisition.jsp"/>
+	</definition>
+	<definition name="matserTimeDef" extends="logindef">
+		<put name="body" value="/configuration/materialToServiceTimeAssignment.jsp"/>
+	</definition>
+	<definition name="pmrDef" extends="logindef">
+		<put name="body" value="/informationSystem/pmr.jsp"/>
+	</definition>
+	<definition name="numberRangesDef" extends="logindef">
+		<put name="body" value="/configuration/numberRanges.jsp"/>
+	</definition>
+	<definition name="numberRangesSearchDef" extends="logindef">
+		<put name="body" value="/configuration/numberRangesSearch.jsp"/>
+	</definition>
+	<definition name="biReportsDef" extends="logindef">
+		<put name="body" value="/informationSystem/biReports.jsp"/>
+	</definition>
+	<definition name="gisReportsDef" extends="logindef">
+		<put name="body" value="/informationSystem/gisReport.jsp"/>
+	</definition>
+	<definition name="patientSatisfactionDef" extends="logindef">
+		<put name="body" value="/informationSystem/patientSatisfaction.jsp"/>
+	</definition>
+	<definition name="avgStayDef" extends="logindef">
+		<put name="body" value="/informationSystem/avgLengthStay.jsp"/>
+	</definition>
+	<definition name="patientScreeningDef" extends="logindef">
+		<put name="body" value="/clinical/patientScreeningSearch.jsp"/>
+	</definition>
+	<definition name="patientScreeningDisplayDef" extends="logindef">
+		<put name="body" value="/clinical/patientScreeningDisplay.jsp"/>
+	</definition>
+	<definition name="patientCountDef" extends="logindef">
+		<put name="body" value="/informationSystem/patientCountDisplay.jsp"/>
+	</definition>
+	<definition name="stage3Def" extends="logindef">
+		<put name="body" value="/clinical/stageThree.jsp"/>
+	</definition>
+	<definition name="birthCertifDef" extends="logindef">
+		<put name="body" value="/clinical/birthCertificationSearch.jsp"/>
+	</definition>
+	<definition name="birthRegistrationDef" extends="logindef">
+		<put name="body" value="/clinical/birthRegistration.jsp"/>
+	</definition>
+	<!-- Rate Type Save -->
+	<definition name="rateTypeDef" extends="logindef">
+		<put name="body" value="/configuration/rateType.jsp"/>
+	</definition>
+	<definition name="searchRateTypeDef" extends="logindef">
+		<put name="body" value="/configuration/rateTypeSearch.jsp"/>
+	</definition>
+	<!-- Radiology Editor Template Save (Vijay M)-->
+	<definition name="SaveRadiologyTemplateDef" extends="logindef">
+		<put name="body" value="/configuration/radTestEditor.jsp"/>
+	</definition>
+	<definition name="searchRadiologyTempDef" extends="logindef">
+		<put name="body" value="/configuration/searchRadTestEditor.jsp"/>
+	</definition>
+	<definition name="SaveNMTemplateDef" extends="logindef">
+		<put name="body" value="/configuration/nuclearMedTestEditor.jsp"/>
+	</definition>
+	<definition name="searchNMTempDef" extends="logindef">
+		<put name="body" value="/configuration/searchNuclearMedTestEditor.jsp"/>
+	</definition>
+	<!--  Start of Sireesha -->
+	<!-- Container Type Save  -->
+	<definition name="savecontainerTypeDef" extends="logindef">
+		<put name="body" value="/configuration/containerType.jsp"/>
+	</definition>
+	<definition name="containerTypeupdateDef" extends="logindef">
+		<put name="body" value="/configuration/containerTypeUpdate.jsp"/>
+	</definition>
+	 <!-- Specimen Sp -->
+	<definition name="savespecimenSpDef" extends="logindef">
+		<put name="body" value="/configuration/saveSpecimenSp.jsp"/>
+	</definition>
+	<definition name="searchspecimenSpDef" extends="logindef">
+		<put name="body" value="/configuration/searchSpecimenSp.jsp"/>
+	</definition>
+	<!-- Specimen Vol -->
+	<definition name="savespecimenVolDef" extends="logindef">
+		<put name="body" value="/configuration/saveSpecimenVol.jsp"/>
+	</definition>
+	<definition name="searchspecimenVolDef" extends="logindef">
+		<put name="body" value="/configuration/searchSpecimenVol.jsp"/>
+	</definition>
+	<!--Organism -->
+	<definition name="saveOraganismDef" extends="logindef">
+		<put name="body" value="/configuration/organism.jsp"/>
+	</definition>
+	<definition name="searchOrganismDef" extends="logindef">
+		<put name="body" value="/configuration/searchOrganism.jsp"/>
+	</definition>
+     <!-- End of Sireesha -->
+      <!-- Start of Sunayana Mehar -->
+     <definition name="SaveMethodologyDef" extends="logindef">
+		<put name="body" value="/configuration/saveMethodology.jsp"/>
+	</definition>
+	<definition name="searchupdateMethodologyDef" extends="logindef">
+		<put name="body" value="/configuration/searchMethodology.jsp"/>
+	</definition>
+   <!-- Start of Akshat code -->
+	<!-- Rate Save -->
+	<definition name="saveRateDef" extends="logindef">
+		<put name="body" value="/configuration/rate.jsp"/>
+	</definition>
+	<definition name="searchRateDef" extends="logindef">
+		<put name="body" value="/configuration/rateSearch.jsp"/>
+	</definition>
+	<!-- Payer Category Save -->
+	<definition name="payerCategoryDef" extends="logindef">
+		<put name="body" value="/configuration/payerCategory.jsp"/>
+	</definition>
+	<definition name="searchPayerCategoryDef" extends="logindef">
+		<put name="body" value="/configuration/payerCategorySearch.jsp"/>
+	</definition>
+	<!-- Bill Heads -->
+	<definition name="saveBillHeadsDef" extends="logindef">
+		<put name="body" value="/configuration/billHeads.jsp"/>
+	</definition>
+	<definition name="searchBillHeadsDef" extends="logindef">
+		<put name="body" value="/configuration/billHeadsSearch.jsp"/>
+	</definition>	
+	<!-- Counsellor Type -->
+	<definition name="saveCounsellorTypeDef" extends="logindef">
+		<put name="body" value="/configuration/counsellorType.jsp"/>
+	</definition>
+	<definition name="searchCounsellorTypeDef" extends="logindef">
+		<put name="body" value="/configuration/counsellorTypeSearch.jsp"/>
+	</definition>
+	<!-- Payment Mode -->
+	<definition name="savePaymentModeDef" extends="logindef">
+		<put name="body" value="/configuration/paymentMode.jsp"/>
+	</definition>
+	<definition name="searchPaymentModeDef" extends="logindef">
+		<put name="body" value="/configuration/paymentModeSearch.jsp"/>
+	</definition>
+	<!-- Patient Source -->
+	<definition name="savePatientSourceDef" extends="logindef">
+		<put name="body" value="/configuration/patientSource.jsp"/>
+	</definition>
+	<definition name="searchPatientSourceDef" extends="logindef">
+		<put name="body" value="/configuration/patientSourceSearch.jsp"/>
+	</definition>
+	<!-- Bill Patient Status -->
+	<definition name="saveBillPatientStatusDef" extends="logindef">
+		<put name="body" value="/configuration/billPatientStatus.jsp"/>
+	</definition>
+	<definition name="searchBillPatientStatusDef" extends="logindef">
+		<put name="body" value="/configuration/billPatientStatusSearch.jsp"/>
+	</definition>
+	<!-- Scheme -->
+	<definition name="saveSchemeDef" extends="logindef">
+		<put name="body" value="/configuration/scheme.jsp"/>
+	</definition>
+	<definition name="searchSchemeDef" extends="logindef">
+		<put name="body" value="/configuration/schemeSearch.jsp"/>
+	</definition>
+	<!-- For Borth registeration search -->
+	<definition name="searchBirthDef" extends="logindef">
+		<put name="body" value="/clinical/birthRegistrationSearch.jsp"/>
+	</definition>
+	<!-- Diet type -->
+	<definition name="saveDietTypeDef" extends="logindef">
+		<put name="body" value="/configuration/dietType.jsp"/>
+	</definition>
+	<definition name="searchDietTypeDef" extends="logindef">
+		<put name="body" value="/configuration/dietTypeSearch.jsp"/>
+	</definition>
+	<!-- Diet type -->
+	<definition name="createDIETItemsDef" extends="logindef">
+		<put name="body" value="/configuration/dietItem.jsp"/>
+	</definition>
+	<definition name="searchDietItemsDef" extends="logindef">
+		<put name="body" value="/configuration/dietItemSearch.jsp"/>
+	</definition>
+	<!-- Food group -->
+	<definition name="saveFoodGroupDef" extends="logindef">
+		<put name="body" value="/configuration/foodGroup.jsp"/>
+	</definition>
+	<definition name="searchFoodGroupDef" extends="logindef">
+		<put name="body" value="/configuration/foodGroupSearch.jsp"/>
+	</definition>
+	<!-- Diet Item To Group -->
+	<definition name="saveAssignDietItemsDef" extends="logindef">
+		<put name="body" value="/configuration/dietItemsToGroup.jsp"/>
+	</definition>
+	<definition name="searchAssignDietItemsDef" extends="logindef">
+		<put name="body" value="/configuration/dietItemsToGroupSearch.jsp"/>
+	</definition>
+	<!-- patient Category search -->
+	<definition name="searchPatientCategoryDef" extends="logindef">
+		<put name="body" value="/configuration/patientCategorySearch.jsp"/>
+	</definition>
+	<definition name="updatePatientCategoryDef" extends="logindef">
+		<put name="body" value="/configuration/patientCategory.jsp"/>
+	</definition>
+	<!-- Diet Configuration -->
+	<definition name="dietConfigurationDef" extends="logindef">
+		<put name="body" value="/configuration/dietConfiguration.jsp"/>
+	</definition>
+	<definition name="searchDietConfigurationDef" extends="logindef">
+		<put name="body" value="/configuration/dietConfigurationSearch.jsp"/>
+	</definition>
+	<!-- Dietician Worklist -->
+ 	<definition name="dietitianListDef" extends="logindef">
+		<put name="body" value="/administration/dietitianWorkList.jsp"/>
+	</definition>
+	<definition name="dietPlanDef" extends="logindef">
+		<put name="body" value="/administration/dietPlan.jsp"/>
+	</definition>
+	<definition name="dietOPDDef" extends="logindef">
+		<put name="body" value="/administration/dietOPD.jsp"/>
+	</definition>
+	<!-- Food And Beverage Worklist-->
+	<definition name="foodBeveragesWorkDef" extends="logindef">
+		<put name="body" value="/administration/foodAndBeverageWorkList.jsp"/>
+	</definition>
+	<definition name="foodConfirmDef" extends="logindef">
+		<put name="body" value="/administration/foodAndBeverage.jsp"/>
+	</definition>
+	<!-- Start of OT WorkList -->
+	<!-- Start for surgeon -->
+	<definition name="otWorklistDef" extends="logindef">
+		<put name="body" value="/administration/otWorkList.jsp"/>
+	</definition>
+	<definition name="surgeonNotesDef" template="/clinical/surgeonNotes.jsp">
+		<put name="body" value="/clinical/surgeonNotes.jsp"/>
+	</definition>
+	<definition name="poNotesDef" template="/clinical/postOperativeNotes.jsp">
+		<put name="body" value="/clinical/postOperativeNotes.jsp"/>
+	</definition>
+	<definition name="preOpNotesDef" template="/clinical/preOperativeNotes.jsp">
+		<put name="body" value="/clinical/preOperativeNotes.jsp"/>
+	</definition>
+	<!-- Start for Anaesthist -->
+	<definition name="otWorkListAnesthesistDef" extends="logindef">
+		<put name="body" value="/administration/otWorkListForAnesthesist.jsp"/>
+	</definition>
+	<definition name="preAnesNotesDef" template="/clinical/preAnaesthesiaNotes.jsp">
+		<put name="body" value="/clinical/preAnaesthesiaNotes.jsp"/>
+	</definition>
+	<definition name="postAnesNotesDef" template="/clinical/postAnaesthesiaNotes.jsp">
+		<put name="body" value="/clinical/postAnaesthesiaNotes.jsp"/>
+	</definition>
+	<definition name="intraAnesNotesDef" template="/clinical/intraOpAnaesthesiaNotes.jsp">
+		<put name="body" value="/clinical/intraOpAnaesthesiaNotes.jsp"/>
+	</definition>
+	<!-- Start of Nurse -->
+	<definition name="otWorkListNurseDef" extends="logindef">
+		<put name="body" value="/administration/otWorkListForNurse.jsp"/>
+	</definition>
+	<definition name="otWorkListWardNurseDef" extends="logindef">
+		<put name="body" value="/administration/otWorkListForWard.jsp"/>
+	</definition>
+	<definition name="preOpNurNotesDef" template="/clinical/preOperativeNursingNotes.jsp">
+		<put name="body" value="/clinical/preOperativeNursingNotes.jsp"/>
+	</definition>
+	<definition name="intraOpNurNotesDef" template="/clinical/intraOperativeNursingNotes.jsp">
+		<put name="body" value="/clinical/intraOperativeNursingNotes.jsp"/>
+	</definition>
+	<definition name="postOpNurNotesDef" template="/clinical/postOperativeNursingNotes.jsp">
+		<put name="body" value="/clinical/postOperativeNursingNotes.jsp"/>
+	</definition>
+	<definition name="preOpChecklistDef" template="/clinical/preOPChecklist.jsp">
+		<put name="body" value="/clinical/preOPChecklist.jsp"/>
+	</definition>
+	<definition name="postOpChecklistDef" template="/clinical/postOPChecklist.jsp">
+		<put name="body" value="/clinical/postOPChecklist.jsp"/>
+	</definition>
+	<definition name="surSafetyChecklistDef" template="/clinical/surgicalSafetyChecklist.jsp">
+		<put name="body" value="/clinical/surgicalSafetyChecklist.jsp"/>
+	</definition>
+	<definition name="aldreteScoreDef" template="/clinical/aldreteScore.jsp">
+		<put name="body" value="/clinical/aldreteScore.jsp"/>
+	</definition>
+	<definition name="bloodTransFormDef" template="/clinical/bloodTransfusionRecordForm.jsp">
+		<put name="body" value="/clinical/bloodTransfusionRecordForm.jsp"/>
+	</definition>
+	<definition name="swabCountFormDef" template="/clinical/swabCountForm.jsp">
+		<put name="body" value="/clinical/swabCountForm.jsp"/>
+	</definition>
+	<definition name="continuousOtProcDef" template="/clinical/otContProcedure.jsp">
+		<put name="body" value="/clinical/otContProcedure.jsp"/>
+	</definition>
+	<definition name="indentDef" extends="logindef">
+		<put name="body" value="/inventory/indent.jsp"/>
+	</definition>
+	<definition name="indentSearchDef" extends="logindef">
+		<put name="body" value="/inventory/indentSearch.jsp"/>
+	</definition>
+	<definition name="generalOrderDef" extends="logindef">
+		<put name="body" value="/inventory/generalOrder.jsp"/>
+	</definition>
+	<definition name="generalOrderSearchDef" extends="logindef">
+		<put name="body" value="/inventory/generalOrderSearch.jsp"/>
+	</definition>
+	<definition name="generalOrderReturnDef" extends="logindef">
+		<put name="body" value="/inventory/generalOrderReturn.jsp"/>
+	</definition>
+	<definition name="rosterLeaveSlotDef" extends="logindef">
+		<put name="body" value="/administration/roasterLeaveSlots.jsp"/>
+	</definition>
+	<definition name="orderGridSFSdef" extends="logindef">
+		<put name="body" value="/orderGridSFS.jsp"/>
+	</definition>
+	<definition name="rosterLeaveSearchDef" extends="logindef">
+		<put name="body" value="/administration/rosterLeaveSearch.jsp"/>
+	</definition>
+	<definition name="rosterLeaveUpdateDef" extends="logindef">
+		<put name="body" value="/administration/rosterLeaveUpdate.jsp"/>
+	</definition>
+	<definition name="pharmacyReportsDef" extends="logindef">
+		<put name="body" value="/Reports/pharmacyReports.jsp"/>
+	</definition>
+	<definition name="otprocFeesDef" extends="logindef">
+		<put name="body" value="/configuration/otProcedureFees.jsp"/>
+	</definition>
+	<definition name="otprocFeesSearchDef" extends="logindef">
+		<put name="body" value="/configuration/otProcedureFeesSearch.jsp"/>
+	</definition>
+	<definition name="recaccesPatWLDef" extends="logindef">		
+		<put name="body" value="/administration/recentAccessPatientWorkList.jsp"/>
+	</definition>
+	<definition name="preAnaesthesiaWLDef" extends="logindef">		
+		<put name="body" value="/administration/preAnaesthesiaWorkList.jsp"/>
+	</definition>
+	<definition name="pharBillReprintdef" extends="logindef">		
+		<put name="body" value="/operations/pharmacyBillReprintSearch.jsp"/>
+	</definition>
+	<definition name="cancelRosterDef" extends="logindef">
+		<put name="body" value="/administration/rosterCancel.jsp"/>
+	</definition>
+	<definition name="multiRosterUpdationDef" extends="logindef">
+		<put name="body" value="/administration/rosterMultiUpdation.jsp"/>
+	</definition>
+	<!-- End of akshat Code -->
+	
+	<!-- Ward Occupancy -->	
+	<definition name="wardOccupancyDef" extends="logindef">
+		<put name="body" value="/configuration/wardOccupancy.jsp"/>
+	</definition>
+	<definition name="searchWardOccupancyDef" extends="logindef">
+		<put name="body" value="/configuration/wardOccupancySearch.jsp"/>
+	</definition>
+	<!-- Insurance Company -->	
+	<definition name="insuranceCompanyDef" extends="logindef">
+		<put name="body" value="/configuration/insuranceCompany.jsp"/>
+	</definition>
+	<definition name="searchInsuranceCompanyDef" extends="logindef">
+		<put name="body" value="/configuration/insuranceCompanySearch.jsp"/>
+	</definition>
+	<!--Payer Insurance Company -->	
+	<definition name="payerInsuranceDef" extends="logindef">
+		<put name="body" value="/configuration/payerInsurance.jsp"/>
+	</definition>
+	<definition name="searchPayerInsuranceDef" extends="logindef">
+		<put name="body" value="/configuration/payerInsuranceSearch.jsp"/>
+	</definition>
+	<!-- Scheme Rate Type Assignment-->	
+	<definition name="schemeRateTypeAsgmntDef" extends="logindef">
+		<put name="body" value="/configuration/schemeRateTypeAssignment.jsp"/>
+	</definition>
+	<definition name="searchSchemeRateTypeAsgmntDef" extends="logindef">
+		<put name="body" value="/configuration/schemeRateTypeAssignmentSearch.jsp"/>
+	</definition>
+	<!-- Scheme Rate Type Structure -->
+	<definition name="schemeRateStructureDef" extends="logindef">
+		<put name="body" value="/configuration/schemeRateTypeStructure.jsp"/>
+	</definition>
+	<definition name="searchSchemeRateStructureDef" extends="logindef">
+		<put name="body" value="/configuration/schemeRateTypeStructureSearch.jsp"/>
+	</definition>
+	<definition name="payerRateTypeStrucDef" extends="logindef">
+		<put name="body" value="/configuration/payerRateTypeStructure.jsp"/>
+	</definition>
+	<definition name="payerRateTypeStrucSearchDef" extends="logindef">
+		<put name="body" value="/configuration/payerRateTypeStructureSearch.jsp"/>
+	</definition>
+	<!-- Patient Scheme -->	
+	<definition name="patientSchemeDef" extends="logindef">
+		<put name="body" value="/configuration/patientScheme.jsp"/>
+	</definition>
+	<definition name="searchPatientSchemeDef" extends="logindef">
+		<put name="body" value="/configuration/patientSchemeSearch.jsp"/>
+	</definition>
+	<!-- 	Service Package Rate -->
+	<definition name="servicePackRateDef" extends="logindef">
+		<put name="body" value="/configuration/servicePackageRate.jsp"/>
+	</definition>
+	<definition name="searchServicePackRateDef" extends="logindef">
+		<put name="body" value="/configuration/servicePackageRateSearch.jsp"/>
+	</definition>
+	<!-- Start of Ram  -->
+	<!-- 	Service Package Approval -->
+	<definition name="servicePackApprovDef" extends="logindef">
+		<put name="body" value="/configuration/servicePackageApproval.jsp"/>
+	</definition>
+	<definition name="searchServicePackApprovDef" extends="logindef">
+		<put name="body" value="/configuration/servicePackApprovalSearch.jsp"/>
+	</definition>
+	<definition name="frontOfficeReportsDef" extends="logindef">
+		<put name="body" value="/Reports/frontOfficeReports.jsp"/>
+	</definition>
+	<definition name="frontofficeReportsDetailedDef" extends="logindef">
+		<put name="body" value="/Reports/frontofficeReportsDetailed.jsp"/>
+	</definition>
+	
+	<!-- End -->
+	<!-- Start of Sudhakar  -->
+	<definition name="buildingDef" extends="logindef">
+		<put name="body" value="/configuration/buildingType.jsp"/>
+	</definition>
+	<definition name="searchBuildingDef" extends="logindef">
+		<put name="body" value="/configuration/buildingTypeSearch.jsp"/>
+	</definition>
+	<definition name="floorDef" extends="logindef">
+		<put name="body" value="/configuration/floor.jsp"/>
+	</definition>
+	<definition name="searchFloorDef" extends="logindef">
+		<put name="body" value="/configuration/floorSearch.jsp"/>
+	</definition>
+	<definition name="NursingStationDef" extends="logindef">
+		<put name="body" value="/configuration/nursingStation.jsp"/>
+	</definition>
+	<definition name="searchNursingStationDef" extends="logindef">
+		<put name="body" value="/configuration/nursingStationSearch.jsp"/>
+	</definition>
+	<definition name="nurseStationRateTypeDef" extends="logindef">
+		<put name="body" value="/configuration/nursingStationCategory.jsp"/>
+	</definition>
+	<definition name="searchNurseStationRateTypeDef" extends="logindef">
+		<put name="body" value="/configuration/nursingStationCategorySearch.jsp"/>
+	</definition>
+	<definition name="templateDef" extends="logindef">
+		<put name="body" value="/configuration/template.jsp"/>
+	</definition>
+	<definition name="searchTemplateDef" extends="logindef">
+		<put name="body" value="/configuration/templateSearch.jsp"/>
+	</definition>
+	<definition name="updateTemplateDef" extends="logindef">
+		<put name="body" value="/configuration/templateUpdate.jsp"/>
+	</definition>
+	<definition name="bomDef" extends="logindef">
+		<put name="body" value="/master/bomCreation.jsp"/>
+	</definition>
+	<definition name="bomSearchDef" extends="logindef">
+		<put name="body" value="/master/bomSearch.jsp"/>
+	</definition>
+	<definition name="payerTarrifAssgnDef" extends="logindef">
+		<put name="body" value="/configuration/payerTarrifAssgn.jsp"/>
+	</definition>
+	<definition name="payerRankAssgnDef" extends="logindef">
+		<put name="body" value="/configuration/payerRankAssign.jsp"/>
+	</definition>
+	<!-- End of Sudhakar  -->
+	<definition name="testPanelSearchDef" extends="logindef">
+		<put name="body" value="/master/testPanelSearch.jsp"/>
+	</definition>
+	<definition name="testPanelDef" extends="logindef">
+		<put name="body" value="/master/testPanel.jsp"/>
+	</definition>
+
+	<!-- Start of Ajaykumar  -->
+	<definition name="disasterTypeDef" extends="logindef">
+		<put name="body" value="/configuration/disasterType.jsp"/>
+	</definition>
+	<definition name="searchdisasterTypeDef" extends="logindef">
+		<put name="body" value="/configuration/disasterTypeSearch.jsp"/>
+	</definition>
+	<definition name="mechanismofInjuryDef" extends="logindef">
+		<put name="body" value="/configuration/mechanismOfInjury.jsp"/>
+	</definition>
+	<definition name="searchmechanismofInjuryDef" extends="logindef">
+		<put name="body" value="/configuration/mechanismOfInjurySearch.jsp"/>
+	</definition>
+	<definition name="mlcTypeDef" extends="logindef">
+		<put name="body" value="/configuration/mlcType.jsp"/>
+	</definition>
+	<definition name="searchMlctypeDef" extends="logindef">
+		<put name="body" value="/configuration/mlcTypeSearch.jsp"/>
+	</definition>	
+	<!-- End of Ajaykumar  -->
+	<!-- Start of Divya  -->
+	<definition name="saveerAccompanyDef" extends="logindef">
+		<put name="body" value="/configuration/erAccompanied.jsp"/>
+	</definition>
+	<definition name="searcherAccompanyDef" extends="logindef">
+		<put name="body" value="/configuration/erAccompaniedSearch.jsp"/>
+	</definition>
+	<definition name="saveCheckOutDef" extends="logindef">
+		<put name="body" value="/configuration/checkOutType.jsp"/>
+	</definition>
+	<definition name="searchCheckOutDef" extends="logindef">
+		<put name="body" value="/configuration/checkOutTypeSearch.jsp"/>
+	</definition>
+	<definition name="bedGraphicalViewDef" extends="logindef">
+		<put name="body" value="/floorSelection.jsp"/>
+	</definition>
+	<definition name="bedsCountDef" extends="logindef">
+		<put name="body" value="/administration/bedsCount.jsp"/>
+	</definition>
+	<!-- End of Divya  -->
+	<!-- birt reports for payment -->
+	<!-- Start of Ramu  -->
+	<definition name="financeReportsDef" extends="logindef">
+<put name="body" value="/Reports/financeReport.jsp"/>
+</definition>
+	<definition name="financeReportsDetailedDef" extends="logindef">
+		<put name="body" value="/Reports/financeReportsDetailed.jsp"/>
+	</definition>
+	<definition name="doctorWiseFinanceReportsDef" extends="logindef">
+		<put name="body" value="/Reports/doctorWiseFinaceReports.jsp"/>
+	</definition>
+	<definition name="scrollReportDef" extends="logindef">
+		<put name="body" value="/Reports/scrollReport.jsp"/>
+	</definition>
+	<definition name="advancedReportsDef" extends="logindef">
+		<put name="body" value="/Reports/ipdAdvanceReport.jsp"/>
+	</definition>
+	<definition name="adjustedReportsDef" extends="logindef">
+		<put name="body" value="/Reports/adjustedDepositReport.jsp"/>
+	</definition>
+	
+	<definition name="radiotheraphyReportsDef" extends="logindef">
+		<put name="body" value="/Reports/radiotheraphyReport.jsp"/>
+	</definition>
+	
+	<!-- Pallavi Miscellaneous Reports started -->
+	<definition name="dailyReportDef" extends="logindef">
+		<put name="body" value="/Reports/MiscellaneousReport/dailyPerformanceReport.jsp"/>
+	</definition>
+	<definition name="monthlyReportDef" extends="logindef">
+		<put name="body" value="/Reports/MiscellaneousReport/monthlyPerformanceReport.jsp"/>
+	</definition>
+	<definition name="yearlyReportDef" extends="logindef">
+		<put name="body" value="/Reports/MiscellaneousReport/yearlyPerformanceReport.jsp"/>
+	</definition>
+	<!-- Pallavi Miscellaneous Reports End -->
+	<!--  Start Mrd Reports Pallavi -->
+	<definition name="mrdReportDef" extends="logindef">
+		<put name="body" value="/Reports/mrdReport.jsp"/>
+	</definition>
+	<!--  End Of Mrd Reports Pallavi -->
+	
+		<!--   Start Census Reports Yamini  -->
+		<definition name="censusReportDef" extends="logindef">
+		<put name="body" value="/Reports/censusReport.jsp"/>
+		</definition>
+		<!--   End Of Census Reports Yamini  -->
+	
+	<!--  Start Statistics Reports Pallavi -->
+	<definition name="statisticsReportDef" extends="logindef">
+		<put name="body" value="/Reports/statisticsReport.jsp"/>
+	</definition>
+	<!--  End Of Mrd Reports Pallavi -->
+	<definition name="ipdFinalReportsDef" extends="logindef">
+		<put name="body" value="/Reports/ipdFinalReport.jsp"/>
+	</definition>
+	<!-- End of Ramu  -->
+	<definition name="bedMgmtReportsDef" extends="logindef">
+		<put name="body" value="/Reports/bedMgmtReports.jsp"/>
+	</definition>
+	<definition name="canceledServiceRprtsDef" extends="logindef">
+		<put name="body" value="/Reports/canceledServiceReport.jsp"/>
+	</definition>
+	<definition name="otSurgeryRprtsDef" extends="logindef">
+		<put name="body" value="/Reports/otSurgeryReport.jsp"/>
+	</definition>
+	<definition name="futureAppSearchDef" extends="logindef">
+		<put name="body" value="/administration/futureScheduleWorkList.jsp"/>
+	</definition>
+	<definition name="opfutureAppSearchDef" extends="logindef">
+		<put name="body" value="/administration/opFutureScheduleWorkList.jsp"/>
+	</definition>	
+	<definition name="panelSearchDef" extends="logindef">
+		<put name="body" value="/master/panelSearch.jsp"/>
+	</definition>
+	<definition name="panelDef" extends="logindef">
+		<put name="body" value="/master/panelCreation.jsp"/>
+	</definition>
+	<definition name="genExamDeptAssigndef" extends="logindef">
+		<put name="body" value="/configuration/generalExamDeptAssign.jsp"/>
+	</definition>
+	<definition name="rosExamDeptAssigndef" extends="logindef">
+		<put name="body" value="/configuration/rosDeptAssign.jsp"/>
+	</definition>
+	<definition name="labPrintResulIngrtDef" extends="logindef">
+		<put name="body" value="/clinical/labPrintSearch.jsp"/>
+	</definition>
+	<!--OT Doctor Fee-->
+	<definition name="otDoctorFeeDef" extends="logindef">
+		<put name="body" value="/configuration/otDoctorFees.jsp"/>
+	</definition>
+	<definition name="otDoctorFeeSearchDef" extends="logindef">
+		<put name="body" value="/configuration/otDoctorFeesSearch.jsp"/>
+	</definition>	
+	<definition name="interpatCategoryDef" extends="logindef">
+		<put name="body" value="/configuration/interpatCategory.jsp"/>
+	</definition>
+	<definition name="labHodWorkListDef" extends="logindef">		
+		<put name="body" value="/login/labHodWorkList.jsp"/>
+	</definition>
+	<definition name="receiptSearchdef" extends="logindef">		
+		<put name="body" value="/administration/receiptSearch.jsp"/>
+	</definition>	
+	<definition name="privilegeCardRenewalSearchdef" extends="logindef">		
+		<put name="body" value="/administration/privilegeCardRenewalSearch.jsp"/>
+	</definition>
+	<definition name="privilegeCardRenewaldef" extends="logindef">		
+		<put name="body" value="/administration/privilegeCardRenewal.jsp"/>
+	</definition>
+	<definition name="batchCallsdef" extends="logindef">		
+		<put name="body" value="/administration/batchCalls.jsp"/>
+	</definition>
+	<definition name="dietReportsDef" extends="logindef">		
+		<put name="body" value="/Reports/dietReports.jsp"/>
+	</definition>
+	<definition name="payAftrDisDef" extends="logindef">		
+		<put name="body" value="/paymentClosure/financiallyDischargedWL.jsp"/>
+	</definition>
+	<definition name="submissionWLdef" extends="logindef">		
+		<put name="body" value="/administration/submissionWorkList.jsp"/>
+	</definition>
+	<definition name="radiologyReportDef" extends="logindef">		
+		<put name="body" value="/Reports/radiologyReport.jsp"/>
+	</definition>
+	<definition name="labReportDef" extends="logindef">		
+		<put name="body" value="/Reports/LaboratoryReports.jsp"/>
+	</definition>
+	<!-- Blood bank -->
+	<definition name="donorRegdef" extends="logindef">		
+		<put name="body" value="/bloodBank/donorRegistraion.jsp"/>
+	</definition>
+	<definition name="donorSerdef" extends="logindef">		
+		<put name="body" value="/bloodBank/donorRegSearch.jsp"/>
+	</definition>
+	<definition name="preDonationdef" extends="logindef">		
+		<put name="body" value="/bloodBank/preDonation.jsp"/>
+	</definition>
+	
+	<definition name="preDonationDonorWLdef" extends="logindef">		
+		<put name="body" value="/bloodBank/preDonorRegWL.jsp"/>
+	</definition>
+	<definition name="preDonorSerWLdef" extends="logindef">		
+		<put name="body" value="/bloodBank/preDonorSearchWL.jsp"/>
+	</definition>
+	<definition name="preDonorSerdef" extends="logindef">		
+		<put name="body" value="/bloodBank/preDonorSearch.jsp"/>
+	</definition>
+	<definition name="specialdepositDef" extends="logindef">		
+		<put name="body" value="/finance/splDeposit.jsp"/>
+	</definition>
+	<definition name="specialdepositsearchDef" extends="logindef">		
+		<put name="body" value="/finance/splDepositSearch.jsp"/>
+	</definition>
+	<!-- deposit refund -->
+	<definition name="DepositRefundDef" extends="logindef">		
+		<put name="body" value="/finance/DepositRefund.jsp"/>
+	</definition>
+	<!-- Material Group Sp Code -->
+	<definition name="materialGroupsaveDef" extends="logindef">
+		<put name="body" value="/configuration/materialGroupSp.jsp"/>
+	</definition>
+	<definition name="materialGrpsearchDef" extends="logindef">
+		<put name="body" value="/configuration/materialGroupSpsearch.jsp"/>
+	</definition>
+	
+	
+	<!-- <definition name="contractdef" extends="logindef">
+		<put name="body" value="/erp/contract.jsp"/>
+	</definition>
+	<definition name="contractUpdatedef" extends="logindef">
+		<put name="body" value="/erp/contractUpdate.jsp"/>
+	</definition> -->
+	<!-- Rk -->
+	<definition name="custInvoiceDef" extends="logindef">
+		<put name="body" value="/operations/custInvoice.jsp"/>
+	</definition>
+	<definition name="searchCustInvoDef" extends="logindef">
+		<put name="body" value="/operations/searchCustInvo.jsp"/>
+	</definition>
+	<definition name="customerPaymentdef" extends="logindef">
+		<put name="body" value="/operations/customerToPayment.jsp"/>
+	</definition>
+	<definition name="customerAdvDef" extends="logindef">
+		<put name="body" value="/operations/customerAdv.jsp"/>
+	</definition>
+	<definition name="searchCustomerAdvDef" extends="logindef">
+		<put name="body" value="/operations/searchCustomerAdv.jsp"/>
+	</definition>
+	<definition name="vendorAdvdef" extends="logindef">
+		<put name="body" value="/operations/vendorAdvance.jsp"/>
+	</definition>
+	<definition name="searchvendorAdvdef" extends="logindef">           
+		<put name="body" value="/operations/searchVendorAdv.jsp"/>
+	</definition>
+	<definition name="phyInventoryDef" extends="logindef">
+		<put name="body" value="/operations/physicalInventory.jsp"/>
+	</definition>
+	<definition name="invCountDef" extends="logindef">
+		<put name="body" value="/operations/inventoryCount.jsp"/>
+	</definition>
+	<definition name="invSearchCountDef" extends="logindef">
+		<put name="body" value="/operations/inventorySearchCount.jsp"/>   
+	</definition>   
+	<definition name="physicalInvSearchDef" extends="logindef">
+		<put name="body" value="/operations/physicalInventorySearch.jsp"/>   
+	</definition> 
+	<definition name="invocieVerificationDisplaydef" extends="logindef">
+		<put name="body" value="/operations/invoiceVerificationSearch.jsp"/>
+	</definition>
+	<definition name="reserveDef" extends="logindef">
+		<put name="body" value="/operations/reservation.jsp"/>
+	</definition>
+	<definition name="journalDef" extends="logindef">
+		<put name="body" value="/operations/journalVoucher.jsp"/>
+	</definition>
+	<definition name="journalSearchDef" extends="logindef">
+		<put name="body" value="/operations/journalVoucherSearch.jsp"/>
+	</definition>
+	<!-- start of CSSD code -->
+	
+	<!-- Sunayana Mehar -->
+	<definition name="bloodIssuereportDef" extends="logindef">
+		<put name="body" value="/bloodBank/bloodIssueReport.jsp"/>
+	</definition>
+	<definition name="typeOfDonationreportDef" extends="logindef">
+		<put name="body" value="/bloodBank/typeOfDonationReport.jsp"/>
+	</definition>
+	<!-- Start Of Divya -->
+	<definition name="screeningSerWLdef" extends="logindef">		
+		<put name="body" value="/bloodBank/screeningSearchWL.jsp"/>
+	</definition>
+	<definition name="componentSplittingSerWLdef" extends="logindef">		
+		<put name="body" value="/bloodBank/componentSplittingSearchWL.jsp"/>
+	</definition>
+	<definition name="bloodBankStockAvailableDef" extends="logindef">
+		<put name="body" value="/bloodBank/bloodBankStockAvailable.jsp"/>
+	</definition>
+	<definition name="discardWlDef" extends="logindef">
+		<put name="body" value="/bloodBank/discardWL.jsp"/>
+	</definition>
+	<definition name="patientWiseDonorReportDef" extends="logindef">
+		<put name="body" value="/bloodBank/patientWiseDonorReport.jsp"/>
+	</definition>
+	<definition name="discardReportDef" extends="logindef">
+		<put name="body" value="/bloodBank/discardReport.jsp"/>
+	</definition>
+	<definition name="postIssueWLdef" extends="logindef">
+		<put name="body" value="/bloodBank/postIssueWL.jsp"/>
+	</definition>
+	<!-- End Of Divya -->
+	<definition name="saveIndicatorsDef" extends="logindef">		
+		<put name="body" value="/configuration/indicatorsSave.jsp"/>
+	</definition>
+	<definition name="searchIndicatorsDef" extends="logindef">		
+		<put name="body" value="/configuration/indicatorsSearch.jsp"/>
+	</definition>
+	<definition name="saveCleaningDef" extends="logindef">		
+		<put name="body" value="/configuration/saveCleaning.jsp"/>
+	</definition>
+	<definition name="searchCleaningDef" extends="logindef">		
+		<put name="body" value="/configuration/cleaningSearch.jsp"/>
+	</definition>
+	<definition name="savePackagingDef" extends="logindef">		
+		<put name="body" value="/configuration/savePackaging.jsp"/>
+	</definition>
+	<definition name="searchPackagingDef" extends="logindef">		
+		<put name="body" value="/configuration/packagingSearch.jsp"/>
+	</definition>
+	<definition name="saveSetDef" extends="logindef">		
+		<put name="body" value="/configuration/set.jsp"/>
+	</definition>
+	<definition name="searchSetDef" extends="logindef">		
+		<put name="body" value="/configuration/setSearch.jsp"/>
+	</definition>
+	<definition name="saveItemDef" extends="logindef">		
+		<put name="body" value="/configuration/items.jsp"/>
+	</definition>
+	<definition name="searchItemDef" extends="logindef">		
+		<put name="body" value="/configuration/itemsSearch.jsp"/>
+	</definition>
+	<definition name="requestCssdDef" extends="logindef">
+		<put name="body" value="/master/cssdRequest.jsp"/>
+	</definition>
+	<definition name="departmentNursingWLdef" extends="logindef">
+		<put name="body" value="/master/cssdNursingWL.jsp"/>
+	</definition>
+	<definition name="cssdWlDef" extends="logindef">		
+		<put name="body" value="/master/cssdWL.jsp"/>
+	</definition>
+	<definition name="sendSetForSterilizationDef" extends="logindef">		
+		<put name="body" value="/master/sendSetCSSD.jsp"/>
+	</definition>
+	<definition name="decontaminationDef" extends="logindef">		
+		<put name="body" value="/master/cssdDecontamination.jsp"/>
+	</definition>
+	<definition name="inspectionDef" extends="logindef">	
+		<put name="body" value="/master/cssdInspection.jsp"/>
+	</definition>
+	<definition name="autoClaveProcessDef" extends="logindef">	
+		<put name="body" value="/master/cssdAutoclave.jsp"/>
+	</definition>
+	<definition name="ETOprocessingDef" extends="logindef">
+		<put name="body" value="/master/cssdETOprocessing.jsp"/>
+	</definition>
+	<definition name="cssdMiscellaneousDef" extends="logindef">		
+		<put name="body" value="/master/cssdMiscellaneous.jsp"/>
+	</definition>
+	<definition name="receivedSetsFromCssdDef" extends="logindef">		
+		<put name="body" value="/master/receivedSets.jsp"/>
+	</definition>
+	<definition name="rejectedSetsDef" extends="logindef">		
+		<put name="body" value="/master/rejectedSets.jsp"/>
+	</definition>
+	<definition name="cssdDecontaminationDef" extends="logindef">		
+		<put name="body" value="/master/decontamination.jsp"/>
+	</definition>
+	<definition name="cssdInspectionDef" extends="logindef">		
+		<put name="body" value="/master/inspection.jsp"/>
+	</definition>
+	<definition name="cssdetoDef" extends="logindef">		
+		<put name="body" value="/master/cssdeto.jsp"/>
+	</definition>
+	<definition name="cssdAutoClaveDef" extends="logindef">		
+		<put name="body" value="/master/cssdAutoClaveProcessing.jsp"/>
+	</definition>
+	<definition name="cssdStoreDef" extends="logindef">	
+		<put name="body" value="/master/cssdStore.jsp"/>
+	</definition>
+	<!--returnToCssd by pallavi -->
+	<definition name="returnToCssdDef" extends="logindef">		
+		<put name="body" value="/master/returnToCssd.jsp"/>
+	</definition>
+	<definition name="recallCssdDef" extends="logindef">		
+		<put name="body" value="/master/recallCssd.jsp"/>
+	</definition>
+	<definition name="atidhiBookingDef" extends="logindef">
+		<put name="body" value="/atidhi/atidhiBooking.jsp"/>
+	</definition>
+		<definition name="atidhiRoomBookingDef" extends="logindef">
+		<put name="body" value="/bookRoom.jsp"/>
+	</definition>
+	<definition name="atidhiCancelBookingDef" extends="logindef">
+		<put name="body" value="/atidhi/cancelRoom.jsp"/>
+	</definition>
+	<definition name="searchAtidhiBookingDef" extends="logindef">
+		<put name="body" value="/atidhi/atidhiWl.jsp"/>
+	</definition>
+		<definition name="searchAtidhiDef" extends="logindef">
+		<put name="body" value="/atidhi/searchAtidhiWl.jsp"/>
+	</definition>
+		<definition name="atidhiRoomTransferDef" extends="logindef">
+		<put name="body" value="/atidhi/roomTransfer.jsp"/>
+	</definition>
+	<definition name="atidhiTransferDef" extends="logindef">
+		<put name="body" value="/atidhi/roomTransfer.jsp"/>
+	</definition>
+	<definition name="preBookingcancelBedDef" extends="logindef">
+		<put name="body" value="/atidhi/atidhiPreBookingCancel.jsp"/>
+	</definition>
+	<!--  pallavi -->
+	<!-- End of CSSD code -->
+	
+	<!-- starts of Laundry -->
+	<definition name="laundryWlDef" extends="logindef">	
+		<put name="body" value="/master/laundryWL.jsp"/>
+	</definition>
+	
+	<definition name="requestLaundrydDef" extends="logindef">	
+		<put name="body" value="/master/linenRequest.jsp"/>
+	</definition>
+	
+	<definition name="requestLaundrydIssueDef" extends="logindef">	
+		<put name="body" value="/master/linenIssue.jsp"/>
+	</definition>
+	
+	<definition name="sendLeninfromLaundryDef" extends="logindef">	
+		<put name="body" value="/master/sendSetLaundry.jsp"/>
+	</definition>
+	
+	<definition name="laundryStoreDef" extends="logindef">	
+		<put name="body" value="/master/laundryStore.jsp"/>
+	</definition>
+	
+	
+	<definition name="housekeepingWlDef" extends="logindef">	
+		<put name="body" value="/master/houseKeepingWL.jsp"/>
+	</definition>	
+	
+	<definition name="maintenanceWlDef" extends="logindef">	
+		<put name="body" value="/master/maintenanceWL.jsp"/>
+	</definition>
+	
+	<definition name="housekeepingHodWlDef" extends="logindef">	
+		<put name="body" value="/master/houseKeepingHODWL.jsp"/>
+	</definition>
+	
+	
+	
+	<!-- Ends of Laundry -->
+	
+	<!-- Starts of Laundry in Configuration -->
+		<definition name="saveLaundrySetDef" extends="logindef">	
+			<put name="body" value="/configuration/laundrySet.jsp"/>
+		</definition>
+		
+		<definition name="searchLaundrySetDef" extends="logindef">	
+			<put name="body" value="/configuration/laundrySetSearch.jsp"/>
+		</definition>
+		
+	<definition name="saveLaundryItemDef" extends="logindef">	
+			<put name="body" value="/configuration/laundryItems.jsp"/>
+	</definition>
+	
+	<definition name="searchLaundryItemDef" extends="logindef">	
+			<put name="body" value="/configuration/laundryItemsSearch.jsp"/>
+	</definition>
+	
+	<definition name="ImportsapservicesDef" extends="logindef">	
+		<put name="body" value="/configuration/Importsapservices.jsp"/>
+	</definition>
+	
+	<definition name="floorWlDef" extends="logindef">	
+		<put name="body" value="/master/floorWorkList.jsp"/>
+	</definition>
+	<definition name="requestLaundrydIssueToStoreDef" extends="logindef">	
+		<put name="body" value="/master/linenIssueToStore.jsp"/>
+	</definition>
+	
+	<!-- Ends of Laundry in Configuration -->
+	
+	<!-- Starts of ENT WorkList -->	
+	<definition name="entWorkListDef" extends="logindef">		
+		<put name="body" value="/administration/entWorkList.jsp"/>
+	</definition>	
+	<!-- End Of ENT WorkList -->
+	
+	<!-- Starts of Endoscopy WorkList -->	
+	<definition name="endoscopyWorkListDef" extends="logindef">		
+		<put name="body" value="/administration/endoscopyWorkList.jsp"/>
+	</definition>	
+	<!-- End Of Endoscopy WorkList -->
+	<!-- Starts of Nuclear Medicine WorkList -->	
+	<definition name="nmWorkListDef" extends="logindef">		
+		<put name="body" value="/administration/nuclearMedicineWorkList.jsp"/>
+	</definition>	
+	<definition name="nmdef" extends="logindef">		
+		<put name="body" value="/clinical/nuclearMedicineAcknowledgement.jsp"/>
+	</definition>
+	<definition name="nuclearMedicineResultDef" extends="logindef">		
+		<put name="body" value="/clinical/nuclearMdResultEntrySearch.jsp"/>
+	</definition>
+	<definition name="nuclearMedicineAuthoriDef" extends="logindef">
+		<put name="body" value="/clinical/nuclearMedicineAuthorization.jsp"/>
+	</definition>
+	<definition name="nuclearMedicineAuthoriResultdef" extends="logindef">
+		<put name="body" value="/clinical/nuclearMedicineAuthorization.jsp"/>
+	</definition>
+	
+	<definition name="nuclearMdPrintdef" extends="logindef">
+		<put name="body" value="/clinical/nuclearMedicinePrintSearch.jsp"/>
+	</definition>
+	<!-- End Of Endoscopy WorkList -->
+	
+	<!-- Ms Customer Sp -->
+	<!--  <definition name="msCustomerSpSaveDef" extends="logindef">
+		<put name="body" value="/configuration/msCustomerSp.jsp"/>
+	</definition>
+	<definition name="msCustomerSpSearchDef" extends="logindef">
+		<put name="body" value="/configuration/msCustomerSpsearch.jsp"/>
+	</definition> -->
+	<!-- Ms Customer Sp -->
+	<definition name="msCustomerSpSaveDef" extends="logindef">
+		<put name="body" value="/configuration/msCustomerSp.jsp"/>
+	</definition>
+	<definition name="msCustomerSearchDef" extends="logindef">
+		<put name="body" value="/configuration/msCustomerSearch.jsp"/>
+	</definition>
+	<!-- Cancel Bed-->
+	<definition name="cancelBedDef" extends="logindef">
+		<put name="body" value="/administration/cancelBed.jsp"/>
+	</definition>
+	<!-- End of cancel Bed-->
+	<!--Start of RTD Package Masters  -->
+	<definition name="rtdPackageMasterDef" extends="logindef">
+		<put name="body" value="/configuration/ipdPackageMasterss.jsp"/>
+	</definition>
+	<definition name="assgnRTDPackOTDef" extends="logindef">
+		<put name="body" value="/configuration/assignServToRTDPackage.jsp"/>
+	</definition>
+	<definition name="rtdPackageDef" extends="logindef">
+		<put name="body" value="/configuration/rtdPackage.jsp"/>
+	</definition>
+	<definition name="rtdPackageSearchDef" extends="logindef">
+		<put name="body" value="/configuration/rtdPackageSearch.jsp"/>
+	</definition>
+	<definition name="rtdPackagePayerRateDef" extends="logindef">
+		<put name="body" value="/configuration/rtdPackagePayerRate.jsp"/>
+	</definition>
+	<definition name="rtdPackagePayerRateSearchDef" extends="logindef">
+		<put name="body" value="/configuration/rtdPackagePayerRateSearch.jsp"/>
+	</definition>
+	<definition name="RtfinancialDef" extends="logindef">
+		<put name="body" value="/administration/RtfinancialDischarge.jsp"/> 
+	</definition>
+	<!--End of RTD Package Masters  -->
+	<!-- Start Of RTD Package -->
+	<definition name="rtdPackagePatientDef" extends="logindef">
+		<put name="body" value="/finance/rtdPackagePatientAssign.jsp"/>
+	</definition>
+	<definition name="rtdPackagePatientAssignhDef" extends="logindef">
+		<put name="body" value="/finance/rtdPackagePatientSearch.jsp"/>
+	</definition>
+	<definition name="RtPatBillingDef" extends="logindef">	
+		<put name="body" value="/finance/RtPatientBilling.jsp"/>
+	</definition>
+	<definition name="RtfinalBillDef" extends="logindef">	
+		<put name="body" value="/finance/RtfinalBill.jsp"/>
+	</definition>
+	<definition name="RtfinalRecieptDef" extends="logindef">	
+		<put name="body" value="/finance/RtfinalReceipt.jsp"/>
+	</definition>
+	<definition name="RtpayerBillDef" extends="logindef">	
+		<put name="body" value="/finance/RtpayerBill.jsp"/>
+	</definition>
+	<definition name="Rtservicedef" extends="logindef">
+		<put name="body" value="/administration/RtserviceWorkList.jsp"/> 
+	</definition>
+	<definition name="rtauthorizeBillingDef" extends="logindef">	
+		<put name="body" value="/finance/rtAuthorize.jsp"/>
+	</definition>
+	<definition name="rtdPackagePatientAssignhDef" extends="logindef">
+		<put name="body" value="/finance/rtdPackagePatientSearch.jsp"/>
+	</definition>
+	<definition name="rtdRefundDef" extends="logindef">
+		<put name="body" value="/finance/rtdRefund.jsp"/>
+	</definition>
+	<definition name="showTnmDef" template="/clinical/Tnm.jsp">
+		<put name="body" value="/clinical/Tnm.jsp"/>
+	</definition>
+	<!-- End Of RTD Package -->
+	<definition name="dischargesummDef" template="/configuration/dischargesumm.jsp">
+		<put name="body" value="/configuration/dischargesumm.jsp"/>
+	</definition>
+	<!-- Start Of Dharani Indent-->
+	<definition name="searchToStoreDef" extends="logindef">		
+		<put name="body" value="/configuration/toStoreSearch.jsp"/>
+	</definition>
+	<!-- From Store from SAP -->
+	<definition name="searchFromStoreDef" extends="logindef">		
+		<put name="body" value="/configuration/fromStoreSearch.jsp"/>
+	</definition>
+	<definition name="indentDef" extends="logindef">
+		<put name="body" value="/inventory/indent.jsp"/>
+	</definition>
+	<definition name="indentCreateDef" extends="logindef">
+		<put name="body" value="/inventory/indentCreate.jsp"/>
+	</definition>
+	<definition name="indentWLDef" extends="logindef">
+		<put name="body" value="/inventory/indentWL.jsp"/>
+	</definition>
+	<definition name="issueIndentDef" extends="logindef">
+		<put name="body" value="/inventory/issueIndent.jsp"/>
+	</definition>
+	<definition name="returnsReceiveScreenDef" extends="logindef">
+		<put name="body" value="/inventory/returnsReceiveScreen.jsp"/>
+	</definition>
+	<definition name="materialWLdef" extends="logindef">		
+		<put name="body" value="/inventory/materialWL.jsp"/>
+	</definition>
+	<definition name="indentDef" extends="logindef">
+		<put name="body" value="/inventory/indent.jsp"/>
+	</definition>
+	<definition name="searchIndentDef" extends="logindef">
+		<put name="body" value="/inventory/searchIndentWL.jsp"/>
+	</definition>
+	<definition name="indentReturnDef" extends="logindef">
+		<put name="body" value="/inventory/returnIndent.jsp"/>
+	</definition> 
+	<definition name="fromStoreToStoreDef" extends="logindef">
+		<put name="body" value="/inventory/fromStoreToStore.jsp"/>
+	</definition> 
+	<definition name="issueStoretoStoreDef" extends="logindef">
+		<put name="body" value="/inventory/issueStoretoStore.jsp"/>
+	</definition>
+	<definition name="storeTransferWLDef" extends="logindef">
+		<put name="body" value="/inventory/storeTransferWL.jsp"/>
+	</definition>
+	<definition name="storeTransferApproveWLDef" extends="logindef">
+		<put name="body" value="/inventory/storeTransferApproveWL.jsp"/>
+	</definition>
+	
+	<definition name="storeAcknowledgeDef" extends="logindef">
+		<put name="body" value="/inventory/storeAcknowledg.jsp"/>
+	</definition>
+	<definition name="returnsScreenDef" extends="logindef">
+		<put name="body" value="/inventory/returnsScreen.jsp"/>
+	</definition>
+	<definition name="corporatepartialDef" extends="logindef">
+		<put name="body" value="/finance/corporatePartialPayment.jsp"/>
+	</definition>
+	<definition name="corporatePartialDef" extends="logindef">
+		<put name="body" value="/finance/corporatePartialPayment.jsp"/>
+	</definition>
+	<!-- End Of Dharani Indent-->
+	<definition name="CSSDReportsDef" extends="logindef">
+		<put name="body" value="/master/CSSDReports.jsp"/>
+	</definition>
+	<!-- start of ot pharmacy worklist -->
+	<definition name="otPharmacyWLDef" extends="logindef">		
+		<put name="body" value="/administration/otPharmacyWorkList.jsp"/>
+	</definition>
+	<!-- end of ot pharmacy worklist -->
+	<!-- Start of OP FollowUp Note -->
+	<definition name="showOpFollowUpNoteDef" template="/clinical/opFollowUpNote.jsp">		
+		<put name="body" value="/clinical/opFollowUpNote.jsp"/>
+	</definition>
+		<!--start of kapil  -->
+	<definition name="HelthCheckPrintWLDef" extends="logindef">		
+		<put name="body" value="/administration/healthCheckPrintList.jsp"/>
+	</definition>
+	<definition name="prReprintDef" extends="logindef">		
+		<put name="body" value="/operations/prReprint.jsp"/>
+	</definition>
+	<definition name="poReprintDef" extends="logindef">		
+		<put name="body" value="/operations/poReprint.jsp"/>
+	</definition>
+	<definition name="grnReprintDef" extends="logindef">		
+		<put name="body" value="/operations/grnReprint.jsp"/>
+	</definition>
+	<!-- Start Of Token Management System -->
+	 <!-- <definition name="tokenMgntDef" extends="logindef">
+		<put name="body" value="/clinical/tokenManagement.jsp"/>
+	</definition> -->
+	<!-- End Of Token Management System -->
+	<!-- HR Module  -->
+	<definition name="hremployeeMasterDef" extends="logindef">		
+		<put name="body" value="/hr/hrEmployee.jsp"/>
+	</definition>
+	
+	<definition name="hrtimeManagementDef" extends="logindef">		
+		<put name="body" value="/hr/empLeaveUpdate.jsp"/>
+	</definition>
+	
+	<definition name="hrsalaryStructureDef" extends="logindef">		
+		<put name="body" value="/hr/hrSalaryStructure.jsp"/>
+	</definition>
+	<definition name="hrtimeDataMaintanceDef" extends="logindef">		
+		<put name="body" value="/hr/hrtimeMaintanance.jsp"/>
+	</definition>
+	<definition name="hrpayrollProcessDef" extends="logindef">		
+		<put name="body" value="/hr/hrPayrollProcess.jsp"/>
+	</definition>
+	<definition name="empRoasterSaveDef" extends="logindef">		
+		<put name="body" value="/hr/hrEmpRoasterCreation.jsp"/>
+	</definition>
+	<definition name="empRoasterUpdateDef" extends="logindef">		
+		<put name="body" value="/hr/hrEmpRoasterSingleUpdate.jsp"/>
+	</definition>
+	<definition name="hrLeaveManagementDef" extends="logindef">		
+		<put name="body" value="/hr/applyLeave.jsp"/>
+	</definition>
+	<definition name="hrSupervisorWorkListDef" extends="logindef">		
+		<put name="body" value="/hr/supervisorLeaveWL.jsp"/>
+	</definition>
+		<definition name="hrSupervisorCheckLeavesDef" extends="logindef">		
+		<put name="body" value="/hr/checkEmpDetailsOfLeave.jsp"/>
+	</definition>
+	<definition name="hrEmployeeWorkListDef" extends="logindef">		
+		<put name="body" value="/hr/employeeLeaveWL.jsp"/>
+	</definition>
+	<definition name="hrEmployeeCheckLeaveDef" extends="logindef">		
+		<put name="body" value="/hr/checkEmpLeaveDtls.jsp"/>
+	</definition>
+	<definition name="empMultiRoasterUpdateDef" extends="logindef">		
+		<put name="body" value="/hr/hrMultipleEmpRoasterUpdate.jsp"/>
+	</definition>
+	<definition name="hrEmployeepayrollProcessDef" extends="logindef">		
+		<put name="body" value="/hr/hrEmployeePayrollProcess.jsp"/>
+	</definition>
+	<definition name="saveEduTypeDef" extends="logindef">
+		<put name="body" value="/hr/educationalType.jsp"/>
+	</definition>
+	<definition name="searchEduTypeDef" extends="logindef">
+		<put name="body" value="/hr/educationalTypeSearch.jsp"/>
+	</definition>
+    <definition name="saveHolidayCalendarDef" extends="logindef">
+		<put name="body" value="/hr/saveHolidayCalendar.jsp"/>
+	</definition>
+	 <definition name="savePolicyDef" extends="logindef">
+		<put name="body" value="/hr/saveLeavePolicy.jsp"/>
+	</definition>
+	 <definition name="searchPolicyDef" extends="logindef">
+		<put name="body" value="/hr/searchUpdateLeavePolicy.jsp"/>
+	</definition>
+	 <definition name="viewHolidayCalendarDef" extends="logindef">
+		<put name="body" value="/hr/empHolidayCalendarView.jsp"/>
+	</definition>
+	<definition name="CancellingApproveLeaveDef" extends="logindef">
+		<put name="body" value="/hr/cancellingApproveLeave.jsp"/>
+	</definition>
+	<definition name="ApprovedLeaveCancellationDef" extends="logindef">		
+		<put name="body" value="/hr/approveLeaveCancellation.jsp"/>
+	</definition>
+	<!-- End of HR Module  -->
+	 <definition name="CheckOutPrintWLDef" extends="logindef">
+		<put name="body" value="/administration/checkOutSlip.jsp"/>
+	</definition>
+	<definition name="moleculedef" extends="logindef">
+		<put name="body" value="/configuration/saveMolecule.jsp"/>
+	</definition>
+	<definition name="moleculeSearchdef" extends="logindef">
+		<put name="body" value="/configuration/searchMolecule.jsp"/>
+	</definition>
+	<definition name="ipBillDef" extends="logindef">
+		<put name="body" value="/administration/ipApproximateBill.jsp"/>
+	</definition>
+	<definition name="admissionDef" extends="logindef">
+		<put name="body" value="/administration/admissionReceiptWL.jsp"/>
+	</definition>
+	<definition name="tentativeDef" extends="logindef">		
+		<put name="body" value="/administration/tentativeDischargeDateWL.jsp"/>
+	</definition>
+	<!-- Intransit stock Report -->
+	<definition name="inTransitDef" extends="logindef">
+		<put name="body" value="/Reports/intransitReport.jsp"/>
+	</definition>
+	<!-- Search from store - to store  -->	
+	<definition name="searchFromStoretoToStoreDef" extends="logindef">
+		<put name="body" value="/inventory/searchFromStore_ToStore.jsp"/>
+	</definition>	
+	<!--End Search from store - to store  -->
+	<!-- Customer Mater -->
+	<definition name="customerMasterDef" extends="logindef">
+		<put name="body" value="/master/customerMaster.jsp"/>
+	</definition>
+	<definition name="customerMasterSearchDef" extends="logindef">
+		<put name="body" value="/master/customerMasterSearch.jsp"/>
+	</definition>
+	<definition name="StockLedgerReportDef" extends="logindef">
+		<put name="body" value="/Reports/stockLegderReport.jsp"/>
+	</definition>
+	<definition name="empTemplatesDef" extends="logindef">		
+		<put name="body" value="/hr/empLetters.jsp"/>
+	</definition>
+	<definition name="saveCoPayDef" extends="logindef">		
+		<put name="body" value="/finance/saveCoPayment.jsp"/>
+	</definition>
+	<definition name="searchUpdtCoPayDef" extends="logindef">		
+		<put name="body" value="/finance/searchCoPay.jsp"/>
+	</definition>
+	<definition name="attributeToNotesdef" extends="logindef">		
+		<put name="body" value="/configuration/assignAttributeToNotes.jsp"/>
+	</definition>
+	<definition name="pharmacyStockOverviewReportDef" extends="logindef">		
+		<put name="body" value="/Reports/pharmacyStockOverViewReport.jsp"/>
+	</definition>
+	<definition name="trainingCardDef" extends="logindef">
+		<put name="body" value="/hr/trainingCard.jsp"/>
+	</definition>
+	<definition name="searchTrainingCardDef" extends="logindef">
+		<put name="body" value="/hr/searchTrainingCard.jsp"/>
+	</definition>
+	<definition name="loginScrollReportDef" extends="logindef">
+		<put name="body" value="/Reports/loginScrollReport.jsp"/>
+	</definition>
+	<definition name="hrReportsDef" extends="logindef">
+		<put name="body" value="/hr/hrReports.jsp"/>
+	</definition>
+	<definition name="luxuryTaxReportDef" extends="logindef">
+		<put name="body" value="/Reports/luxuryTaxReport.jsp"/>
+	</definition>
+	<definition name="changePayModeDef" extends="logindef">
+		<put name="body" value="/finance/chnagePaymode.jsp"/>
+	</definition>
+	<definition name="savePayerwiseServiceDef" extends="logindef">
+		<put name="body" value="/configuration/savePayerwiseService.jsp"/>
+	</definition>
+	<definition name="searchUpdatePayerwiseServiceDef" extends="logindef">
+		<put name="body" value="/configuration/updatePayerwiseService.jsp"/>
+	</definition>
+	<definition name="hospitalBussinessReportDef" extends="logindef">
+		<put name="body" value="/Reports/hospitalBusinessReport.jsp"/>
+	</definition>
+	
+	<definition name="refundBillRePrintdef" extends="logindef">
+		<put name="body" value="/finance/refundBillReprint.jsp"/>
+	</definition>
+	<definition name="outstandingBillRePrintdef" extends="logindef">
+		<put name="body" value="/finance/outstandingBillReprint.jsp"/>
+	</definition>
+
+	<!-- by sagar for update service alias -->
+	<definition name="UpdateServiceAliasDef" extends="logindef">
+		<put name="body" value="/finance/updateServiceAlias.jsp"/>
+	</definition>
+	<definition name="changeUserStoredef" extends="logindef">
+		<put name="body" value="/configuration/changeUserStore.jsp"/>
+	</definition>
+	<definition name="payerWiseNonMedicalServicesdef" extends="logindef">
+		<put name="body" value="/configuration/payerWiseNonMedicalServices.jsp"/>
+	</definition>
+	<definition name="servicesRestrictiondef" extends="logindef">
+		<put name="body" value="/configuration/servicesRestriction.jsp"/>
+	</definition>
+	
+	<definition name="itemWiseVendorReturnsDef" extends="logindef">
+		<put name  ="body" value="/operations/itemWiseVendorReturns.jsp"/>
+	</definition>
+	
+	<definition name="vendorReturnsReprintDef" extends="logindef">
+		<put name="body" value="/operations/vendorReturnsReprint.jsp"/>
+	</definition>
+	<!-- start of Amulya -->
+	<definition name="saveHsnGroupDef" extends="logindef">
+		<put name="body" value="/configuration/saveHsnGroup.jsp"/>
+	</definition>
+	<definition name="searchUpdateHsnGroupDef" extends="logindef">
+		<put name="body" value="/configuration/searchUpdateHsnGroup.jsp"/>
+	</definition>
+	<!-- End of Amulya -->
+	<!-- start of Venkatesh -->	
+	
+	<definition name="saveHSNGSTMappingDef" extends="logindef">
+		<put name="body" value="/configuration/saveHsnGstMapping.jsp"/>
+	</definition>
+	<!-- end of Venkatesh -->	
+    <definition name="labUnauthorizedPrintDef" extends="logindef">
+		<put name="body" value="/clinical/labUnauthorizedResultPrint.jsp"/>
+	</definition>
+	<definition name="returnStoretoStoreDef" extends="logindef">
+		<put name="body" value="/inventory/returnStoreToStore.jsp"/>
+	</definition>
+	<definition name="returnStoretoStoreApprovalDef" extends="logindef">
+		<put name="body" value="/inventory/returnStoreToStoreSearch.jsp"/>
+	</definition>
+	<definition name="doctorWiseTokenMangementDef" extends="logindef">
+		<put name="body" value="/configuration/doctorWiseTokenMangement.jsp"/>
+	</definition>
+	<definition name="appointmentTokenMangementDef"  template="/clinical/appointmentTokenManagement.jsp">
+		<put name="body" value="/clinical/appointmentTokenManagement.jsp"/>
+	</definition>
+	<definition name="cncDashBoardDef" extends="logindef">
+		<put name="body" value="/login/newDashBoard.jsp"/>
+	</definition>
+	<definition name="mimDashBoardDef" extends="logindef">
+		<put name="body" value="/login/ManagementDashBoard.jsp"/>
+	</definition>
+	<definition name="PatientClearenceDef" extends="logindef">
+		<put name="body" value="/clinical/tokenMngtWiseWL.jsp"/>
+	</definition>
+		<definition name="dAYCAREDISCHARGEDef" extends="logindef">
+		<put name="body" value="/administration/daycareDischarge.jsp"/>
+	</definition>
+		<definition name="stockReconciliationDef" extends="logindef">
+		<put name="body" value="/operations/stockReconciliation.jsp"/>
+	</definition>
+	<!-- Added by Ashok -->
+	<definition name="stockReconciliationApprovalDef" extends="logindef">
+		<put name="body" value="/operations/stockReconciliationApproval.jsp"/>
+	</definition>
+	<definition name="discardItemsDef" extends="logindef">
+		<put name="body" value="/operations/discardItems.jsp"/>
+	</definition>
+	<definition name="discardItemsWLDef" extends="logindef">
+		<put name="body" value="/operations/discardItemsWorklist.jsp"/>
+	</definition>
+	<definition name="searchDischargeSummarydef" extends="logindef">
+		<put name="body" value="/configuration/dischargeSearch.jsp"/>
+	</definition>
+	<definition name="searchDischargeSummaryydef" extends="logindef">
+		<put name="body" value="/configuration/dischargeSearchs.jsp"/>
+	</definition>
+	<!-- Hari emergency   -->
+	<definition name="emergencyConsumablesWLDef" extends="logindef">
+		<put name="body" value="/administration/emergencyworklist.jsp"/>
+	</definition>
+	
+	<definition name="saveCardiologyTemplateDef" extends="logindef">
+		<put name="body" value="/configuration/cardioTestEditor.jsp"/>
+	</definition>
+	<definition name="searchUpdateCardiologyTemplateDef" extends="logindef">
+		<put name="body" value="/configuration/searchCardioTestEditor.jsp"/>
+	</definition>
+	
+	
+	<!-- Hari emergency   -->
+	<definition name="emergencyConsumablesWLDef" extends="logindef">
+		<put name="body" value="/administration/emergencyworklist.jsp"/>
+	</definition>
+
+
+<!-- -Asset Mangement start -->
+	<definition name="assetAcquisitionDef" extends="logindef">
+		<put name="body" value="/AssetManagement/assetAcquisition.jsp"/>
+	</definition>
+	<definition name="assetHistoryDef" extends="logindef">
+		<put name="body" value="/AssetManagement/assetHistory.jsp"/>
+	</definition>
+	<definition name="subAssetHistoryReportDef" extends="logindef">
+		<put name="body" value="/AssetManagement/subAssetHistoryReport.jsp"/>
+	</definition>
+		<definition name="createAssetMasterDef" extends="logindef">
+		<put name="body" value="/AssetManagement/createAssetMaster.jsp"/>
+	</definition>
+	<definition name="assetHistorysheetDef" extends="logindef">
+		<put name="body" value="/AssetManagement/assetHistorysheet.jsp"/>
+	</definition>
+    <definition name="subAssetAquisitionDef" extends="logindef">
+		<put name="body" value="/AssetManagement/subAssetAcquisition.jsp"/>
+	</definition>
+<definition name="assetServiceSheetDef" extends="logindef">
+		<put name="body" value="/AssetManagement/assetServiceSheet.jsp"/>
+	</definition>
+	<definition name="createSubAssetmasterDef" extends="logindef">
+		<put name="body" value="/AssetManagement/createSubAssetmaster.jsp"/>
+	</definition>
+	<definition name="searchSubAssetmasterDef" extends="logindef">
+		<put name="body" value="/AssetManagement/searchSubAssetmaster.jsp"/>
+	</definition>
+	<definition name="searchUpdateAssetSheetDef" extends="logindef">
+		<put name="body" value="/AssetManagement/searchUpdateAssetSheet.jsp"/>
+	</definition>
+	<definition name="searchAssetMasterDef" extends="logindef">
+		<put name="body" value="/AssetManagement/searchAssetMaster.jsp"/>
+	</definition>
+	<definition name="subAssetAquisitionSearchDef" extends="logindef">
+		<put name="body" value="/AssetManagement/subAssetAcquisitionSearch.jsp"/>
+	</definition>
+	<definition name="assetAcquisitionSearchDef" extends="logindef">
+		<put name="body" value="/AssetManagement/assetAcquisitionSearch.jsp"/>
+	</definition>
+	<definition name="infectionMonitoringDef" extends="logindef">
+		<put name="body" value="/EnvironmentsIncidents/infectionMonitoring.jsp"/>
+	</definition>
+	<definition name="searchInfectionDef" extends="logindef">
+		<put name="body" value="/EnvironmentsIncidents/searchInfection.jsp"/>
+	</definition>
+	<definition name="infectionResultEntryDef" extends="logindef">
+		<put name="body" value="/EnvironmentsIncidents/infectionResultEntry.jsp"/>
+	</definition>
+	<definition name="searchInfectionResultEntryDef" extends="logindef">
+		<put name="body" value="/EnvironmentsIncidents/searchInfectionResultEntry.jsp"/>
+	</definition>
+	<definition name="createAssetSaleDef" extends="logindef">
+		<put name="body" value="/AssetManagement/createAssetSale.jsp"/>
+	</definition>
+	<definition name="assetSaleHistoryReportDef" extends="logindef">
+		<put name="body" value="/AssetManagement/assetSaleHistoryReport.jsp"/>
+	</definition>
+		<definition name="createAssetTransferDef" extends="logindef">
+		<put name="body" value="/AssetManagement/createAssetTransfer.jsp"/>
+	</definition>
+	<definition name="searchUpdateAssetTransferDef" extends="logindef">
+		<put name="body" value="/AssetManagement/searchUpdateAssetTransfer.jsp"/>
+	</definition>
+	
+	<definition name="assetTransferHistoryReportDef" extends="logindef">
+		<put name="body" value="/AssetManagement/assetTransferHistoryReport.jsp"/>
+	</definition>
+	
+	
+	<!-- daily diet sheet -->
+	
+	<definition name="dailyDietSheetDef" extends="logindef">
+		<put name="body" value="/administration/dailyDietSheet.jsp"/>
+	</definition>
+	
+	<!-- -Asset Mangement end -->
+	
+	<!-- Rahiman added letterhead screen start here  -->	
+	<definition name="letterheadDef" extends="logindef">
+		<put name="body" value="/administration/letterHead.jsp"/>
+	</definition>
+	<!-- Rahiman added letterhead screen start here  -->	
+		<definition name="authorizeBillingDef" extends="logindef">	
+		<put name="body" value="/finance/authorize.jsp"/>
+	</definition>
+	<definition name="stockMovementReportdef" extends="logindef">
+		<put name="body" value="/Reports/stockMovementReport.jsp"/>
+	</definition>
+	<definition name="iPPharmacyBillingDef" extends="logindef">
+		<put name="body" value="/operations/iPPharmacyBilling.jsp"/>
+	</definition>
+	
+	<definition name="iPInvestigationsBillingDef" extends="logindef">
+		<put name="body" value="/finance/iPInvestigationsBilling.jsp"/>
+	</definition>
+	<!-- Srikar added screen start here  -->
+	<definition name="oPServicesBillingDef" extends="logindef">
+		<put name="body" value="/finance/OPServicesBilling.jsp"/>
+	</definition>
+	<!-- Srikar added screen end here  -->
+	<!-- Vittal added    -->
+	<definition name="dischargesummDisDef" template="/configuration/dischargesummDis.jsp">
+		<put name="body" value="/configuration/dischargesummDis.jsp"/>
+	</definition>
+	<definition name="dischargeSummaryDisdef" extends="logindef">
+		<put name="body" value="/configuration/dischargeSummaryDis.jsp"/>
+	</definition>
+	<definition name="revenueReportdef" extends="logindef">
+		<put name="body" value="/Reports/revenueReport.jsp"/>
+	</definition>
+	<definition name="loginRevenueDashboarddef" extends="logindef">		
+		<put name="body" value="/login/loginRevenueDashBoard.jsp"/>
+	</definition>
+	<definition name="depositBillReprintdef" extends="logindef">
+		<put name="body" value="/finance/depositBillReprint.jsp"/>
+	</definition>	
+	<!-- Start by Vittal -->
+	<definition name="updateMrpDef" extends="logindef">
+		<put name="body" value="/operations/updateMrp.jsp"/>
+	</definition>
+	<!-- End by Vittal -->
+	<!-- Start by Vittal -->
+	<definition name="pharmacyItemCreationDef" extends="logindef">
+		<put name="body" value="/Pharmacy/pharmacyItemCreation.jsp"/>
+	</definition>
+	<definition name="searchUpdatePharmacyItemDef" extends="logindef">
+		<put name="body" value="/Pharmacy/UpdatePharmacyItemSearch.jsp"/>
+	</definition>
+	<!-- End by Vittal -->
+	<definition name="tariffUpdatingDef" extends="logindef">
+		<put name="body" value="/configuration/tariffUpdating.jsp"/>
+	</definition>
+	<definition name="opAdmissionDef" extends="logindef">
+		<put name="body" value="/clinical/saveOpAdmission.jsp"/>
+	</definition>
+	<definition name="searchUpdateOpDef" extends="logindef">
+		<put name="body" value="/clinical/searchUpdateOpAdmission.jsp"/>
+	</definition>
+	<definition name="OPPrescriptionNoteDef" template="/clinical/OPPrescriptionNote.jsp">		
+		<put name="body" value="/clinical/OPPrescriptionNote.jsp"/>
+	</definition>
+	<!--vittal Added here-->
+	<definition name="rtdisHeaddef" extends="logindef">
+		<put name="body" value="/finance/rtdiscountTypes.jsp"/>
+	</definition>
+	<definition name="changeRtFractionDef" extends="logindef">
+		<put name="body" value="/finance/changeRtfraction.jsp"/>
+	</definition>
+	<definition name="rtchangeSerPriceDef" extends="logindef">
+		<put name="body" value="/finance/RtChangeServicePrice.jsp"/>
+	</definition>
+	<!--vittal ended here-->
+	<definition name="sickLeaveCertificateDef" extends="logindef">		
+		<put name="body" value="/administration/sickLeaveCertificate.jsp"/>
+	</definition>
+	
+	<!-- Added by srikar -->
+	<definition name="depositeRePrintdef" extends="logindef">
+		<put name="body" value="/finance/depositeRePrint.jsp"/>
+	</definition>
+	<definition name="refunddepositeRePrintdef" extends="logindef">
+		<put name="body" value="/finance/refunddepositeRePrint.jsp"/>
+	</definition>
+	<definition name="/certificatesRePrintDef" extends="logindef">		
+		<put name="body" value="/administration/certificatesRePrint.jsp"/>
+	</definition>
+	<!-- End here -->
+	<definition name="ipInvBillReprintdef" extends="logindef">
+		<put name="body" value="/finance/ipInvBillReprint.jsp"/>
+	</definition>	
+	<definition name="searchUpdateAssetSaleDef" extends="logindef">
+		<put name="body" value="/AssetManagement/searchUpdateAssetSale.jsp"/>
+	</definition>
+	<definition name="updateRegistrationApiDef" extends="logindef">
+		<put name="body" value="/administration/updateRegistrationApi.jsp"/>
+	</definition>
+	<definition name="doctorTimingsdef" extends="logindef">
+		<put name="body" value="/administration/doctorTimings.jsp"/>
+	</definition>
+	<definition name="digitalDisplaydef" template="/myLayout.jsp">
+		<put name="body" value="/clinical/digitalScreen.jsp"/>
+	</definition>
+	<definition name="pricingMatrixDef" extends="logindef">
+		<put name="body" value="/finance/pricingMatrix.jsp"/>
+	</definition>
+	<definition name="digitalDisplaydef" extends="logindef">		
+		<put name="body" value="/clinical/digitalScreen.jsp"/>
+	</definition>
+	<definition name="saveMedicalInstructionDef" extends="logindef">
+    <put name="body" value="/configuration/saveMedicalInstruction.jsp"/>
+    </definition>
+    <definition name="searchUpdateMedicalInstructionDef" extends="logindef">
+    <put name="body" value="/configuration/searchUpdateMedicalInstruction.jsp"/>
+    </definition>
+    <definition name="patientAllergyReportsDef" extends="logindef">
+		<put name="body" value="/Reports/patientAllergyReports.jsp"/>
+	</definition>
+    <definition name="requisitionReprintdef" extends="logindef">
+		<put name="body" value="/finance/requisitionReprint.jsp"/>
+	</definition>
+	<definition name="consentsdef" extends="logindef">
+		<put name="body" value="/administration/consents.jsp"/>
+	</definition>
+	<definition name="recorddef" extends="logindef">
+		<put name="body" value="/administration/record.jsp"/>
+	</definition>
+	<definition name="consentsdef" extends="logindef">
+		<put name="body" value="/administration/consents.jsp"/>
+	</definition>
+	<definition name="recorddef" extends="logindef">
+		<put name="body" value="/administration/record.jsp"/>
+	</definition>
+	<definition name="shareddef" extends="logindef">
+		<put name="body" value="/administration/shared.jsp"/>
+	</definition>
+	<definition name="QRCodedef" extends="logindef">
+		<put name="body" value="/administration/qrCode.jsp"/>
+	</definition>
+	<definition name="consentsdef" extends="logindef">
+		<put name="body" value="/administration/consents.jsp"/>
+	</definition>
+	<definition name="recorddef" extends="logindef">
+		<put name="body" value="/administration/record.jsp"/>
+	</definition>
+	<definition name="consentsdef" extends="logindef">
+		<put name="body" value="/administration/consents.jsp"/>
+	</definition>
+	<definition name="recorddef" extends="logindef">
+		<put name="body" value="/administration/record.jsp"/>
+	</definition>
+	<definition name="shareddef" extends="logindef">
+		<put name="body" value="/administration/shared.jsp"/>
+	</definition>
+	<definition name="QRCodedef" extends="logindef">
+		<put name="body" value="/administration/qrCode.jsp"/>
+	</definition>
+	<definition name="patientClinicalHistoryReportDef" extends="logindef">
+		<put name="body" value="/Reports/patientClinicalReport.jsp"/>
+	</definition>
+	<definition name="vaccinationReportDef" extends="logindef">
+		<put name="body" value="/Reports/vaccinationReport.jsp"/>
+	</definition>
+	<definition name="diagnosisIcdReportsDef" extends="logindef">
+		<put name="body" value="/Reports/diagnosisICDReport.jsp"/>
+	</definition>
+
+	<!--  Canteen Management  -->
+    <definition name="saveProductCategoryDef" extends="logindef">
+        <put name="body" value="/canteenManagement/saveProductCategory.jsp"/>
+    </definition>
+<definition name="searchProductCategoryDef" extends="logindef">
+<put name="body" value="/canteenManagement/searchProductCategory.jsp"/>
+</definition>
+<definition name="saveItemCreationDef" extends="logindef">
+<put name="body" value="/canteenManagement/saveItemCreation.jsp"/>
+</definition>
+<definition name="searchItemCreationDef" extends="logindef">
+<put name="body" value="/canteenManagement/searchItemCreation.jsp"/>
+</definition>
+<definition name="saveUnitDef" extends="logindef">
+<put name="body" value="/canteenManagement/saveUnit.jsp"/>
+</definition>
+<definition name="searchUnitDef" extends="logindef">
+<put name="body" value="/canteenManagement/searchUnit.jsp"/>
+</definition>
+<definition name="saveCanteenCustomerDef" extends="logindef">
+<put name="body" value="/canteenManagement/saveCanteenCustomer.jsp"/>
+</definition>
+<definition name="searchCanteenCustomerDef" extends="logindef">
+<put name="body" value="/canteenManagement/searchCanteenCustomer.jsp"/>
+</definition>
+<definition name="displayCanteenBillDef" template="/canteenManagement/createBillForCanteen.jsp">
+<put name="body" value="/canteenManagement/createBillForCanteen.jsp"/>
+</definition>
+<definition name="recallHoldRecordsDef" template="/canteenManagement/recallHoldRecords.jsp">
+<put name="body" value="/canteenManagement/recallHoldRecords.jsp"/>
+</definition>
+<definition name="disCanteenBillDef" extends="logindef">
+<put name="body" value="/canteenManagement/createBillForCanteen.jsp"/>
+</definition>
+<definition name="canteenMgmtReportsDef" extends="logindef">
+<put name="body" value="/canteenManagement/canteenReports.jsp"/>
+</definition>
+<definition name="canteenScrollReportDef" extends="logindef">
+<put name="body" value="/canteenManagement/canteenMgmtScrollReport.jsp"/>
+</definition>
+<definition name="canteenInvoiceReprintDef" extends="logindef">
+<put name="body" value="/canteenManagement/canteenInvoiceReprint.jsp"/>
+</definition>
+<definition name="canteenDashboardDef" template="/canteenManagement/canteenMgmtDashboard.jsp">
+<put name="body" value="/canteenManagement/canteenMgmtDashboard.jsp"/>
+</definition>
+<definition name="itemWiseStoreToStoreDef" extends="logindef">
+<put name="body" value="/inventory/itemWiseStoreToStore.jsp"/>
+</definition>
+<definition name="modifyServicePriceRprtDef" extends="logindef">
+<put name="body" value="/Reports/modifyServicePriceReport.jsp"/>
+</definition>
+
+<definition name="healthCheckCancellationDef" extends="logindef">
+<put name="body" value="/clinical/healthCheckCancellation.jsp"/>
+</definition>
+<definition name="labPrintResulIngrtDef2" extends="logindef">
+		<put name="body" value="/clinical/labPatientStatus.jsp"/>
+	</definition>
+		<!-- endo scopy start -->
+	<definition name="endoRequestdef" extends="logindef">
+		<put name="body" value="/administration/endoScopyRequestForm.jsp"/>
+	</definition>
+	<definition name="endoRequestSearchdef" extends="logindef">
+		<put name="body" value="/administration/endoRequestSearch.jsp"/>
+	</definition>
+	<definition name="endoWldef" extends="logindef">
+		<put name="body" value="/administration/endoWl.jsp"/>
+	</definition>
+	<!-- endo scopy end -->
+	<!-- Cath Lab start -->
+	<definition name="cathRequestdef" extends="logindef">
+		<put name="body" value="/administration/cathLabRequestForm.jsp"/>
+	</definition>
+	<definition name="cathRequestSearchdef" extends="logindef">
+		<put name="body" value="/administration/cathLabRequestSearch.jsp"/>
+	</definition>
+	<definition name="cathWldef" extends="logindef">
+		<put name="body" value="/administration/cathLabWl.jsp"/>
+	</definition>
+	<!-- Cath Lab end -->
+
+	<definition name="saveAlsDef" extends="logindef">
+		<put name="body" value="/checklist/saveAls.jsp"/>
+	</definition>
+	<definition name="searchUpdateAlsDef" extends="logindef">
+		<put name="body" value="/checklist/searchUpdateAls.jsp"/>
+	</definition>
+	<definition name="saveASMDef" extends="logindef">
+		<put name="body" value="/ambulanceManagement/saveASM.jsp"/>
+	</definition>
+	<definition name="searchUpdateASMDef" extends="logindef">
+		<put name="body" value="/ambulanceManagement/searchUpdateASM.jsp"/>
+	</definition>
+	<definition name="aFRReportDef" extends="logindef">
+		<put name="body" value="/ambulanceManagement/aFRReport.jsp"/>
+	</definition>
+	<definition name="saveAFRDef" extends="logindef">
+		<put name="body" value="/ambulanceManagement/saveAFR.jsp"/>
+	</definition>
+	<definition name="searchAFRDef" extends="logindef">
+		<put name="body" value="/ambulanceManagement/searchAFR.jsp"/>
+	</definition>
+	<definition name="saveAcsDef" extends="logindef">
+		<put name="body" value="/checklist/saveAcs.jsp"/>
+	</definition>
+	<definition name="searchUpdateAcsDef" extends="logindef">
+		<put name="body" value="/checklist/searchUpdateAcs.jsp"/>
+	</definition>
+<!-- saisagar-end --> 
+	<definition name="requestForCollectionDef" extends="logindef">
+		<put name="body" value="/bioMedicalWasteManagement/requestForCollection.jsp"/>
+	</definition>
+	<definition name="collectionScheduleWLDef" extends="logindef">
+		<put name="body" value="/bioMedicalWasteManagement/collectionScheduleWL.jsp"/>
+	</definition>
+	<definition name="BmwDispensingDef" extends="logindef">
+		<put name="body" value="/bioMedicalWasteManagement/BmwDispensing.jsp"/>
+	</definition>
+	<definition name="BMWReportDef" extends="logindef">
+		<put name="body" value="/bioMedicalWasteManagement/BMWReport.jsp"/>
+	</definition>
+	<definition name="saveBMWRFCDef" extends="logindef">
+		<put name="body" value="/bioMedicalWasteManagement/saveBMWRFC.jsp"/>
+	</definition>
+	<definition name="searchUpdateBMWRFCDef" extends="logindef">
+		<put name="body" value="/bioMedicalWasteManagement/searchUpdateBMWRFC.jsp"/>
+	</definition>
+	<definition name="saveECDDef" extends="logindef">
+		<put name="body" value="/checklist/saveEcd.jsp"/>
+	</definition>
+	<definition name="searchUpdateECDDef" extends="logindef">
+		<put name="body" value="/checklist/searchUpdateEcd.jsp"/>
+	</definition>
+	<definition name="bagandCatMappingDef" extends="logindef">
+		<put name="body" value="/configuration/bagandCatMapping.jsp" />
+	</definition>
+	<definition name="BMWRequestReportDef" extends="logindef">
+		<put name="body" value="/bioMedicalWasteManagement/BMWRequestReport.jsp"/>
+	</definition>
+	<!-- Environment Monitoring -->
+	<definition name="requestForCollectionDef" extends="logindef">
+		<put name="body" value="/bioMedicalWasteManagement/requestForCollection.jsp"/>
+	</definition>
+	<!-- Environment Monitoring -->
+	<!-- by Vittal Environment Monitoring -->
+	 <definition name="saveIncidentsDef" extends="logindef">
+		<put name="body" value="/EnvironmentsIncidents/saveIncidents.jsp"/>
+	</definition>
+	<definition name="updateIncidentsDef" extends="logindef">
+		<put name="body" value="/EnvironmentsIncidents/updateIncidents.jsp"/>
+	</definition>
+	<definition name="infectionMonitoringDef" extends="logindef">
+		<put name="body" value="/EnvironmentsIncidents/infectionMonitoring.jsp"/>
+	</definition>
+	<definition name="searchInfectionDef" extends="logindef">
+		<put name="body" value="/EnvironmentsIncidents/searchInfection.jsp"/>
+	</definition>
+	<definition name="infectionResultEntryDef" extends="logindef">
+		<put name="body" value="/EnvironmentsIncidents/infectionResultEntry.jsp"/>
+	</definition>
+	<definition name="searchInfectionResultEntryDef" extends="logindef">
+		<put name="body" value="/EnvironmentsIncidents/searchInfectionResultEntry.jsp"/>
+	</definition>
+	<definition name="verifyResultEnrtyDef" extends="logindef">
+		<put name="body" value="/EnvironmentsIncidents/verifyResultEnrty.jsp"/>
+	</definition> 
+	<definition name="financialCounselling" extends="logindef">
+		<put name="body" value="/administration/financialCounselling.jsp"/>
+	</definition>
+	<definition name="fcReprintdef" extends="logindef">
+		<put name="body" value="/administration/fcReprint.jsp"/>
+	</definition>
+	<definition name="submitworkorderrequestDef" extends="logindef">
+		<put name="body" value="/PhysicalFacilityMang/workOrderRequest.jsp"/>
+	</definition>
+	<definition name="searchUpdateOrderRequestDef" extends="logindef">
+		<put name="body" value="/PhysicalFacilityMang/facilityMangWorkList.jsp"/>
+	</definition>
+<!-- Vittal-end --> 
+
+
+	<!-- Added by srikar for Psychiatric Notes -->
+	<definition name="showHamiltonAnxietyNoteDef" template="/clinical/hamiltonRatingScale.jsp">		
+		<put name="body" value="/hamiltonRatingScale.jsp"/>
+	</definition> 
+	<definition name="showZungDepressionNoteDef" template="/clinical/zungSelfDepressionScale.jsp">		
+		<put name="body" value="/zungSelfDepressionScale.jsp"/>
+	</definition>
+
+	<definition name="adultSelfReportScaleDef" template="/adultSelfReportScale.jsp">		
+		<put name="body" value="/adultSelfReportScale.jsp"/>
+		</definition>
+	<definition name="ageingMaleSymptomsQuestionnaireDef" template="/ageingMaleSymptomsQuestionnaire.jsp">		
+		<put name="body" value="/ageingMaleSymptomsQuestionnaire.jsp"/>
+	</definition>
+	<definition name="hamiltonDepressionRatingDef" template="/hamiltonDepressionRating.jsp">		
+		<put name="body" value="/hamiltonDepressionRating.jsp"/>
+	</definition>
+	<definition name="alcoholTestSelfDef" template="/alcoholTestSelf.jsp">		
+		<put name="body" value="/alcoholTestSelf.jsp"/>
+	</definition>
+	<definition name="clinicalOpiateDef" template="/clinicalOpiate.jsp">		
+		<put name="body" value="/clinicalOpiate.jsp"/>
+	</definition>
+	<definition name="barnessAkathisiaDef" template="/barnessAkathisia.jsp">		
+		<put name="body" value="/barnessAkathisia.jsp"/>
+	</definition>
+	<definition name="clinicalGlobalDef" template="/clinicalGlobalImpression.jsp">		
+		<put name="body" value="/clinicalGlobalImpression.jsp"/>
+	</definition>
+	<definition name="liebowitzSocialPhobiaDef" template="/liebowitzSocialPhobia.jsp">		
+		<put name="body" value="/liebowitzSocialPhobia.jsp"/>
+	</definition>
+     <definition name="folsteinMiniMentalDef" template="/folsteinMiniMental.jsp">		
+		<put name="body" value="/folsteinMiniMental.jsp"/>
+	</definition>
+	<definition name="youngManiaRatingScaleDef" template="/youngManiaRatingScale.jsp">		
+		<put name="body" value="/youngManiaRatingScale.jsp"/>
+	</definition>
+	<definition name="mantgomeryAsbergDepRatingDef" template="/mantgomeryAsbergDepRating.jsp">		
+		<put name="body" value="/mantgomeryAsbergDepRating.jsp"/>
+	</definition>
+	<definition name="briefPsychiatricRatingDef" template="/briefPsychiatricRating.jsp">		
+		<put name="body" value="/briefPsychiatricRating.jsp"/>
+	</definition>
+	<definition name="yaleBrownObsessionCompulsiveDef" template="/yaleBrownObsessionCompulsive.jsp">		
+		<put name="body" value="/yaleBrownObsessionCompulsive.jsp"/>
+	</definition>
+	<definition name="cognitiveFabAtBedsideDef" template="/cognitiveFabAtBedside.jsp">		
+		<put name="body" value="/cognitiveFabAtBedside.jsp"/>
+	</definition>
+	<definition name="simpsonAngusExtraPyramidalDef" template="/simpsonAngusExtraPyramidal.jsp">		
+		<put name="body" value="/simpsonAngusExtraPyramidal.jsp"/>
+	</definition>
+	<definition name="behavioralApproachSystemDef" template="/behavioralApproachSystem.jsp">		
+		<put name="body" value="/behavioralApproachSystem.jsp"/>
+	</definition>
+	<definition name="abnormalInvoluntaryMovementDef" template="/abnormalInvoluntaryMovement.jsp">		
+		<put name="body" value="/abnormalInvoluntaryMovement.jsp"/>
+	</definition>
+	<definition name="montrealCognitiveAssessmentDef" template="/montrealCognitiveAssessment.jsp">		
+		<put name="body" value="/montrealCognitiveAssessment.jsp"/>
+	</definition>
+	<definition name="internationalHivDementiaDef" template="/internationalHivDementia.jsp">		
+		<put name="body" value="/internationalHivDementia.jsp"/>
+	</definition>
+	<!-- End here -->
+	
+	<!-- sohaib -->
+	<definition name="discardItemsReportsDef" extends="logindef">
+		<put name="body" value="/operations/discardedItemsReport.jsp"/>
+	</definition>
+	<!-- sohaib -->
+	<!-- added by saipriya for advance refund ,assign store to user and auto PO -->
+	<definition name="advanceRefundDef" extends="logindef"> 
+		<put name="body" value="/finance/advanceRefund.jsp"/>
+	</definition>
+	<definition name="storeToUserdef" extends="logindef">
+		<put name="body" value="/configuration/assignStoreToUser.jsp"/>
+	</definition>
+	<definition name="autoPoIndentDef" extends="logindef">
+		<put name="body" value="/operations/autoPoIndent.jsp"/>
+	</definition>
+	<!-- Added by Srikar for Assign Clinical Icons -->
+	<definition name="assignClinicalIconsDef" extends="logindef">
+		<put name="body" value="/configuration/assignClinicalIcons.jsp" />
+	</definition>
+	<!-- End here -->
+	<definition name="createReOrderLevelDef" extends="logindef">
+		<put name="body" value="/configuration/createReOrderLevel.jsp"/>
+	</definition>
+	<definition name="searchReOrderLevelDef" extends="logindef">
+		<put name="body" value="/configuration/searchReOrderLevel.jsp"/>
+	</definition>
+	<definition name="reOrderLevelCheckListDef" extends="logindef">
+		<put name="body" value="/inventory/reOrderLevelCheckList.jsp"/>
+	</definition>
+	<!--end -->
+	<!-- Added by Sohaib for CHeckList Module -->
+	
+	<definition name="oxygenCylindersFillingClOhc1Def" extends="logindef">
+	<put name="body" value="/checklist/saveOxygenStatusoh1.jsp"/>
+	</definition>
+	
+	<definition name="searchUpdateOxygenStatusOhc1Def" extends="logindef">
+	<put name="body" value="/checklist/searchUpdateOxygenStatusOhc1.jsp"/>
+	</definition>
+    
+    <definition name="saveOxygenStatusDef" extends="logindef">
+	<put name="body" value="/checklist/saveOxygenStatus.jsp"/>
+	</definition>
+	
+	<definition name="searchUpdateOxygenStatusDef" extends="logindef">
+	<put name="body" value="/checklist/searchUpdateOxygenStatus.jsp"/>
+	</definition>
+	
+	<definition name="saveRtrrDef" extends="logindef">
+	<put name="body" value="/checklist/saveRtrr.jsp"/>
+	</definition>
+	
+	<definition name="searchUpdateRtrrDef" extends="logindef">
+	<put name="body" value="/checklist/searchUpdateRtrr.jsp"/>
+	</definition>
+	
+	<definition name="saveMwiaDef" extends="logindef">
+	<put name="body" value="/checklist/saveMwia.jsp"/>
+	</definition>
+
+	<definition name="searchUpdateMwiaDef" extends="logindef">
+	<put name="body" value="/checklist/searchUpdateMwia.jsp"/>
+	</definition>
+	
+	<definition name="saveFIRDef" extends="logindef">
+	<put name="body" value="/checklist/saveFIR.jsp"/>
+	</definition>
+	
+	<definition name="searchUpdateFIRDef" extends="logindef">
+	<put name="body" value="/checklist/searchUpdateFIR.jsp"/>
+	</definition>
+	
+	<definition name="saveHRDef" extends="logindef">
+	<put name="body" value="/checklist/saveHR.jsp"/>
+	</definition>
+	
+	<definition name="searchupdateHRDef" extends="logindef">
+	<put name="body" value="/checklist/searchupdateHR.jsp"/>
+	</definition>
+	
+	<definition name="saveLcrDef" extends="logindef">
+	<put name="body" value="/checklist/saveLcr.jsp"/>
+	</definition>
+	
+	<definition name="searchUpdateLcrDef" extends="logindef">
+	<put name="body" value="/checklist/searchUpdateLcr.jsp"/>
+	</definition>
+	
+	<definition name="saveCsdDef" extends="logindef">
+	<put name="body" value="/checklist/saveCsd.jsp"/>
+	</definition>
+	
+	<definition name="searchUpdateCsdDef" extends="logindef">
+	<put name="body" value="/checklist/searchUpdateCsd.jsp"/>
+	</definition>
+	
+	<definition name="saveCisfFormDef" extends="logindef">
+	<put name="body" value="/checklist/saveCisfForm.jsp"/>
+	</definition>
+	
+	<definition name="searchupdateCisfFormDef" extends="logindef">
+	<put name="body" value="/checklist/searchupdateCisfForm.jsp"/>
+	</definition>
+	
+	<definition name="saveHMRDef" extends="logindef">
+	<put name="body" value="/checklist/saveHMR.jsp"/>
+	</definition>
+	
+	<definition name="searchUpdateHMRDef" extends="logindef">
+	<put name="body" value="/checklist/searchUpdateHMR.jsp"/>
+	</definition>
+	
+	<definition name="saveECDDef" extends="logindef">
+	<put name="body" value="/checklist/saveEcd.jsp"/>
+	</definition>
+	
+	<definition name="searchUpdateECDDef" extends="logindef">
+	<put name="body" value="/checklist/searchUpdateEcd.jsp"/>
+	</definition>
+	
+	<definition name="saveWccsrDef" extends="logindef">
+	<put name="body" value="/checklist/saveWccsr.jsp"/>
+	</definition>
+	
+	<definition name="searchUpdateWccsrDef" extends="logindef">
+	<put name="body" value="/checklist/searchUpdateWccsr.jsp"/>
+	</definition>
+	
+	<definition name="saveNSHODef" extends="logindef">
+	<put name="body" value="/checklist/saveNSHO.jsp"/>
+	</definition>
+	<definition name="searchUpdateNSHODef" extends="logindef">
+	<put name="body" value="/checklist/searchUpdateNSHO.jsp"/>
+	</definition>
+	
+	<definition name="cisfReferralLetterDef" extends="logindef">
+	<put name="body" value="/checklist/cisfReferralLetter.jsp"/>
+	</definition>
+	<definition name="cISFRefLetterReprintDef" extends="logindef">
+	<put name="body" value="/checklist/cISFRefLetterReprint.jsp"/>
+	</definition>
+	
+	<definition name="saveEmwDef" extends="logindef">
+	<put name="body" value="/checklist/saveEmw.jsp"/>
+	</definition>
+	<definition name="searchUpdateEmwDef" extends="logindef">
+	<put name="body" value="/checklist/searchUpdateEmw.jsp"/>
+	</definition>
+	<!-- End -->
+	<!-- sohaib -->
+	<definition name="patOrgansDef" template="/clinical/patientOrgansNotes.jsp">
+		<put name="body" value="/clinical/patientOrgansNotes.jsp"/>
+	</definition>
+	<definition name="patOrgansJointDef" template="/clinical/patientJointClinic.jsp">
+		<put name="body" value="/clinical/patientJointClinic.jsp"/>
+	</definition>
+	<definition name="showTnmDef" template="/clinical/Tnm.jsp">
+		<put name="body" value="/clinical/Tnm.jsp"/>
+	</definition>
+	<definition name="showRxDef" template="/clinical/rx.jsp">
+		<put name="body" value="/clinical/rx.jsp"/>
+	</definition>
+	<definition name="showPRDef" template="/clinical/patientReferalls.jsp">
+		<put name="body" value="/clinical/patientReferalls.jsp"/>
+	</definition>
+	<definition name="OPFollowupConfigDef" extends="logindef">
+		<put name="body" value="/configuration/OPFollowupConfig.jsp"/> 
+	</definition>
+	<definition name="searchOPFollowupConfigDef" extends="logindef">
+		<put name="body" value="/configuration/OPFollowupConfigSearch.jsp"/>
+	</definition>
+		<definition name="ShowcovidScreenDef" template="/clinical/CovidScreen.jsp">		
+		<put name="body" value="/CovidScreen.jsp"/>
+	</definition>
+	<definition name="showPhysiotherapyDef" template="/clinical/physiotherapyNote.jsp">		
+		<put name="body" value="/physiotherapyNote.jsp"/>
+		</definition>
+		 <definition name="showAncNoteDef" template="/clinical/physiotherapyNote.jsp">		
+		<put name="body" value="/physiotherapyNote.jsp"/>
+	</definition>
+	<!-- Medical Record Tracking start -->
+	<definition name="MedicalRecordRequestDef" extends="logindef">
+		<put name="body" value="/medicalRecordTracking/MedicalRecordRequest.jsp"/>
+	</definition>
+	<definition name="secretaryWLDef" extends="logindef">
+		<put name="body" value="/medicalRecordTracking/secretaryWorkList.jsp"/>
+	</definition>
+	<definition name="mRDWLDef" extends="logindef">
+		<put name="body" value="/medicalRecordTracking/mrdWorkList.jsp"/>
+	</definition>
+	<definition name="fileTrackingDef" extends="logindef">
+		<put name="body" value="/medicalRecordTracking/fileTracking.jsp"/>
+	</definition>
+	<definition name="batchWiseDef" extends="logindef">
+		<put name="body" value="/medicalRecordTracking/batchWiseAcceptanceFile.jsp"/>
+	</definition>
+	<definition name="fileTrackingReportDef" extends="logindef">
+		<put name="body" value="/medicalRecordTracking/fileTrackingReport.jsp"/>
+	</definition>
+	<!-- Medical Record Tracking End -->
+
+	<!--Start Ashok -->
+	<definition name="cytoHistoCorrelaDef" extends="logindef">
+		<put name="body" value="/clinical/cytoHistoCorrelation.jsp"/>
+	</definition>
+	<definition name="iHCHistoCorrelaDef" extends="logindef">
+		<put name="body" value="/clinical/iHcHistoCorrelation.jsp"/>
+	</definition>
+	<definition name="fHistoCorrelationDef" extends="logindef">
+		<put name="body" value="/clinical/frozenHistoCorrelation.jsp"/>
+	</definition>
+	<definition name="histoCorrelationDef" extends="logindef">
+		<put name="body" value="/clinical/histoCorrelation.jsp"/>
+	</definition>
+	<!--end Ashok-->
+	<!-- Certificates by saipriya -->
+	<definition name="sickLeaveCertificateDef" extends="logindef">
+         <put name="body" value="/administration/sickLeaveCertificate.jsp"/>
+    </definition>
+    <definition name="deathCertificateDef" extends="logindef">
+<put name="body" value="/administration/deathCertificate.jsp"/>
+</definition>
+<definition name="studentMedicalCertificateDef" extends="logindef">
+<put name="body" value="/administration/studentMedicalCertificate.jsp"/>
+</definition>
+<definition name="mlcCertificateDef" extends="logindef">
+<put name="body" value="/administration/mlcCertificate.jsp"/>
+</definition>
+<definition name="certificatesRePrintDef" extends="logindef">
+<put name="body" value="/administration/certificatesRePrint.jsp"/>
+</definition>
+<definition name="certificatesCancellationDef" extends="logindef">
+<put name="body" value="/administration/certificatesCancel.jsp"/>
+</definition>
+<definition name="medicalCertificateForTrekkingDef" extends="logindef">
+<put name="body" value="/administration/medicalCertificateForTrekking.jsp"/>
+</definition>
+<definition name="birthCertificateDef" extends="logindef">
+<put name="body" value="/administration/birthCertificate.jsp"/>
+</definition>
+<definition name="/searchUpdatefitnessCertificateDef" extends="logindef">
+<put name="body" value="/administration/fitnessCertificateUpdate.jsp"/>
+</definition>
+<definition name="fitnessCertificateDef" extends="logindef">
+<put name="body" value="/administration/fitnessCertificate.jsp"/>
+</definition>
+<definition name="/fitnessCertificateAuthorizationDef" extends="logindef">
+<put name="body" value="/administration/fitnessCertificateAtz.jsp"/>
+</definition>
+<definition name="updateFitnessCertificateDef" extends="logindef">		
+		<put name="body" value="/administration/fitnessCertificateSearch.jsp"/>
+	</definition>
+<!-- end -->
+	<definition name="OPFollowupConfigDef" extends="logindef">
+		<put name="body" value="/configuration/OPFollowupConfig.jsp"/> 
+	</definition>
+	<definition name="searchOPFollowupConfigDef" extends="logindef">
+		<put name="body" value="/configuration/OPFollowupConfigSearch.jsp"/>
+	</definition>
+		<definition name="ShowcovidScreenDef" template="/clinical/CovidScreen.jsp">		
+		<put name="body" value="/CovidScreen.jsp"/>
+	</definition>
+	<definition name="doctorsClinicalRecordDashBoardDef" template="/clinical/doctorsClinicalRecordDashBoard.jsp">		
+		<put name="body" value="/clinical/doctorsClinicalRecordDashBoard.jsp"/>
+	</definition>
+	<definition name="complaintDef" extends="logindef">
+	<put name="body" value="/complaintTrackingSystem/saveComplaintTrackingSystem.jsp"/>
+	</definition>
+	<definition name="transferDef" template="/transferComplaintToOtherDept.jsp">
+		<put name="body" value="/transferComplaintToOtherDept.jsp"/>
+	</definition>
+	<definition name="complaintSearchDef" extends="logindef">
+		<put name="body" value="/complaintTrackingSystem/complaintSearch.jsp"/>
+	</definition>
+	<definition name="complaintResolvingDef" extends="logindef">
+		<put name="body" value="/complaintTrackingSystem/complaintResolvingWl.jsp"/>
+	</definition>
+	<definition name="masterEquipmentDef" extends="logindef">
+		<put name="body" value="/complaintTrackingSystem/saveMasterComplaint.jsp"/>
+	</definition>
+	<definition name="equipmentMasterSearchDef" extends="logindef">
+		<put name="body" value="/complaintTrackingSystem/masterEquipmentSearch.jsp"/>
+	</definition>
+	<definition name="pMSMasterDef" extends="logindef">
+		<put name="body" value="/complaintTrackingSystem/pmsMaster.jsp"/>
+	</definition>
+	<definition name="pmsSearchDef" extends="logindef">
+		<put name="body" value="/complaintTrackingSystem/searchUpdatePmsMaster.jsp"/>
+	</definition>
+	<definition name="pMSServiceWorklistDef" extends="logindef">
+		<put name="body" value="/complaintTrackingSystem/pmsServiceWl.jsp"/>
+	</definition>
+	<definition name="pMSServiceWorklistCompletedDef" template="/savePmsMasterCompletedDetails.jsp">
+		<put name="body" value="/savePmsMasterCompletedDetails.jsp"/>
+	</definition>
+     <definition name="complaintTrackingReport" extends="logindef">
+		<put name="body" value="/complaintTrackingSystem/complaintTrackingReports.jsp"/>
+	</definition>
+	<definition name="searchUpdateMasterDef" template="/searchUpdateMaster.jsp">
+		<put name="body" value="/searchUpdateMaster.jsp"/>
+	</definition>
+	<definition name="pmsSearchDef1" template="/searchUpdatePms.jsp">
+		<put name="body" value="/searchUpdatePms.jsp"/>
+	</definition>
+	<definition name="complaintUpdateDef" template="/searchUpdateComplaint.jsp">
+		<put name="body" value="/searchUpdateComplaint.jsp"/>
+	</definition>
+    <definition name="registermotherDef" template="/speechToTextConverter.jsp">
+		<put name="body" value="/speechToTextConverter.jsp"/>
+	</definition>  
+	<definition name="crossReferralDef" template="/crossReferral.jsp">
+		<put name="body" value="/crossReferral.jsp"/>
+	</definition>	
+	<definition name="billReprintdef1" extends="logindef">
+		<put name="body" value="/finance/BillReprintSearch.jsp"/>
+</definition>
+<!-- By sai priya camp loc -->
+    <definition name="campLocationDef" extends="logindef">
+		<put name="body" value="/configuration/campLocation.jsp"/>
+	</definition>
+	<definition name="campLocationSearchDef" extends="logindef">
+		<put name="body" value="/configuration/campLocationSearch.jsp"/>
+	</definition>
+	<definition name="createFileTrackingDef" extends="logindef">
+<put name="body" value="/FileTracking/createFileTracking.jsp"/>
+</definition>
+<definition name="fileUpdateDef" template="/searchUpdateFileDetails.jsp">
+<put name="body" value="/searchUpdateFileDetails.jsp"/>
+</definition>
+<definition name="fileUpdateInActiveDef" template="/searchUpdateInActiveFileDetails.jsp">
+<put name="body" value="/searchUpdateInActiveFileDetails.jsp"/>
+</definition>
+<definition name="searchInActiveFileTrackingDef" extends="logindef">
+<put name="body" value="/FileTracking/searchInActiveFileTracking.jsp"/>
+</definition>
+<definition name="fileTransferDef" extends="logindef">
+<put name="body" value="/FileTracking/fileTransferOrRequest.jsp"/>
+</definition>
+<definition name="requestRaisedWorklistDef" extends="logindef">
+<put name="body" value="/FileTracking/requestWorklist.jsp"/>
+</definition>
+<definition name="fileUploadSheetDef" extends="logindef">
+<put name="body" value="/FileTracking/fileUploadSheet.jsp"/>
+</definition>
+	<!-- end By sai priya camp loc -->
+	<definition name="teleWorklistDef" extends="logindef">		
+		<put name="body" value="/administration/teleConsultationWL.jsp"/>
+	</definition>
+	<definition name="servicePriceEnquiryDef" extends="logindef">
+		<put name="body" value="/administration/servicePriceEnquiry.jsp"/>
+	</definition>
+	<definition name="corporateCoverletterdef" extends="logindef">
+		<put name="body" value="/finance/corporateCoverletter.jsp"/>
+	</definition>
+	<definition name="bedBatchCallDef" extends="logindef">
+		<put name="body" value="/administration/bedBatchCall.jsp"/>
+	</definition>
+	<definition name="labAmendmentsDef" extends="logindef">
+		<put name="body" value="/clinical/labAmendmentsSearch.jsp"/>
+	</definition>
+	<definition name="medicalandNonMedicalReportDef" extends="logindef">
+		<put name="body" value="/Reports/medicalandNonMedicalReport.jsp"/>
+	</definition>	
+	<definition name="corporateServicesReportDef" extends="logindef">
+		<put name  ="body" value="/Reports/corporateServicesReport.jsp"/>
+	</definition>
+	<definition name="consultantLetterheadDef" extends="logindef">
+	<put name="body" value="/administration/consultantLetterhead.jsp"/>
+	</definition>
+	<definition name="labIntegrationPostingsDef" extends="logindef">
+	<put name="body" value="/finance/labIntegrationPostingsSearch.jsp"/>
+	</definition>
+	
+</tiles-definitions>

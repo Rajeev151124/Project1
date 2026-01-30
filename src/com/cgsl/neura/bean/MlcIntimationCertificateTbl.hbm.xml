@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.MlcIntimationCertificateTbl" table="mlc_intimation_certificate_tbl" lazy="false">
+         <id name="mlcId" type="java.lang.Integer">
+            <column name="mlc_id"  />
+            <generator class="increment"/>
+        </id>
+        <property name="employeeId" type="java.lang.String">
+                <column name="employee_id" />
+            </property>
+        <property name="deathDate" type="java.util.Date">
+                <column name="death_date" />
+            </property>
+        <property name="deathTime" type="java.util.Date">
+                <column name="death_time" />
+            </property>
+             <property name="patName" type="java.lang.String">
+                <column name="pat_name" />
+            </property>
+             <property name="age" type="java.lang.String">
+                <column name="age" />
+            </property>
+             <property name="reason" type="java.lang.String">
+                <column name="reason" />
+            </property>
+             <property name="wardTo" type="java.lang.String">
+                <column name="ward_to" />
+            </property>
+             <property name="sufferingWith" type="java.lang.String">
+                <column name="suffering_with" />
+            </property>
+             <property name="expiredAt" type="java.lang.String">
+                <column name="expired_at" />
+            </property>
+            <property name="expiredDate" type="java.util.Date">
+			<column name="expired_Date"  />
+		</property>
+            <property name="generatedBy" type="java.lang.String">
+			<column name="GENERATED_BY"  />
+		</property>
+		<property name="generatedDate" type="java.util.Date">
+			<column name="GENERATED_DATE"  />
+		</property>
+		<property name="generatedTime" type="java.util.Date">
+			<column name="GENERATED_TIME"  />
+		</property>
+		<many-to-one name="masterLocationTbl" class="com.cgsl.neura.bean.MasterLocationTbl" fetch="select">
+            <column name="location_id" />
+        </many-to-one>
+  <!-- saisagar code start -->
+        <property name="policeStation" type="java.lang.String">
+			<column name="police_Station"  />
+		</property>
+        <property name="srNo" type="java.lang.String">
+			<column name="sr_No"  />
+		</property>
+        <property name="hospBy" type="java.lang.String">
+			<column name="hosp_By"  />
+		</property>
+        <property name="at" type="java.lang.String">
+			<column name="at"  />
+		</property>
+        <property name="hoursOn" type="java.lang.String">
+			<column name="hours_On"  />
+		</property>
+        <property name="patAdmit" type="java.lang.String">
+			<column name="pat_Admit"  />
+		</property>
+        <property name="briefHistory" type="java.lang.String">
+			<column name="brief_History"  />
+		</property>
+        <property name="woundDesc" type="java.lang.String">
+			<column name="wound_Desc"  />
+		</property>
+		<!-- saisagar code end -->
+  </class>
+</hibernate-mapping>

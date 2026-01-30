@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.FitnessCertificateTbl" table="fitness_certificate_tbl" lazy="false">
+         <id name="fitnessId" type="java.lang.Integer">
+            <column name="FITNESS_ID"  />
+            <generator class="increment"/>
+        </id>
+         <property name="employeeId" type="java.lang.String">
+                <column name="PATIENT_ID" />
+            </property>
+            <property name="SicknessId" type="java.lang.String">
+                <column name="SICKNESS_ID" />
+            </property>
+            <property name="approveFlag" type="java.lang.Byte">
+            <column name="APPROVE_FLAG" />
+        </property>
+         <many-to-one name="masterLocationTbl" class="com.cgsl.neura.bean.MasterLocationTbl" fetch="select">
+            <column name="location_id" />
+        </many-to-one>
+        <property name="patName" type="java.lang.String">
+                <column name="PAT_NAME" />
+            </property>
+             <property name="fatherName" type="java.lang.String">
+                <column name="FATHER_NAME" />
+            </property>
+             <property name="status" type="java.lang.String">
+                <column name="STATUS" />
+            </property>
+              <property name="remarks" type="java.lang.String">
+                <column name="REMARKS" />
+            </property>
+        <property name="age" type="java.lang.String">
+                <column name="AGE" />
+            </property>
+             <property name="purposeOf" type="java.lang.String">
+                <column name="PURPOSE_OF" />
+            </property>
+             <property name="medOfficer" type="java.lang.String">
+                <column name="MEDICAL_OFFICER" />
+            </property>
+            <property name="regNo" type="java.lang.String">
+                <column name="REG_NO" />
+            </property>
+             <property name="date" type="java.util.Date">
+                <column name="PRINT_DATE" />
+            </property>
+            <property name="generatedBy" type="java.lang.String">
+			<column name="generated_by"  />
+		</property>
+		<property name="updatedBy" type="java.lang.String">
+			<column name="UPDATED_BY"  />
+		</property>
+		<property name="generatedDate" type="java.util.Date">
+			<column name="generated_date"  />
+		</property>
+		<property name="generatedTime" type="java.util.Date">
+			<column name="generated_time"  />
+		</property>
+		 <property name="cancelFlag" type="java.lang.Byte">
+            <column name="cancel_flag" />
+        </property>
+         <property name="cancelRemarks" type="java.lang.String">
+            <column name="cancel_remarks" />
+        </property>       
+             	 <property name="designation" type="java.lang.String">
+			<column name="DESIGNATION"  />
+		</property>       
+             	 <property name="approvedDesg" type="java.lang.String">
+			<column name="Approved_DESIGNATION"  />
+		</property> 
+		<property name="approvedDate" type="java.util.Date">
+			<column name="Approved_date"  />
+		</property>
+		<property name="approvedBy" type="java.lang.String">
+			<column name="Approved_by"  />
+		</property>
+  </class>
+</hibernate-mapping>

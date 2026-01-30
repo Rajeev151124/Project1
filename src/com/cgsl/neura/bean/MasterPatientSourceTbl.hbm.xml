@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- 
+-->
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.MasterPatientSourceTbl" table="master_patient_source_tbl" lazy="false">
+        <id name="patientSourceId" type="java.lang.Integer">
+            <column name="patient_source_id" />
+            <generator class="increment" />
+        </id>
+        <property name="patientSourceDesc" type="java.lang.String">
+            <column name="patient_source_desc" length="1000"/>
+        </property>
+        <property name="patientSourceCode" type="java.lang.String">
+            <column name="patient_source_code" length="500"/>
+        </property>
+         <property name="generatedBy" type="java.lang.String">
+            <column name="generated_by" length="100" />
+        </property>
+        <property name="updatedBy" type="java.lang.String">
+            <column name="updated_by" length="100" />
+        </property>
+        <property name="generatedDate" type="java.util.Date">
+            <column name="generated_date" length="10" />
+        </property>
+        <property name="updatedDate" type="java.util.Date">
+            <column name="updated_date" length="25" />
+        </property>
+    </class>
+</hibernate-mapping>

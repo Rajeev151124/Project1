@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- 
+-->
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.AssetManagementTbl" table="asset_management_tbl" lazy="false">
+        <id name="assetManagementId" type="java.lang.Integer">
+            <column name="asset_management_id" />
+            <generator class="increment" />
+        </id>
+        <property name="assetManagementDesc" type="java.lang.String">
+            <column name="asset_management_desc" length="1000"/>
+        </property>
+        <many-to-one name="masterAssetLocationTbl" class="com.cgsl.neura.bean.MasterAssetLocationTbl" fetch="select">
+            <column name="asset_location_id"  />
+        </many-to-one>
+        <many-to-one name="masterAssetCompanyCodeTbl" class="com.cgsl.neura.bean.MasterAssetCompanyCodeTbl" fetch="select">
+            <column name="asset_company_code_id"  />
+        </many-to-one>
+        <many-to-one name="masterAssetClassTbl" class="com.cgsl.neura.bean.MasterAssetClassTbl" fetch="select">
+            <column name="asset_class_id"  />
+        </many-to-one>
+         <many-to-one name="masterdepreciationtbl" class="com.cgsl.neura.bean.MasterDepreciationTbl" fetch="select">
+            <column name="depreciation_id"  />
+        </many-to-one>
+        
+        
+    </class>
+</hibernate-mapping>

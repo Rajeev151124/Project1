@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.OrganPatientHistoryTbl" table="organ_patient_history_tbl" lazy="false">
+        <id name="organPatHisId" type="java.lang.Integer" column="organ_pat_his_id">
+             <generator class="sequence">
+           		 <param name="sequence">ORGAN_PATIENT_HISTORY_SEQ</param>
+            </generator>            
+        </id>
+         <many-to-one name="patientDetailsTbl" class="com.cgsl.neura.bean.PatientDetailsTbl" fetch="select">
+            <column name="patient_id" />
+        </many-to-one>
+       <many-to-one name="patientInitialAssesmentTbl" class="com.cgsl.neura.bean.PatientInitialAssesmentTbl" fetch="select">
+            <column name="patient_assessment_id" />
+        </many-to-one> 
+        <property name="relationship" type="java.lang.String">
+            <column name="relationship" length="4000" />
+        </property>
+        <property name="disease" type="java.lang.String">
+            <column name="disease" length="4000" />
+        </property>
+          <property name="cancerSite" type="java.lang.String">
+            <column name="cancer_site" length="4000" />
+        </property>      
+         <property name="ageAtOnsetOfDisease" type="java.lang.Integer">
+            <column name="age_at_onset_of_disease" length="4000" />
+        </property>
+          <property name="duration" type="java.lang.Integer">
+            <column name="duration" length="4000" />
+        </property>
+          <property name="durationUom" type="java.lang.String">
+            <column name="duration_uom" length="4000" />
+        </property>
+          <property name="status" type="java.lang.String">
+            <column name="status" length="4000" />
+        </property>
+          <property name="caseNoIfRegAtTmh" type="java.lang.String">
+            <column name="case_no_if_reg_at_tmh" length="4000" />
+        </property>
+        <property name="generatedDate" type="java.util.Date">
+            <column name="generated_date" precision="10" />
+        </property>      
+        <property name="generatedTime" type="java.util.Date">
+            <column name="generated_time" length="10" />
+        </property>
+         <property name="generatedBy" type="java.lang.String">
+            <column name="generated_by" length="4000" />
+        </property>
+         
+        
+    </class>
+</hibernate-mapping>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.cisfRefLetterEmpTbl" table="cisf_ref_letter_emp_tbl" lazy="false">
+         <id name="empReferId" type="java.lang.Integer">
+            <column name="cisf_emp_refer_id" length="15" />
+            <generator class="increment"/>
+        </id>
+          <property name="referDate" type="java.util.Date">
+                <column name="refer_date" length="30"/>
+            </property>
+        <property name="hospital" type="java.lang.String">
+                <column name="hospital" length="20"/>
+            </property>
+             <property name="department" type="java.lang.String">
+                <column name="department" length="20"/>
+            </property>
+            <property name="title" type="java.lang.String">
+                <column name="title" length="20"/>
+            </property>
+            
+            <property name="patName" type="java.lang.String">
+                <column name="pat_name" length="20"/>
+            </property>
+        	
+             <property name="employeeId" type="java.lang.String">
+                <column name="employee_id" length="50"/>
+            </property>
+            <property name="depndEmployeeId" type="java.lang.String">
+                <column name="depnd_employee_id" length="50"/>
+            </property>
+             <property name="referLetter" type="java.lang.String">
+                <column name="refer_letter" length="50"/>
+            </property>
+             <property name="locationId" type="java.lang.Integer">
+            <column name="LOCATION_ID" length="100"/>
+            </property>
+             <property name="details1" type="java.lang.String">
+                <column name="details1" length="50"/>
+            </property>
+             <property name="details2" type="java.lang.String">
+                <column name="details2" length="50"/>
+            </property>
+            
+            <property name="generatedBy" type="java.lang.String">
+			<column name="generated_by" length="40" />
+		</property>
+		<property name="generatedDate" type="java.util.Date">
+			<column name="generated_date" length="40" />
+		</property>
+		<property name="generatedTime" type="java.util.Date">
+			<column name="generated_time" length="40" />
+		</property>
+           
+             	  
+  </class>
+</hibernate-mapping>

@@ -1,0 +1,1573 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+ "http://hibernate.sourceforge.net/hibernate-configuration-3.0.dtd">
+<hibernate-configuration>
+
+	<session-factory>
+		<!--Property for JBOSS-->
+		 <property name="connection.driver_class">com.informix.jdbc.IfxDriver</property>
+ 	     <property name="connection.url">jdbc:informix-sqli://199.166.155.104:50008/neura_jims_v6_dev:INFORMIXSERVER=inst_08</property>	     
+         <property name="connection.username">javateam</property>
+         <property name="connection.password">cgsl@123</property> 
+		<!-- Dialect -->
+      	<property name="dialect">org.hibernate.dialect.InformixDialect</property>
+        
+		<!-- JDBC connection pool (use the built-in) -->
+        <property name="connection.pool_size">1</property>
+       
+        <!-- Enable Hibernate's automatic session context management -->
+        <property name="current_session_context_class">thread</property>
+        
+		<!-- Disable the second-level cache  -->
+        <property name="cache.provider_class">org.hibernate.cache.NoCacheProvider</property>
+        
+		<!-- Echo all executed SQL to stdout -->
+        <property name="show_sql">true</property>
+       <mapping resource="com/cgsl/neura/bean/PharmacyRefundHeaderTbl.hbm.xml"/>
+	   <mapping resource="com/cgsl/neura/bean/PharmacyMultiModeRefundDetailsTbl.hbm.xml"/>
+       <mapping
+			resource="com/cgsl/neura/bean/OnlinePaymentDetailsTbl.hbm.xml" /> 
+        <mapping
+			resource="com/cgsl/neura/bean/MasterBloodGroupMatrixTbl.hbm.xml" />    
+       	<mapping
+			resource="com/cgsl/neura/bean/RtFractionIssueDetalisTbl.hbm.xml" />       
+		<mapping
+			resource="com/cgsl/neura/bean/MasterOtDocFeesTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/VendorAdvanceHeaderTbl.hbm.xml" />	
+			<mapping
+			resource="com/cgsl/neura/bean/VendorAdvanceLineItemsTbl.hbm.xml" />	
+		<mapping
+			resource="com/cgsl/neura/bean/MasterCounsellorTypeTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterPaymentModeTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterPatientSourceTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterBillPatientStatusTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterSchemeTbl.hbm.xml" />	
+		<mapping
+			resource="com/cgsl/neura/bean/MasterDietGrpTbl.hbm.xml" />	
+		<mapping
+			resource="com/cgsl/neura/bean/MasterDietConfTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MsGlAccountSpTbl.hbm.xml" />			
+		<mapping
+			resource="com/cgsl/neura/bean/DieticianWorklistTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/FoodBeveragesTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/DieticianWorklistOpdTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MsCustomerSpTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MsCountrySpTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MsStateSpTbl.hbm.xml" />						
+		<mapping
+			resource="com/cgsl/neura/bean/MsCustAcctGrpSpTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MsTitleSpTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MsLanguageSpTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MsCustAcctAssgnSpTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterSpecimenVolSpTbl.hbm.xml" />
+		<!-- Start of OT Module -->	
+		<mapping
+			resource="com/cgsl/neura/bean/OtWorklistTbl.hbm.xml" />	
+		<mapping
+			resource="com/cgsl/neura/bean/TurnAroundOtTbl.hbm.xml" />				
+		<mapping
+			resource="com/cgsl/neura/bean/PostOpChecklistTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PreAnesthesiaNotesTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PreOpChecklistTbl.hbm.xml" /> 
+		<mapping
+			resource="com/cgsl/neura/bean/PreOpNurNotesOtTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/SurgerySafetyChecklistTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/IntraOpNurNotesOtTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PostOpNurNotesOtTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PostAnesNotesOtTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PreOpNotesOtTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/SurgeonNotesOtTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PostOpOtTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/IntraOpAnesNotesOtTbl.hbm.xml" />
+		 <mapping
+			resource="com/cgsl/neura/bean/AldreteScoreOtTbl.hbm.xml" />
+		 <mapping
+			resource="com/cgsl/neura/bean/BldTransRecFrmOtTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MatRouteAssgnTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterRouteTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/SwabCountOtTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/IcdDeptAssgnTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/IcdFavoritesTbl.hbm.xml" />								
+		<mapping resource="com/cgsl/neura/bean/RsnCancelSchDocTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/ReasonAppointmentBookingTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/RsnReschAppointTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/LabResultTempTbl.hbm.xml" />	
+		<mapping resource="com/cgsl/neura/bean/MasterOtProcedureFeesTbl.hbm.xml" />	
+		<mapping resource="com/cgsl/neura/bean/PatientAccessTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/SapLogsTbl.hbm.xml" />
+		<!-- End of Akshat mappings -->
+		<!-- Start of Anil mappings -->
+		<mapping resource="com/cgsl/neura/bean/PayerRankAssignmentTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MasterPayerInsuranceTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/PayerTariffAssgnTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/IpdPacServiceAssgnTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MasterSchemeServicePackTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MasterSchemeSpDtlsTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MsMatServiceHeaderSpTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MasterSpecimenSpTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MasterMethodologySpTbl.hbm.xml" />	
+		<mapping resource="com/cgsl/neura/bean/MasterMaterialGroupSpTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MsProfitCenterSpTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MsProfitCenterGrpSpTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MsFormOfDosageSpTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MsLaboratorySpTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MsMaterialTypeSpTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MsStorageLocationSpTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MsValuationClassSpTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/IpdPackageHdrTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/IpdPacBillHeadsTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/IpdPacBedTypeTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/IpdPacServicePackageTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/TurnAroundConsTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MasterClinicalMenusTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/ClinicalMenusUserAssgnTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/PatientBannerNotesTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MasterCptCodeTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/PatientProceduresTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/DocCrossReferralTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/PatientSocialHistoryTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/PatientMedicationHistoryTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MasterIdCardTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MasterDistrictTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/PatientDocumentUploadTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MasterImmunizationsTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/PatientImmunizationsTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/PatHistPresentIllnessTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/ReviewOfSystemsItemsTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MasterGeneralExamItemsTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MedicalAdmissionRecordTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MedAdmissionRemarksTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/AssgnTemplateEmptypeTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/TurnAroundDischargeTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/LoginScrollTbl.hbm.xml" />
+		<!-- End of Anil mappings -->
+		<mapping resource="com/cgsl/neura/bean/RegistrationPaymentTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/PatientScreeningTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/PatientMedicalBackgroundTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MasterTestTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterCheifComplaintsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterAccountTypeTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterConditionTypesTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/WardDeptAssignmentTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/CostComponentTransactionTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/InvoicePaymentHeaderTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/InvoicePaymentDetailTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/RosterHeaderTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterSampleTypeTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterPricingTypeTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterPaymentTermsHeaderTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterItemDietTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/KinAddressTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/DocumentTransactionTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterMaterialStoreTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterDepartmentTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterRoleAssignmentTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterEligibilityPlanTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/KeyGenTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterStatustypeTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterCostEltCategoryTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterBloodGroupTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MasterBedTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MasterCategoryTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterPatientTypeTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterMaterialgroupTypeTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/ProfitCenterHierarchyAssignmentTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterOrganTypeTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/TransactionHeaderTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/TransactionItemTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterPayerPlanTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/AssignParametersTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MasterStoreTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterCountryTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterDonorTypeTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterMaterialPharmacyMoleculeTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterServiceMaterialGroupTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterMaterialGeneralTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterCustomerFinTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/ColumnDescriptionsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterCostCenterTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/TableDetailsTbl.hbm.xml"></mapping>
+		<mapping
+			resource="com/cgsl/neura/bean/MasterMmfiIntegrationTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterTestgroupTestTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterFilmTypeTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterMaterialPharmacyTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterReviewSystemsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterAbcIndicatorTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/SalesorgRefmediumAssgmntTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterVolumeUnitTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/ActivityAreaWardAssignmentTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterAccountDeterminationTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/RequestForQuotationTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/RequestForQuotationItemTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/ConditionRecordsServiceTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/ConditionRecordsPurchaseTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterValuationClassTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterReasonCodesTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterRadiologyTestTypeTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/TemporaryAddressTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/RoleAssignmentItemsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/AuditHeaderConfigTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterOrderUnitTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MasterStateTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/RoleAssignmentHeaderTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterSecCostElementTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterMaterialMrpTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MasterWardTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterReligionTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterFilmSizeTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PostingPeriodTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/EpisodeDetailsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/SeSalesorgAssgmntTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/RosterDetailedTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterBaseUnitTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/ProfitCenterAssignmentTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterProfitCenterGroupTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterCostComponentStructureTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterNationalityTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterCompanyFyAssgnmtTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterCssdsetTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterRelationTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterAccountKeyTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/SgLocationAssignmentTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterTransactionTypesTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterRosExaminationTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterMrpTypeTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterServiceEntityTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MasterGroupTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MasterTitleTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/CcGroupHierarchyAssignmentTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterCustomerAccountGroupTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/ServiceEntityFiscalPostingVariantTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/CostCenterAssignmentTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MasterBankTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterBuyingGroupTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/EpisodePayerPlanTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterCustomerGroupTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterMaterialServiceHeaderTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterPostingPeriodVariantTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterControlAssgnmtTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterMaterialServiceRadiologyTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterHistoryChiefComplaintsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/AuditHeaderAssignmentTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterLotsizeTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterContainerTypeTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterProcessTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/CcGlAccountAssignmentTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/UserProfileRolesTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MasterGenderTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PasswordHistoryTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/OpenClosePostingPeriodsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterProfitCenterTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterServiceMaterialTypeTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterLocationTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/SalesorgDivAssgmntTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PurchaseUnitAssignmentTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterAccountGroupTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterTestgroupTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterGlAccountTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/AuditDetailConfigTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/CcHierarchyGroupAssignmentTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/RefundHeaderTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/RefundServiceDetailsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterMovementTypeTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterLanguageTbl.hbm.xml" />
+		<mapping 
+			resource="com/cgsl/neura/bean/MasterDivisionTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterDocumentTypeTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterCostCenterHierarchyTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MasterLabTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterPatientcategoryTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterActivityAreaTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/ChartOfAccountsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterDiseasesTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterAccountAssignmentTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MasterRoleTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/ProfitCenterGroupAssignmentTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MasterUomTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterAvailabilityCheckTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterPaymentTermsLineitemTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterCurrencyTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/UserProfilesTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/AssignCostComponentValuationClassTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/DonorDetailsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterDeptDocWardTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MasterThemeTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/EpisodeTagTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterMaterialGroupPackingTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/ProcessTablesTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterCostCenterGroupTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/EmpDetailsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/SalesOrganizationTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterReferenceMediumTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MovementTypeAssignmentTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/DivisionLocationAssignmentTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterCostComponentTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/StoreAssignmentTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterControlAreaTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterTestMethodTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterPurchaseUnitTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PatientDetailsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PatientPaymentHeaderTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterAccountGroupAssignmentTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterWeightUnitTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterEmpTypeTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterFyVariantTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterProfitCenterHierarchyTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MasterVendorTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MasterVendorTypeTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterExternalMaterialGroupTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterSecurityQuestionTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterPriCostElementTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/LocationSeAssignmentTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PermanentAddressTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterCoaSeAssignmentTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterTestParametersTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterDischargeSummaryTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/DischargeSummaryTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/BedActivityAreaAssignmentTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/DepartmentDivisionAssignmentTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterMoleculeTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/SeGroupAssignmentTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterDrugCategoryTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/NumberRangesTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/BookBedTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/WaitBedTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/CancelBedTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/TransferBedTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterPriorityTbl.hbm.xml" />	
+		<mapping
+			resource="com/cgsl/neura/bean/MasterBedManagementReasonTbl.hbm.xml" />
+
+		<mapping
+			resource="com/cgsl/neura/bean/MasterAllergyReactionsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterAllergenTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/AllergyDetailsTbl.hbm.xml" />
+			<mapping
+			resource="com/cgsl/neura/bean/ExternalReferralHeaderTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterAllergyCategoryTbl.hbm.xml" />
+
+		<mapping
+		 	 resource="com/cgsl/neura/bean/DietPlanTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterDietProfileTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterDietPreferenceTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterDietModifierTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterDietTypeTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterEquipmentTypeTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/EquipmentDetailsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterCustomerTbl.hbm.xml" />
+		
+		<mapping
+			resource="com/cgsl/neura/bean/MasterGeneralExaminationTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterPersonalHistoryTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterIcdCodesTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterOccupationalHistoryTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PatientVitalsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterPastMedicalSurgicalHistoryTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PatientClinicalRecordTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterInductionMethodTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterMenstrualHistoryTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterDietItemTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterReferenceTbl.hbm.xml" /> 
+		<mapping
+			resource="com/cgsl/neura/bean/MasterDietServiceTimeTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/DietServicePlanMaterialTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterCareTypeTbl.hbm.xml" />	
+		<mapping
+			resource="com/cgsl/neura/bean/MasterFinding3Tbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterFinding4Tbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterAssessmentTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterFinding1Tbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterFinding2Tbl.hbm.xml" />
+
+		<mapping
+			resource="com/cgsl/neura/bean/EpisodeServiceRenderedTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/NurseIpInstructionTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PatientCheifComplaintsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PatientPainScoreTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PatientChildBirthDetailsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PatientDiagnosisTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PatientFamilyHistoryTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PatientGeneralExaminationTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PatientMenstrualHistoryTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PatientObstetricHistoryTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PatientOccupationalHistoryTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PatientPersonalHistoryTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PatientPrescribeDrugsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PatientReviewOfSystemsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PatientSurgicalHistoryTbl.hbm.xml" />			
+		<mapping
+			resource="com/cgsl/neura/bean/PaymentServiceDetailsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PaymentDetailsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/CreditNoteTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/DiscountHeaderTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/DiscountServiceDetailsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterDiscountTypeTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/ShedulingDetailsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/ConversionFactorTbl.hbm.xml" />	
+		<mapping
+			resource="com/cgsl/neura/bean/MasterCollectionSiteTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterCollectionRouteTbl.hbm.xml" />
+		<mapping
+			 resource="com/cgsl/neura/bean/MasterUomLabTbl.hbm.xml" />
+		<mapping 
+			resource="com/cgsl/neura/bean/LabResultTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/LabUploadImagesTbl.hbm.xml" />
+		<mapping
+			 resource="com/cgsl/neura/bean/LabTestTbl.hbm.xml" />
+		<mapping
+			 resource="com/cgsl/neura/bean/BloodBagTestTbl.hbm.xml" />
+		<mapping 
+			resource="com/cgsl/neura/bean/LabSampleTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterCollectionMethodTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/BloodBagDetailsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterBloodSupplierTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterBloodbagTypeTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PatientPaymentApportionmentTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/RadiologyPatientAcknowledgementTbl.hbm.xml" /> 
+		<mapping
+			resource="com/cgsl/neura/bean/RadiologyPatientResultTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterRadiologyLabTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterAmtContrastTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterContrastTypeTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterPostProcedureComplicationsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterEpisodeTimingsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/RadiologyUploadImagesTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/RadiologyPatientResultAuthorizationTbl.hbm.xml" />	 	
+		<mapping
+			resource="com/cgsl/neura/bean/MasterVendorAccountGroupTbl.hbm.xml" />	 
+		<mapping
+			resource="com/cgsl/neura/bean/AdmissionCheckListTbl.hbm.xml" />	
+		<mapping
+			resource="com/cgsl/neura/bean/NurseAssessmentFormTbl.hbm.xml" />	
+		<mapping
+			resource="com/cgsl/neura/bean/MasterModeAdmissionTbl.hbm.xml" />	
+		<mapping
+        	resource="com/cgsl/neura/bean/NurseActivityTbl.hbm.xml" />	
+		<mapping
+			resource="com/cgsl/neura/bean/LaborCheckListTbl.hbm.xml" />		
+		<mapping
+			resource="com/cgsl/neura/bean/MasterDiabeticSlidingScaleTbl.hbm.xml" />	
+		<mapping
+			resource="com/cgsl/neura/bean/OtRequestDetailsTbl.hbm.xml" />	
+		<mapping
+			resource="com/cgsl/neura/bean/OtShedulingTbl.hbm.xml" /> 
+		<mapping
+			resource="com/cgsl/neura/bean/OtEquipmentDetailsTbl.hbm.xml" />   
+		<mapping
+			resource="com/cgsl/neura/bean/MasterPeriphralPulsesTbl.hbm.xml" />   
+		<mapping
+			resource="com/cgsl/neura/bean/OtDetailsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/OtPoaTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/OtProcedurePerformedTbl.hbm.xml" />	
+	    <mapping
+			resource="com/cgsl/neura/bean/MasterAnesthesiaMethodsTbl.hbm.xml" />	 
+		<mapping
+			resource="com/cgsl/neura/bean/DiabeticChartTbl.hbm.xml" />	
+		<mapping
+			resource="com/cgsl/neura/bean/AntiCoagulantChartTbl.hbm.xml" />	
+		<mapping
+			resource="com/cgsl/neura/bean/MasterAnticoagulantSlidingScaleTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/NursingNotesTbl.hbm.xml" />			
+		<mapping
+			resource="com/cgsl/neura/bean/PatientCareTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/FinancialDischargeTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PreAnesthesiaCheckupTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/NursingPreOpTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterAnesthesiaPlanTbl.hbm.xml" />	
+		<mapping
+			resource="com/cgsl/neura/bean/MasterMallumpattiClassessTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterNeckExamTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterOralCavityTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterAsaClassificationTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterNyhaClassificationTbl.hbm.xml"/>
+		<mapping
+			resource="com/cgsl/neura/bean/IntraOpCheckListTbl.hbm.xml" />     
+		<mapping
+			resource="com/cgsl/neura/bean/MedicalDischargeDetailsTbl.hbm.xml"/>
+		<mapping
+			resource="com/cgsl/neura/bean/DischargeCheckListTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterPatientStatusTbl.hbm.xml" />	
+		<mapping
+			resource="com/cgsl/neura/bean/PatientIoDetailsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PatientIoTimingTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterIoItemsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterItemCategoryTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PurchaseOrderItemTbl.hbm.xml" /> 
+		<mapping
+			resource="com/cgsl/neura/bean/PurchaseOrderTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/VendorContractItemTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/VendorContractHeaderTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/VendorContractConditionDetailsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/IncomingInvoiceHeaderTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/IncomingInvoiceItemTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PoitemConditionTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PoitemAccountAssignmentTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/GoodsReceiveHeaderTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/GoodsReceiveItemTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterStockTypeTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MedicalDischargeActiveProblemsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MedicalDischargeProcedurePerformedTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterActiveProblemsTbl.hbm.xml" />
+
+		<mapping
+			resource="com/cgsl/neura/bean/PurchaseRequistionItemTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PurchaseRequistionTbl.hbm.xml" />
+
+		<mapping
+			resource="com/cgsl/neura/bean/MasterTransferTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/NursingIntraOpTbl.hbm.xml" />			
+		<mapping
+			resource="com/cgsl/neura/bean/MasterPaymentTermsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterAnesthesiaTypeTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterAntisialogogueTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterEttSizeTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterInductionAgentTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterInhalationAgentTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterIvcathTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterMuscleRelaxantTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterNarcoticsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterVentilationTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterPatientPositionTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterIntraOpComplicationsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/AnesthesiaIntraOpTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/SurgeonNotesTbl.hbm.xml" />	 
+		<mapping
+			resource="com/cgsl/neura/bean/PacuDetailsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/NursingPostOpTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterInvasiveLineInSituTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PharmacyStockIssueTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PharmacyStockIssueHeaderTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PharmacyStockIssueItemTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterReasonReturnTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/ReturnedServiceDrugsHeaderTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/ReturnedServiceDrugsItemTbl.hbm.xml" />	
+		<mapping
+			resource="com/cgsl/neura/bean/ScrapStoreItemsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PatientPharmacyReceivedTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/InventoryBatchTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/GoodsIssueHeaderTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/TransferPostingHeaderTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/TransferPostingItemTbl.hbm.xml" />			
+		<mapping
+			resource="com/cgsl/neura/bean/ReservationHeaderTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/ReservationItemTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/RfqQuotationConditionTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/ServiceEntrySheetHeaderTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/ServiceEntrySheetItemTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MmfiTransactionPostingTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterTaxTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/StockReservationHeaderTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/StockReservationItemTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/GoodsIssueItemTbl.hbm.xml" />	
+		<mapping
+			resource="com/cgsl/neura/bean/GrGiTpReturnTbl.hbm.xml" />	
+		<mapping
+			resource="com/cgsl/neura/bean/GrGiTpCancellationTbl.hbm.xml" />	
+		<mapping
+			resource="com/cgsl/neura/bean/PmrTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/AuditLogTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PatientSatisfactionTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PatientFeedbackOutputTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PatientClinicalImagesTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/FavouriteDrugsTbl.hbm.xml" />	
+			<mapping
+			resource="com/cgsl/neura/bean/FavouriteServicesTbl.hbm.xml" />	
+		<mapping
+			resource="com/cgsl/neura/bean/Stage1FhrDetailsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/Stage1HeaderTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/Stage1VaginalExaminationDetailsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/Stage1AbdominalExaminationDetailsTbl.hbm.xml" />	
+		<mapping
+			resource="com/cgsl/neura/bean/Stage2HeaderTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/Stage2MaternalDetailsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/Stage3MaternalDetailsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterEpisiotomyTypeTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterDegreeTearTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterBabyPositionTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterBabyPresentationTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterNotifiedTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/BirthRegistrationTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/Stage2FoetusDetailsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterDeliveryMethodTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterDeathPlaceTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterRateTypeTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterRateTbl.hbm.xml" />	
+		<mapping
+			resource="com/cgsl/neura/bean/MasterPayerCategoryTbl.hbm.xml" />	
+		<mapping
+			resource="com/cgsl/neura/bean/MasterBillHeadsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterWardOccupancyTypeTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterInsuranceCompanyTbl.hbm.xml" />	
+		<mapping
+			resource="com/cgsl/neura/bean/MasterApplicabilityTbl.hbm.xml" />	
+		<mapping
+			resource="com/cgsl/neura/bean/MasterCardTbl.hbm.xml" />	
+		<mapping
+			resource="com/cgsl/neura/bean/MasterSchemeDetailsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterReferralSourceTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterPayerRtDtlsTbl.hbm.xml" />	
+		<mapping
+			resource="com/cgsl/neura/bean/MasterPayerRtStrucTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterTpaCorporateTbl.hbm.xml" />			
+		
+		<mapping
+			resource="com/cgsl/neura/bean/MasterSchemeStructureTbl.hbm.xml" />	
+		<mapping
+			resource="com/cgsl/neura/bean/MasterSchemeStrucBillsTbl.hbm.xml" />	
+		<mapping
+			resource="com/cgsl/neura/bean/MasterPatientSchemeTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/TemporaryPatientTbl.hbm.xml" />	
+		<mapping
+			resource="com/cgsl/neura/bean/MsServicePackRateTbl.hbm.xml" />	
+		<mapping
+			resource="com/cgsl/neura/bean/MasterClinicTypeTbl.hbm.xml" />	
+		<mapping
+			resource="com/cgsl/neura/bean/MasterUomSpTbl.hbm.xml" />	
+		<mapping
+			resource="com/cgsl/neura/bean/IpdPacServicePackCustTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/IpdPackageHdrCustTbl.hbm.xml" />	
+		<mapping
+			resource="com/cgsl/neura/bean/IpdPacBillHeadsCustTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/IpdPacBedTypeCustTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MsPlantSpTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MsServicePackAprvTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MsPriceControlTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MsPcPlantAssgnSpTbl.hbm.xml" />	
+		<mapping
+			resource="com/cgsl/neura/bean/MsMatPackGrpAssgnSpTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MsMaterialPackGroupSpTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MsStorageLocAssgnSpTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/ParametersValueTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterHumanTypeTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PharStockIssueHeaderTbl.hbm.xml" />
+	    <mapping
+			resource="com/cgsl/neura/bean/MasterBuildingTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterFloorTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterNursingStationTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/NursingCategoryAssgnTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/RetServiceDrugsItemTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterVisitTypeTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterReasonForVisitTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterTemplateTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterTemplateDetailsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterDataTbl.hbm.xml" />
+		<mapping
+		resource="com/cgsl/neura/bean/MasterErAccompanyTbl.hbm.xml" />
+		<mapping
+		resource="com/cgsl/neura/bean/MasterErDisasterTypeTbl.hbm.xml" />
+		<mapping
+		resource="com/cgsl/neura/bean/MasterCheckoutTypeTbl.hbm.xml" />
+		<mapping
+		resource="com/cgsl/neura/bean/MasterMlcTypeTbl.hbm.xml" />
+		<mapping
+		resource="com/cgsl/neura/bean/MsMechanismOfInjTbl.hbm.xml" />
+		<mapping
+		resource="com/cgsl/neura/bean/SecTriageDtlsErTbl.hbm.xml" />
+		<mapping
+		resource="com/cgsl/neura/bean/ErCheckoutTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/CardiologyResultTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/EpisodeDocumentsUploadTbl.hbm.xml" />
+		<mapping
+		resource="com/cgsl/neura/bean/TurnAroundNurseTbl.hbm.xml" />
+		<!-- ramu added com/cgsl/neura/bean/BarcodeTbl.hbm.xml -->
+		<mapping
+		resource="com/cgsl/neura/bean/BarcodeTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MultiModePaymentDetailsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/IpdPacServicePackPatTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/IpdPackageHdrPatientTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/IpdPacBedTypePatTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/IpdPacBillHeadsPatTbl.hbm.xml" />
+
+		<mapping
+			resource="com/cgsl/neura/bean/MasterVatTbl.hbm.xml" />
+		
+		<mapping
+			resource="com/cgsl/neura/bean/CorporatePaymentTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/BedChargesCompPricesTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterSubPanelTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterTestPanelTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/RadiologyPatResTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/GeneralExamDeptAssgnTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/RosDeptAssgnTbl.hbm.xml" />
+
+		<mapping
+			resource="com/cgsl/neura/bean/LabSampleMcTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/LabResultMcTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/DischargeHeaderTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterInterPatCategoryTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/CorporatePartialPaymentTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/MasterReportsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/ReportsUserAssgnTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PatientPhysicianAdviceTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/AuthorizeHeaderTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/AuthorizeDetailsTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/PatientPendingInvestigationsTbl.hbm.xml"/>	
+		<mapping
+			resource="com/cgsl/neura/bean/PatientFollowupAdviseTbl.hbm.xml"/>
+		<mapping
+			resource="com/cgsl/neura/bean/OrgmsAntibioticsCnfgTbl.hbm.xml"/>
+		<mapping
+			resource="com/cgsl/neura/bean/MasterOrganismTbl.hbm.xml"/>
+		<mapping
+			resource="com/cgsl/neura/bean/MasterAntibioticsTbl.hbm.xml"/>
+		<mapping
+			resource="com/cgsl/neura/bean/LabOrganResultTbl.hbm.xml"/>
+		<mapping
+			resource="com/cgsl/neura/bean/MultiModeRefundDetailsTbl.hbm.xml"/>	
+		<mapping
+			resource="com/cgsl/neura/bean/TurnArndPayrBillSubmitTbl.hbm.xml"/>
+		<mapping
+			resource="com/cgsl/neura/bean/BloodBankCrossMatchTbl.hbm.xml"/>
+		<mapping 
+			resource="com/cgsl/neura/bean/BloodBankIssueTbl.hbm.xml" />
+		<mapping
+			resource="com/cgsl/neura/bean/DonorRegTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/PreDonorDetailsTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/DonationDetailsTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MasterBloodVolTypeTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MasterBloodReactionTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/SplDepHeaderTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/SplDepModeTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/PackageGroupTestTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/MasterReversibleReasonTbl.hbm.xml"/>
+		
+		<mapping resource="com/cgsl/neura/bean/MmfiTransHeaderPostTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/MmfiTransItemPostTbl.hbm.xml"/>
+		
+		<mapping resource="com/cgsl/neura/bean/AccoutPaybleTbl.hbm.xml"/>
+		
+		<mapping resource="com/cgsl/neura/bean/CustomerInvoiceHeaderTbl.hbm.xml"/>
+		
+		<mapping resource="com/cgsl/neura/bean/CustomerInvoiceLineItemsTbl.hbm.xml"/>
+		
+		<mapping resource="com/cgsl/neura/bean/MasterManufactureTbl.hbm.xml"/>
+		
+		<mapping resource="com/cgsl/neura/bean/TemplateEditorTbl.hbm.xml"/>
+		
+		<mapping resource="com/cgsl/neura/bean/MasterCancerHistoryTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/ScreeningDetailsTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/BbComponentSplittingTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MasterRefridgeratorTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MasterShelfTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MasterReactionTypeTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MasterIndicatorsTbl.hbm.xml"/>	
+		<mapping resource="com/cgsl/neura/bean/MasterSetTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/MasterItemTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/MasterCleaningTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/MasterPackagingTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/MasterSterilizationTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/CssdSendSetDetailsTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/DecontaminationZoneTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/InspectionAssemblyZoneTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/EtoProcessingZoneTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/CssdRequestDetailsTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/ProcessingAutoclaveTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/CssdStoreTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/CssdMiscellaneousTbl.hbm.xml"/>	
+		<mapping resource="com/cgsl/neura/bean/MasterFromStoreTbl.hbm.xml"/>	
+		<!-- <mapping resource="com/cgsl/neura/bean/ErPolytraumaTbl.hbm.xml"/> -->
+		<mapping resource="com/cgsl/neura/bean/ProcessingAutoclaverecentTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/LabServiceRepeatedTestTbl.hbm.xml"/>	
+
+		<!-- Starts of Laundry -->
+		<mapping resource="com/cgsl/neura/bean/MasterLaundryItemTbl.hbm.xml"/>	
+		<mapping resource="com/cgsl/neura/bean/LaundryRequestTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/MasterLaundrySetTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/LaundryRequestItemTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/EpisodeStatusTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/LaundryInventoryTbl.hbm.xml" />
+		<!-- Ends of Laundry -->
+				
+		<mapping resource="com/cgsl/neura/bean/MasterEcogTbl.hbm.xml"/>	
+		<mapping resource="com/cgsl/neura/bean/PatientEcogTbl.hbm.xml"/>
+		<!-- Start Atidhi Related Tbls -->
+		<mapping resource="com/cgsl/neura/bean/AtidhiDetailsTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/AtidhiPaymentDetailsTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/AtidhiMultiModePaymentDetailsTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/AtidhiBookRoomTbl.hbm.xml"/>
+		<!--   <mapping resource="com/cgsl/neura/bean/AtidhiCancelRoomDetailsTbl.hbm.xml"/>-->	
+		<mapping resource="com/cgsl/neura/bean/AtidhiTransferRoomTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/AtidhiRefundDetailsTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/AtidhiMultiModeRefundDetailsTbl.hbm.xml"/>
+		<!-- End Atidhi Related Tbls -->
+		
+		<!-- Start Nuclear Medicine Tbls -->
+		<mapping resource="com/cgsl/neura/bean/NuclearMedPatAckTbl.hbm.xml"/>	
+		<mapping resource="com/cgsl/neura/bean/NuclearMedPatResultAuthTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/NuclearMedPatientResultTbl.hbm.xml"/>
+		<!-- added by venky -->
+		<mapping resource="com/cgsl/neura/bean/NuclearMedRejReasonTble.hbm.xml"/>
+		
+		<!-- End Nuclear Medicine Tbls -->
+		<!-- Start HouseKeeping -->
+		<mapping resource="com/cgsl/neura/bean/HousekeepingProcessTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/MasterHousekeepingMaintanceItemTbl.hbm.xml"/>
+		
+		<!-- End HouseKeeping -->
+
+		<!-- Start RTD Package Masters Tbls -->
+		<mapping resource="com/cgsl/neura/bean/RtdPackageHdrTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/RtdPacBillHeadsTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/RtdPacBedTypeTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/RtdPacServicePackageTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/RtdPacBedTypeCustTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/RtdPacBedTypePatTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/RtdPacBillHeadsCustTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/RtdPacBillHeadsPatTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/RtdPackageHdrCustTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/RtdPackageHdrPatientTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/RtdPacServiceAssgnTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/RtdPacServicePackCustTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/RtdPacServicePackPatTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/LabSampleRejReasonTbl.hbm.xml" />
+		<!-- End RTD Package Masters Tbls -->
+        <!-- Histopathology PStatus Tbl -->
+		<mapping resource="com/cgsl/neura/bean/HistoPStatusTbl.hbm.xml" />
+		<!-- End -->
+		<mapping resource="com/cgsl/neura/bean/MasterMachineTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MasterCancerTypesTbl.hbm.xml" />
+		<!-- Start Of Indent Files -->			
+		<mapping resource="com/cgsl/neura/bean/IndentHeaderTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/IndentIssueHeaderTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/IndentIssueItemTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/IndentItemTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/MaterialTransferHeaderTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/MaterialTransferItemTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/StockReturnHeaderTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/StockReturnItemTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/CancerDetailsTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/MasterCancerPrefixTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/MasterCancerStagingTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/MasterCheifComplaintsSubhdrTbl.hbm.xml"/>		
+		<mapping resource="com/cgsl/neura/bean/LabHistoSampleGenTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/GeneralOrderConsumptionTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/MultiSurAnestOtShedulingTbl.hbm.xml"/>
+		<!-- End Of Indent Files -->
+		<mapping resource="com/cgsl/neura/bean/ProfessionalChargesTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/OpFollowupNoteTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/MasterPincodeTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/MasterServiceTaxTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/DepositRefundTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/DepositRefundDetailsTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/AuditTransferPractTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/MaterialTransferIssueHeaderTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/MaterialTransferIssueItemTbl.hbm.xml"/>
+		<!-- HR Module  -->
+		<mapping resource="com/cgsl/neura/hrBean/DutyRoasterTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/hrBean/EmployeeContactDetailsTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/hrBean/EmployeeExpDetailsTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/hrBean/EmployeeProfDetailsTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/hrBean/EmployeeQualDetailsTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/hrBean/MasterDesignationTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/hrBean/MasterHrDepartmentTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/hrBean/MasterHrEmpStatusTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/hrBean/MasterHrEmpTypeTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/hrBean/MasterPositionTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/hrBean/EmployeeActionTypeTbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/hrBean/MasterHrHolidayCalendarTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/hrBean/EmpYearDeductionTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/hrBean/EmpSalaryAddPaymentTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/hrBean/EmpMonthDeductionTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/hrBean/EmpSalaryDetailsTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/hrBean/EmpMonthAttendanceTbl.hbm.xml" />
+
+		<mapping resource="com/cgsl/neura/hrBean/EmployeePersonalDetailsTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/hrBean/EmployeeFamilyMemberDependentsTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/hrBean/EmployeeFamilyMemberTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/hrBean/MasterHrBloodGroupTbl.hbm.xml" />
+
+		<mapping resource="com/cgsl/neura/hrBean/MasterShiftTimingTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/hrBean/EmpShiftDetailsTimingsTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/hrBean/MasterHrTitleTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/hrBean/EmployeeAttendanceDetailsTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/hrBean/HrEmpRoasterHeaderTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/hrBean/HrEmpRoasterDetailTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/hrBean/EmpLeaveQuotaTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/hrBean/EmployeeLeaveDetailsTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/hrBean/EmployeeAppliedLeaveTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/hrBean/MasterHrEducationTypeTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/hrBean/MasterLeavePolicyTbl.hbm.xml" /> 
+		<mapping resource="com/cgsl/neura/hrBean/MasterHrCompanyTbl.hbm.xml" /> 
+		<!-- End of HR module  -->
+		<mapping resource="com/cgsl/neura/bean/InsuranceCoverAddressTbl.hbm.xml" /> 
+        <mapping resource="com/cgsl/neura/bean/AssgnChiefComplaintsDepartmentTbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/bean/MasterCheifComplaintsNewTbl.hbm.xml" />   
+        <mapping resource="com/cgsl/neura/bean/MasterChiefComplaintsLevel1Tbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/bean/MasterChiefComplaintsLevel2Tbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/bean/MasterChiefComplaintsLevel3Tbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/bean/PatientDeathTbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/bean/MealPlanTbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/bean/RylesTubeTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/PatientCheifComplaintsLevelTbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/bean/PhysiotherapyTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MasterModalityTbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/bean/MasterAeTitleTbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/bean/TentativeDischargeDateTbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/bean/MasterExaminationTbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/bean/AssgnExaminationDepartmentTbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/bean/MasterExaminationLevel1Tbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/bean/MasterExaminationLevel2Tbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/bean/PatientExaminationsLevelTbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/bean/CoPayerBillTbl.hbm.xml" />     
+        <mapping resource="com/cgsl/neura/bean/PatientAttributeTbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/bean/MasterAttributeTbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/bean/AssignAttributeToNotesTbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/bean/LabResultMcCancelTbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/bean/IpReturnDrugTbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/hrBean/TrainingCardTbl.hbm.xml" />
+        
+        <mapping resource="com/cgsl/neura/bean/MasterEpisodePatientTypeTbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/bean/ChangePaymentModeLogTbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/bean/PayerWiseServicesTbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/bean/PatientPrivilegeCardRenewalTbl.hbm.xml" />
+        
+        <mapping resource="com/cgsl/neura/bean/ItemWiseReturnHeaderTbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/bean/ItemWiseReturnTbl.hbm.xml" />
+      	<mapping resource="com/cgsl/neura/bean/NonMedicalServicesTbl.hbm.xml" />
+      	<mapping resource="com/cgsl/neura/bean/ServicesRestrictionTbl.hbm.xml" />
+      	
+      	<mapping resource="com/cgsl/neura/bean/MasterHsnGroupTbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/bean/HsnGstMappingTbl.hbm.xml" />  
+        <mapping resource="com/cgsl/neura/bean/MasterGstTaxTbl.hbm.xml" />
+         <mapping resource="com/cgsl/neura/bean/PharmacySaleGstTbl.hbm.xml" />
+        
+      	<mapping resource="com/cgsl/neura/bean/IpdPacExcludeServicesTbl.hbm.xml" />
+      	<mapping resource="com/cgsl/neura/bean/IpdPacExcludeServicesCustTbl.hbm.xml" />
+      	<mapping resource="com/cgsl/neura/bean/IpdPacExcludeServicesPatTbl.hbm.xml" />
+      	<mapping resource="com/cgsl/neura/bean/MaterialTransferReturnHeaderTbl.hbm.xml" />
+      	<mapping resource="com/cgsl/neura/bean/MaterialTransferReturnItemTbl.hbm.xml" />
+      	<mapping resource="com/cgsl/neura/bean/TokenManagementDoctorsActiveTbl.hbm.xml" /> 
+      	
+        <mapping resource="com/cgsl/neura/bean/StockReconciliation.hbm.xml" /> 
+       
+        <mapping resource="com/cgsl/neura/bean/DischargeSummaryNewTbl.hbm.xml"/>
+        <mapping resource="com/cgsl/neura/bean/DischSumNewMedicaTbl.hbm.xml"/>
+        <mapping resource="com/cgsl/neura/bean/DischSummServListTbl.hbm.xml"/>
+        <!-- Start of Cardiology module  -->
+        <mapping resource="com/cgsl/neura/bean/CardiologyPatientResultTbl.hbm.xml"/>
+        <mapping resource="com/cgsl/neura/bean/CardiologyPatientAcknowledgementTbl.hbm.xml"/>
+        <mapping resource="com/cgsl/neura/bean/CardiologyPatientResultAuthorizationTbl.hbm.xml"/>
+        <mapping resource="com/cgsl/neura/bean/CardiologyUploadImagesTbl.hbm.xml"/>
+        <mapping resource="com/cgsl/neura/bean/MasterCardiologyLabTbl.hbm.xml"/>
+        <mapping resource="com/cgsl/neura/bean/MasterCardiologyTestTypeTbl.hbm.xml"/>
+        <mapping resource="com/cgsl/neura/bean/MasterMaterialServiceCardiologyTbl.hbm.xml"/>
+        <mapping resource="com/cgsl/neura/bean/PatientServiceWiseGstTbl.hbm.xml"/>
+        <mapping resource="com/cgsl/neura/bean/PatientAutoFollowUp.hbm.xml"/>
+        <mapping resource="com/cgsl/neura/bean/masterIcdCodesDllTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/EpisodeIdGenerationTbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/bean/RoleBasedDiscountTbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/bean/MsUnitTbl.hbm.xml" />
+
+        <mapping resource="com/cgsl/neura/bean/OpPrescriptionTemplateTbl.hbm.xml" />
+
+        <!-- End of Cardiology module  -->
+        <mapping resource="com/cgsl/neura/bean/StoreRolLocationTbl.hbm.xml" />
+         
+         <mapping resource="com/cgsl/neura/bean/TreatmentHistoryTbl.hbm.xml" />
+      	<mapping resource="com/cgsl/neura/bean/ReferralConsultantsTbl.hbm.xml" />
+      	<mapping resource="com/cgsl/neura/bean/SickLeaveCertificateTbl.hbm.xml" />
+      	<mapping resource="com/cgsl/neura/bean/SickLeaveCertificateItemTbl.hbm.xml" />
+      	<mapping resource="com/cgsl/neura/bean/MasterParameterValuesTbl.hbm.xml" />
+      	<mapping resource="com/cgsl/neura/bean/VendorValidityDetailsTbl.hbm.xml" />
+      	<mapping resource="com/cgsl/neura/bean/ApiLogsTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/IncidentTypeCatagoryTbl.hbm.xml" />
+      	<mapping resource="com/cgsl/neura/bean/IncidentDetailsTbl.hbm.xml" />
+      	<mapping resource="com/cgsl/neura/bean/MasterIncidentTypeTbl.hbm.xml" />
+      	<mapping resource="com/cgsl/neura/bean/SwabCollectionResultTbl.hbm.xml"/>
+      	<mapping resource="com/cgsl/neura/bean/MasterOrganisumTbl.hbm.xml"/>
+      	<mapping resource="com/cgsl/neura/bean/SwabCollectionHeaderTbl.hbm.xml"/>
+      	 <mapping resource="com/cgsl/neura/bean/PatientUploadReportTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/AmbulanceLogSheetTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/AmbulanceServiceManagementTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/AmbulanceFuelRefillingTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/AmbulanceConditionTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/BMWFloorwiseHeaderTbl.hbm.xml" />
+      	<mapping resource="com/cgsl/neura/bean/BMWFloorwiseItemTbl.hbm.xml" />
+      	<mapping resource="com/cgsl/neura/bean/BMWDispensingTbl.hbm.xml"/>
+      	<mapping resource="com/cgsl/neura/bean/BagCategoryMappingItemTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/BagCategoryMappingTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/EmpPatientCategoryTbl.hbm.xml"/>
+      	<mapping resource="com/cgsl/neura/bean/MasterAssetClassTbl.hbm.xml" />
+      	<mapping resource="com/cgsl/neura/bean/MasterAssetLocationTbl.hbm.xml" />
+      	<mapping resource="com/cgsl/neura/bean/AssetManagementTbl.hbm.xml" />
+      	<mapping resource="com/cgsl/neura/bean/MasterAssetCompanyCodeTbl.hbm.xml" />
+      	<mapping resource="com/cgsl/neura/bean/MasterAssetPartyNameTbl.hbm.xml" />
+      	<mapping resource="com/cgsl/neura/bean/AssetAcquisitionTbl.hbm.xml" />
+      	<mapping resource="com/cgsl/neura/bean/AssetTransferTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/AssetSalesTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/MasterDepreciationTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/AssetServiceSheetTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/SubAssetAcquisitionTbl.hbm.xml"/>
+        <mapping resource="com/cgsl/neura/bean/SubAssetManagementTbl.hbm.xml"/>
+        <mapping resource="com/cgsl/neura/bean/MasterPricingMatrixHeaderTbl.hbm.xml"/>
+        <mapping resource="com/cgsl/neura/bean/MasterPricingMatrixItemTbl.hbm.xml"/>
+        <mapping resource="com/cgsl/neura/bean/PediatricImmunizationItemTbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/bean/MasterImmunizationVaccineTbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/bean/ImmunizationBrandTbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/bean/DietitemAssignmentTbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/bean/MasterMedicalInstructionTbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/bean/MonthlyMedicineForPatientTbl.hbm.xml" />
+        <mapping resource="in/healthica/wrapr/ABDMSharedProfileDetailsTbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/bean/MOServiceMapCodeMasterTbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/bean/EntitleCatServiceMapTbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/bean/EntitleCatDefHeaderTbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/bean/MasterUnitTbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/bean/MasterCanteenCustomerTbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/bean/CanteenMgmtHeaderTbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/bean/CanteenMgmtItemTbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/bean/MasterProductCategoryTbl.hbm.xml" />
+        <mapping resource="com/cgsl/neura/bean/MasterItemCreationTbl.hbm.xml" />
+
+        <mapping resource="com/cgsl/neura/bean/EndoscopyRequestDetailsTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/CathLabRequestDetailsTbl.hbm.xml"/>
+		<!-- Medical record Tracking -->
+		<mapping resource="com/cgsl/neura/bean/MasterFileLocationTbl.hbm.xml" />	
+		<mapping resource="com/cgsl/neura/bean/FileTrackingTbl.hbm.xml" />		
+		<mapping resource="com/cgsl/neura/bean/FileAvailableLocationTbl.hbm.xml" />
+
+     
+		<mapping resource="com/cgsl/neura/bean/HamiltonAnxietyTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/AdultSelfReportTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/AgeingMaleSymptomsQuestionnaireTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/HamiltonDepressionRatingTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/AlcoholTestSelfTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/ClinicalOpiateTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/BarnessAkathisiaTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/ClinicalGlobalImpression.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/LiebowitzSocialPhobiaTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/FolsteinMiniMentalTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/YoungManiaRatingScaleTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/BriefPyschiarticTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/MantgomeryAsbergDepressionRatingTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/YaleBrownObsessionCompulsiveTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/CognitiveFabAtBedsideTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/ZungDepressionTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/SimpsonAngusExtraPyramidalTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/BehavioralApproachSystemTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/AbnormalInvoluntaryMovementTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/MontrealCognitiveAssessmentTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/InternationalHivDementiaTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/BookBedMultiLocationTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/IpMultiModeRefundDetailsTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/LabCommentsTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/StoreUserAssignTbl.hbm.xml"/>
+		<!-- sohaib -->
+		<mapping resource="com/cgsl/neura/bean/OxygenCheckingStatusTbl1.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/RefrigeratorTemperatureRecordingTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/FirstInformationReportTbl.hbm.xml"/> 
+		<mapping resource="com/cgsl/neura/bean/HealthRegisterDetailsTbl.hbm.xml"/> 
+		 <mapping resource="com/cgsl/neura/bean/LinenChangingRegisterTbl.hbm.xml"/>
+		  <mapping resource="com/cgsl/neura/bean/CovidScreenDetailsTbl.hbm.xml"/>
+		   <mapping resource="com/cgsl/neura/bean/CisfFormDetailsTbl.hbm.xml"/>
+		    <mapping resource="com/cgsl/neura/bean/EmergencyCallDetailsTbl.hbm.xml"/> 
+		 <mapping resource="com/cgsl/neura/bean/WaterCoolerCleaningTbl.hbm.xml"/>
+		  <mapping resource="com/cgsl/neura/bean/NurseShiftHandOverFormTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/EssencialMedicalTbl.hbm.xml"/> 
+		 
+		 <mapping resource="com/cgsl/neura/bean/EmpMedRecordNoteTbl.hbm.xml"/>   
+		 <mapping resource="com/cgsl/neura/bean/MasterDiagDiseaseTbl.hbm.xml"/>
+		  <mapping resource="com/cgsl/neura/bean/UploadCalibrationReportTbl.hbm.xml"/>  
+		   <mapping resource="com/cgsl/neura/bean/HivMopngReportTbl.hbm.xml"/>   
+		   <mapping resource="com/cgsl/neura/bean/OxygenCheckingStatusTbl.hbm.xml"/>
+		   <mapping resource="com/cgsl/neura/bean/FABIssueToLocationTbl.hbm.xml"/>
+		   <mapping resource="com/cgsl/neura/bean/FABLocationTbl.hbm.xml"/>
+		   <mapping resource="com/cgsl/neura/bean/FABRefillingTbl.hbm.xml"/> 
+		   <mapping resource="com/cgsl/neura/bean/cisfRefLetterEmpTbl.hbm.xml"/>
+		   <!-- INDO sohaib -->
+		   <mapping resource="com/cgsl/neura/bean/OrganPresentingComplaintsTbl.hbm.xml" />
+		   <mapping resource="com/cgsl/neura/bean/OrganDiagCancerOutsideTbl.hbm.xml" />
+		   <mapping resource="com/cgsl/neura/bean/OrganTreatIndexCancerTbl.hbm.xml" />
+		   <mapping resource="com/cgsl/neura/bean/OrganPatientCoMorbidTbl.hbm.xml" />
+		   <mapping resource="com/cgsl/neura/bean/PatientInitialAssesmentTbl.hbm.xml" />
+		   <mapping resource="com/cgsl/neura/bean/DiagnosisIcdCodesTbl.hbm.xml" />
+		   <mapping resource="com/cgsl/neura/bean/OrganPatientPastHistoryTbl.hbm.xml" />
+		   <mapping resource="com/cgsl/neura/bean/OrganPatientHistoryTbl.hbm.xml" />
+		   <mapping resource="com/cgsl/neura/bean/PatientOrgansTbl.hbm.xml" />
+		   <mapping resource="com/cgsl/neura/bean/OrganPatientlifestyleHistoryTbl.hbm.xml" />
+		   <mapping resource="com/cgsl/neura/bean/OrganPatMenstrualHistoryTbl.hbm.xml" />
+		   <mapping resource="com/cgsl/neura/bean/OrganPatContraceptionHistoryTbl.hbm.xml" />
+		    <mapping resource="com/cgsl/neura/bean/OrganPatHrtHistoryTbl.hbm.xml" /> 
+		    <mapping resource="com/cgsl/neura/bean/OrganPatObstetricHistoryTbl.hbm.xml" /> 
+		    <mapping resource="com/cgsl/neura/bean/OrganPatientGeneralExaminationTbl.hbm.xml" /> 
+		     <mapping resource="com/cgsl/neura/bean/PatientJointClinicTbl.hbm.xml" /> 
+		     <mapping resource="com/cgsl/neura/bean/OpReviewNoteTbl.hbm.xml" /> 
+		     <mapping resource="com/cgsl/neura/bean/FollowupNoteTbl.hbm.xml" /> 
+		      <mapping resource="com/cgsl/neura/bean/JointPatientInvestigationTreatmentReviewTbl.hbm.xml" /> 
+		      <mapping resource="com/cgsl/neura/bean/OrganPatientLeftBreastTbl.hbm.xml" />
+		      <mapping resource="com/cgsl/neura/bean/OrganPatientLeftBreastLumpTbl.hbm.xml" />
+		      <mapping resource="com/cgsl/neura/bean/OrganLeftNippleDischargeTbl.hbm.xml" />
+		      <mapping resource="com/cgsl/neura/bean/OrganPatientLeftBreRegiNodesTbl.hbm.xml" />
+		      <mapping resource="com/cgsl/neura/bean/OrganPatientRightBreastTbl.hbm.xml" />
+		      <mapping resource="com/cgsl/neura/bean/OrganPatientRightBreastLumpTbl.hbm.xml" />
+		      <mapping resource="com/cgsl/neura/bean/OrganRightNippleDischargeTbl.hbm.xml" />
+		      <mapping resource="com/cgsl/neura/bean/OrganPatientRightBreRegiNodesTbl.hbm.xml" />
+		      <mapping resource="com/cgsl/neura/bean/OrganPatAbdomenSpeciExamTbl.hbm.xml" />
+		      <mapping resource="com/cgsl/neura/bean/OrganPatientRectalSpeciExamTbl.hbm.xml" />
+		    <mapping resource="com/cgsl/neura/bean/OrganPatientRectalUrologyExamTbl.hbm.xml" />
+		    <mapping resource="com/cgsl/neura/bean/OrganPatientVaginalUrologyExamTbl.hbm.xml" />
+		    <mapping resource="com/cgsl/neura/bean/OrganPatientAbdominalExamTbl.hbm.xml" />
+		    <mapping resource="com/cgsl/neura/bean/OrganPatientHeadNeckExamTbl.hbm.xml" />
+		    <mapping resource="com/cgsl/neura/bean/MasterHeadNeckSiteTbl.hbm.xml" />
+		    <mapping resource="com/cgsl/neura/bean/MasterHeadNeckSubsiteTbl.hbm.xml" /> 
+		    <mapping resource="com/cgsl/neura/bean/OrganPatientNeurologyTbl.hbm.xml" />
+		    <mapping resource="com/cgsl/neura/bean/OrganPatientRegionalLymphodalExamTbl.hbm.xml" />
+		    <mapping resource="com/cgsl/neura/bean/OrganPatientSystemicExaminationTbl.hbm.xml" />
+		    <mapping resource="com/cgsl/neura/bean/OrganPatientAbdomenExternalTbl.hbm.xml" />
+		    <mapping resource="com/cgsl/neura/bean/OrganPatientThoracicExamTbl.hbm.xml" />
+		    <mapping resource="com/cgsl/neura/bean/OrganPatientGenitalExamTbl.hbm.xml" />
+		    <mapping resource="com/cgsl/neura/bean/OrganPatientRectalBimanualExamTbl.hbm.xml" />
+		    <mapping resource="com/cgsl/neura/bean/OrganPatientMensturalStatusTbl.hbm.xml" />
+		    <mapping resource="com/cgsl/neura/bean/OrganDifferntialDiagnosisTbl.hbm.xml" />
+		    <mapping resource="com/cgsl/neura/bean/MasterOrganTbl.hbm.xml" />
+		     <mapping resource="com/cgsl/neura/bean/JointPatientCancerStagingTbl.hbm.xml" />
+		      <mapping resource="com/cgsl/neura/bean/JointPatientPriorTreatmentTbl.hbm.xml" /> 
+		       <mapping resource="com/cgsl/neura/bean/JointPatientPlanOfCareTbl.hbm.xml" />
+		        <mapping resource="com/cgsl/neura/bean/JointPatientTreatmentSummaryTbl.hbm.xml" /> 
+		        <mapping resource="com/cgsl/neura/bean/OrganPatientMetastasisTbl.hbm.xml" />
+		        <mapping resource="com/cgsl/neura/bean/PatientDetailsClobBlobTbl.hbm.xml" />
+		       <mapping resource="com/cgsl/neura/bean/PatientFinalDignosisTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/AssignClinicalIconsTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/SurgicalNonPackageTbl.hbm.xml"/>
+     	<mapping resource="com/cgsl/neura/bean/SurgicalPackageTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/MedicalCounsellingTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/CounsellingDiagnosisTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/CounsellingProceduresTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/WorkOrderRequestTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/MasterStatusTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/MasterCompanyTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/MasterWorkOrderNameTbl.hbm.xml"/>
+		 <mapping resource="com/cgsl/neura/bean/DiscardItemsTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/ReOrderLevelTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/MedicalCertificateTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/MlcIntimationCertificateTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/FitnessCertificateTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/MedicalFitnessTrekkingTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/DeathCertificateTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/DentalTreatmentPlanTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/CovidScreenTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/AncNoteItemTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/AncNoteHeaderTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/ComplaintRecordingTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/MasterComplaintTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/PmsDetailsTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/OpthalamicExaminationTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/OrganPatBoneSoftExamTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/OrganPatientHistoryTakenTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/OrganPatientPastIllnessTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/OrganPatientMenstrualHistoryTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/OrganPatientObstetricHistoryTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/OrganPatientChildBirthDtlsTbl.hbm.xml" />
+		<mapping resource="com/cgsl/neura/bean/OutPatientToInPatientTransferTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/ABDMVitalsTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/CustomerAdvanceHeaderTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/JournalVoucherHeaderTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/PhysicalInventoryLineItemsTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/CustomerAdvanceLineItemsTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/PhysicalInventoryHeaderTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/MasterStockTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/OPFollowupConfigTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/MasterFollowupTypeTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/MasterOpDocConsDetailTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/MasterMedicalDisciplineTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/PatientCategoryChangeReportTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/MasterCampLocationTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/FileCreationTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/TeleConsultationTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/LabAmdmntResTbl.hbm.xml"/>
+		<mapping resource="com/cgsl/neura/bean/LabIntegrationResponseTbl.hbm.xml"/>
+     </session-factory>
+</hibernate-configuration>

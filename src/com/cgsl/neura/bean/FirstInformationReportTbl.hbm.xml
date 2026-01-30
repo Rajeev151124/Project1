@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.FirstInformationReportTbl" table="first_information_report_tbl" lazy="false">
+        <id name="firId" type="java.lang.Integer">
+            <column name="fir_id" length="30" />
+            <generator class="increment"/>
+        </id>
+        
+        <property name="head" type="java.lang.String">
+            <column name="head" length="30" />
+        </property> 	
+        <property name="patientId" type="java.lang.String">
+            <column name="patient_id" length="30" />
+        </property> 	
+        <property name="patientName" type="java.lang.String">
+            <column name="patient_name" length="30" />
+        </property>
+         <property name="locationId" type="java.lang.Integer">
+            <column name="LOCATION_ID" length="100"/>
+            </property>
+        <property name="printDate" type="java.util.Date">
+            <column name="print_date" length="30" />
+        </property>
+         <property name="desg" type="java.lang.String">
+            <column name="designation" length="30" />
+        </property>
+        <property name="empCode" type="java.lang.String">
+            <column name="emp_code" length="30" />
+        </property>
+        <property name="contrName" type="java.lang.String">
+            <column name="contr_name" length="30" />
+        </property>
+         <property name="reportTimeOhc" type="java.util.Date">
+            <column name="report_time_ohc" length="40" />
+        </property>
+         <property name="department" type="java.lang.String">
+            <column name="department" length="30" />
+        </property>
+        <property name="section" type="java.lang.String">
+            <column name="section" length="30" />
+        </property>
+         <property name="hospArrivalTime" type="java.util.Date">
+            <column name="hosp_arrival_time" length="40" />
+        </property>
+        <property name="age" type="java.lang.String">
+            <column name="age" length="10" />
+        </property>
+        <property name="gender" type="java.lang.String">
+            <column name="gender" length="10" />
+        </property>
+        <property name="address" type="java.lang.String">
+            <column name="address" length="250" />
+        </property>
+        <property name="how" type="java.lang.String">
+            <column name="how" length="250" />
+        </property>
+        <property name="where" type="java.lang.String">
+            <column name="wheree" length="250" />
+        </property>
+        <property name="when" type="java.lang.String">
+            <column name="when" length="250" />
+        </property>
+        <property name="identificationMarks1" type="java.lang.String">
+            <column name="identification_marks1" length="100" />
+        </property>
+         <property name="identificationMarks2" type="java.lang.String">
+            <column name="identification_marks2" length="100" />
+        </property>
+        <property name="byStander" type="java.lang.String">
+            <column name="by_stander" length="40" />
+        </property>
+        <property name="caseDetails" type="java.lang.String">
+            <column name="case_details" length="250" />
+        </property>
+        <property name="status" type="java.lang.String">
+            <column name="status" length="20" />
+        </property>
+        <property name="advisedRest" type="java.lang.String">
+            <column name="advised_rest"  length="10"/>
+        </property>
+        
+        <property name="provisionalDiagnosis" type="java.lang.String">
+            <column name="provisional_diagnosis" length="50"/>
+        </property>
+        <property name="givenTreatment" type="java.lang.String">
+            <column name="given_treatment" length="4000"/>
+        </property>
+        <property name="referTo" type="java.lang.String">
+            <column name="refer_to" length="50"/>
+        </property>
+        
+        <property name="generatedBy" type="java.lang.String">
+            <column name="generated_by" length="40" />
+        </property>
+        <property name="generatedDate" type="java.util.Date">
+            <column name="generated_date" length="10" />
+        </property>
+        <property name="generatedTime" type="java.util.Date">
+            <column name="generated_time" length="19"/>
+        </property>
+        <property name="other" type="java.lang.String">
+            <column name="OTHERS" length="100"/>
+        </property>
+         <property name="others1" type="java.lang.String">
+            <column name="OTHERS1" length="100"/>
+        </property>
+	
+    </class>
+</hibernate-mapping>

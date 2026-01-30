@@ -1,0 +1,133 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Sep 3, 2013 1:01:46 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.PatientSatisfactionTbl" table="patient_satisfaction_tbl" lazy="false">
+        <id name="satisfactionId" type="java.lang.Long">
+            <column name="satisfaction_id" />
+            <generator class="increment" />
+        </id>
+        <property name="frStaffCourtesy" type="java.lang.Boolean">
+            <column name="FR_staff_courtesy" />
+        </property>
+        <property name="frStaffPromptness" type="java.lang.Boolean">
+            <column name="FR_staff_promptness" />
+        </property>
+        <property name="admStaffEfficiency" type="java.lang.Boolean">
+            <column name="ADM_staff_efficiency" />
+        </property>
+        <property name="admStaffCourtesy" type="java.lang.Boolean">
+            <column name="ADM_staff_courtesy" />
+        </property>
+        <property name="admStaffProfessionalism" type="java.lang.Boolean">
+            <column name="ADM_staff_professionalism" />
+        </property>
+        <property name="admResponseTime" type="java.lang.Boolean">
+            <column name="ADM_response_time" />
+        </property>
+        <property name="dischargeProcedure" type="java.lang.Boolean">
+            <column name="discharge_procedure" />
+        </property>
+        <property name="billingProcess" type="java.lang.Boolean">
+            <column name="billing_process" />
+        </property>
+        <property name="clRoom" type="java.lang.Boolean">
+            <column name="CL_room" />
+        </property>
+        <property name="clToilets" type="java.lang.Boolean">
+            <column name="CL_toilets" />
+        </property>
+        <property name="clBed" type="java.lang.Boolean">
+            <column name="CL_bed" />
+        </property>
+        <property name="clLinens" type="java.lang.Boolean">
+            <column name="CL_linens" />
+        </property>
+        <property name="clClothes" type="java.lang.Boolean">
+            <column name="CL_clothes" />
+        </property>
+        <property name="clPublicAreas" type="java.lang.Boolean">
+            <column name="CL_public_areas" />
+        </property>
+        <property name="clOtherAreas" type="java.lang.Boolean">
+            <column name="CL_other_areas" />
+        </property>
+        <property name="nurResponsiveness" type="java.lang.Boolean">
+            <column name="NUR_responsiveness" />
+        </property>
+        <property name="nurCourteousness" type="java.lang.Boolean">
+            <column name="NUR_courteousness" />
+        </property>
+        <property name="nurEfficiency" type="java.lang.Boolean">
+            <column name="NUR_efficiency" />
+        </property>
+        <property name="foodQuality" type="java.lang.Boolean">
+            <column name="FOOD_quality" />
+        </property>
+        <property name="foodQuantity" type="java.lang.Boolean">
+            <column name="FOOD_quantity" />
+        </property>
+        <property name="foodPresentation" type="java.lang.Boolean">
+            <column name="FOOD_presentation" />
+        </property>
+        <property name="foodTimelyServices" type="java.lang.Boolean">
+            <column name="FOOD_timely_services" />
+        </property>
+        <property name="foodVariety" type="java.lang.Boolean">
+            <column name="FOOD_variety" />
+        </property>
+        <property name="foodAttanetionPaid" type="java.lang.Boolean">
+            <column name="FOOD_attanetion_paid" />
+        </property>
+        <property name="labDiagServices" type="java.lang.Boolean">
+            <column name="LAB_DIAG_services" />
+        </property>
+        <property name="radDiagServices" type="java.lang.Boolean">
+            <column name="RAD_DIAG_services" />
+        </property>
+        <property name="pharServices" type="java.lang.Boolean">
+            <column name="PHAR_services" />
+        </property>
+        <property name="houskeepingCourteousness" type="java.lang.Boolean">
+            <column name="houskeeping_courteousness" />
+        </property>
+        <property name="sercurityCourteousness" type="java.lang.Boolean">
+            <column name="sercurity_courteousness" />
+        </property>
+        <property name="liftServices" type="java.lang.Boolean">
+            <column name="lift_services" />
+        </property>
+        <property name="promptness" type="java.lang.Boolean">
+            <column name="promptness" />
+        </property>
+        <property name="docJunProfessionalism" type="java.lang.Boolean">
+            <column name="DOC_JUN_professionalism" />
+        </property>
+        <property name="docJunResponsiveness" type="java.lang.Boolean">
+            <column name="DOC_JUN_responsiveness" />
+        </property>
+        <property name="docJunInetraction" type="java.lang.Boolean">
+            <column name="DOC_JUN_inetraction" />
+        </property>
+        <property name="docSenConsulPromptness" type="java.lang.Boolean">
+            <column name="DOC_SEN_CONSUL_promptness" />
+        </property>
+        <property name="docSenConsulProfessionalism" type="java.lang.Boolean">
+            <column name="DOC_SEN_CONSUL_professionalism" />
+        </property>
+        <property name="docSenConsulCourteousness" type="java.lang.Boolean">
+            <column name="DOC_SEN_CONSUL_courteousness" />
+        </property>
+        <property name="totalExperience" type="java.lang.Boolean">
+            <column name="total_experience" />
+        </property>
+        <property name="generatedDate" type="date">
+            <column name="generated_date" length="10" />
+        </property>
+    </class>
+    <sql-query name="callPatientSatisfaction">
+		<return alias="stock" class="com.cgsl.neura.bean.PatientSatisfactionTbl"/>
+		<![CDATA[CALL patient_feedback(:fDate,:tDate)]]>
+    </sql-query>
+</hibernate-mapping>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.SickLeaveCertificateItemTbl" table="SICK_LEAVE_CERTIFICATE_ITEM_TBL" lazy="false">
+       <id name="slcItemId" type="java.lang.Integer">
+            <column name="SLC_ITEM_ID" />
+            <generator class="increment" />
+        </id>
+        <property name="date" type="java.util.Date">
+                <column name="print_date" />
+            </property>
+           
+             <property name="disease" type="java.lang.String">
+                <column name="disease" />
+            </property>
+            <property name="status" type="java.lang.String">
+                <column name="STATUS" />
+            </property>
+             <property name="remarks" type="java.lang.String">
+                <column name="REMARKS" />
+            </property>
+             <property name="updatedBy" type="java.lang.String">
+			<column name="UPDATED_BY"  />
+		</property>
+             <property name="sickLeaveFrom" type="java.util.Date">
+                <column name="sick_leave_from" />
+            </property>
+             <property name="sickLeaveTo" type="java.util.Date">
+                <column name="sick_leave_to" />
+            </property>
+           
+             <property name="restFor" type="java.lang.Integer">
+                <column name="REST_FOR" />
+            </property>
+             <property name="resumeFrom" type="java.util.Date">
+                <column name="resume_from" />
+            </property>
+            <property name="doctorName" type="java.lang.String">
+			<column name="DOCTOR_NAME"  />
+		</property>
+		<many-to-one name="masterLocationTbl" class="com.cgsl.neura.bean.MasterLocationTbl" fetch="select">
+            <column name="location_id" />
+        </many-to-one>
+        <many-to-one name="sickLeaveCertificateTbl" class="com.cgsl.neura.bean.SickLeaveCertificateTbl" fetch="select">
+            <column name="SLC_ID" />
+        </many-to-one>
+		<property name="designation" type="java.lang.String">
+			<column name="DESIGNATION"  />
+		</property>
+            <property name="generatedBy" type="java.lang.String">
+			<column name="generated_by"  />
+		</property>
+		<property name="generatedDate" type="java.util.Date">
+			<column name="generated_date"  />
+		</property>
+		<property name="generatedTime" type="java.util.Date">
+			<column name="generated_time"  />
+		</property>
+           <property name="fitnessFlag" type="java.lang.Byte">
+            <column name="fitness_flag" />
+        </property>
+         <property name="cancelFlag" type="java.lang.Byte">
+            <column name="cancel_flag" />
+        </property>
+         <property name="cancelRemarks" type="java.lang.String">
+            <column name="cancel_remarks" />
+        </property>    	  
+  </class>
+</hibernate-mapping>

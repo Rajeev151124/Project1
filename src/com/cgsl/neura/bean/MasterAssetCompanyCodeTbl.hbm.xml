@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- 
+-->
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.MasterAssetCompanyCodeTbl" table="master_asset_company_code_tbl" lazy="false">
+        <id name="assetCompanyCodeId" type="java.lang.Integer">
+            <column name="asset_company_code_id" />
+            <generator class="increment" />
+        </id>
+        <property name="assetCompanyCodeDesc" type="java.lang.String">
+            <column name="asset_company_code_desc" length="1000"/>
+        </property>
+    </class>
+</hibernate-mapping>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+<class name="com.cgsl.neura.bean.DeathCertificateTbl" table="death_certificate_tbl" lazy="false">
+<id name="dcId" type="java.lang.Integer">
+<column name="dc_id"/>
+<generator class="increment"/>
+</id>
+<property name="employeeId" type="java.lang.String">
+<column name="employee_id"/>
+</property>
+<property name="episodeId" type="java.lang.String">
+<column name="episode_id"/>
+</property>
+<property name="date" type="java.util.Date">
+<column name="print_date"/>
+</property>
+<property name="patName" type="java.lang.String">
+<column name="patient_name"/>
+</property>
+<property name="location" type="java.lang.String">
+<column name="location"/>
+</property>
+<property name="fromDate" type="java.util.Date">
+<column name="from_date"/>
+</property>
+<property name="ward" type="java.lang.String">
+<column name="ward"/>
+</property>
+<property name="sufferingFrom" type="java.lang.String">
+<column name="suffering_from"/>
+</property>
+<property name="expiredAt" type="java.lang.String">
+<column name="expired_at"/>
+</property>
+<property name="expiredDate" type="java.util.Date">
+<column name="expired_date"/>
+</property>
+<property name="generatedBy" type="java.lang.String">
+<column name="generated_by"/>
+</property>
+<property name="generatedDate" type="java.util.Date">
+<column name="generated_date"/>
+</property>
+<many-to-one name="masterLocationTbl" class="com.cgsl.neura.bean.MasterLocationTbl" fetch="select">
+<column name="location_id"/>
+</many-to-one>
+<property name="generatedTime" type="java.util.Date">
+<column name="generated_time"/>
+</property>
+</class>
+</hibernate-mapping>

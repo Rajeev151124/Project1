@@ -1,0 +1,111 @@
+*html p, tr, td { margin:0; padding:0 }
+#zj_accord-menu,ul {
+width:195px;
+text-align:left;
+font-family:Calibri;
+margin:auto;
+padding:0;
+}
+
+#zj_accord-menu p {
+margin:0;
+padding:0;
+}
+
+div.menu_list {
+font-size:12px;
+list-style:none;
+font-weight:700;
+margin:0;
+padding:0;
+}
+
+#zj_accord-menu .menu_head {
+background-position:100% 0;
+background-repeat:no-repeat;
+height:32px;
+line-height:32px;
+position:relative;
+margin:0;
+padding:0 0 0 12px;
+/*border-top:1px solid #49739D*/
+}
+
+#zj_accord-menu .menu_head.active:hover,#zj_accord-menu .menu_head:hover {
+background-position:100% -32px;
+}
+
+#zj_accord-menu .menu_head.active {
+background-position:100% -64px;
+}
+
+#zj_accord-menu .menu_head span,#zj_accord-menu .menu_head a {
+text-decoration:none;
+display:block;
+cursor:pointer;
+white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+
+
+#zj_accord-menu div.menu_body p {
+display:block;
+list-style:none;
+line-height:22px;
+height:auto;
+background:transparent;
+margin:0;
+padding:0 1px 0 0;
+}
+
+#zj_accord-menu div.menu_body p span span,#zj_accord-menu div.menu_body p a span {
+display:block;
+text-decoration:none;
+line-height:22px;
+font-weight:400;
+height:22px;
+padding:0 0 0 12px;
+}
+
+#zj_accord-menu div.menu_body p a.sub_active {
+font-weight:400;
+}
+
+#zj_accord-menu div.menu_body ul {
+list-style:none;
+margin:0;
+padding:0;
+}
+
+#zj_accord-menu div.menu_body div.menu_body {
+border-left:0;
+border-right:0;
+width:100%;
+}
+
+#zj_accord-menu div.menu_body div.menu_body span span,#zj_accord-menu div.menu_body div.menu_body a span,#zj_accord-menu div.menu_body ul p span span,#zj_accord-menu div.menu_body ul p a span {
+padding-left:20px;
+}
+
+#zj_accord-menu div.menu_body div.menu_body span span,#zj_accord-menu div.menu_body div.menu_body a span,#zj_accord-menu div.menu_body ul ul p span span,#zj_accord-menu div.menu_body ul ul p a span {
+padding-left:20px;
+}
+
+#zj_accord-menu div.menu_body div.menu_body div.menu_body span span,#zj_accord-menu div.menu_body div.menu_body div.menu_body a span,#zj_accord-menu div.menu_body ul ul ul p span span,#zj_accord-menu div.menu_body ul ul ul p a span {
+padding-left:40px;
+}
+
+#zj_accord-menu div.menu_body div.menu_body div.menu_body div.menu_body span span,#zj_accord-menu div.menu_body div.menu_body div.menu_body div.menu_body a span,#zj_accord-menu div.menu_body ul ul ul ul p span span,#zj_accord-menu div.menu_body ul ul ul ul p a span {
+padding-left:50px;
+}
+
+
+/* IE6 css fixer v0.8: Tue, 28 Sep 2010 14:31:49 +0200 */
+
+/* ============================================= */
+/* safe settings                                 */
+
+/* add zoom:1 to pos:relative elements */
+#zj_accord-menu .menu_head {zoom:1;}

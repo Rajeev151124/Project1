@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.WaterCoolerCleaningTbl" table="water_cooler_cleaning_tbl" lazy="false">
+        <id name="waterCoolerId" type="java.lang.Integer">
+            <column name="water_cooler_id" length="30" />
+            <generator class="increment"/>
+        </id>
+        <property name="cleanedDate" type="java.util.Date">
+            <column name="clean_date" length="30" />
+        </property>
+         <property name="cleanedBy" type="java.lang.String">
+            <column name="cleaned_by" length="30" />
+        </property>
+        <property name="nextDue" type="java.util.Date">
+            <column name="next_due" length="30" />
+        </property>
+         <property name="locationId" type="java.lang.Integer">
+            <column name="LOCATION_ID" length="100"/>
+            </property>
+         <property name="remarks" type="java.lang.String">
+            <column name="remarks" length="30" />
+        </property>
+        <property name="nsgOfficerSign" type="java.lang.String">
+            <column name="sign_of_nsg_officer" length="30" />
+        </property>
+        <property name="cmoSign" type="java.lang.String">
+            <column name="cmo_sign" length="10" />
+        </property>
+        <property name="generatedBy" type="java.lang.String">
+            <column name="generated_by" length="40" />
+        </property>
+        <property name="generatedDate" type="java.util.Date">
+			<column name="generated_date" length="40" />
+		</property>
+        <property name="generatedTime" type="java.util.Date">
+            <column name="generated_time" length="30"/>
+        </property>
+       <property name="updatedBy" type="java.lang.String">
+            <column name="updated_by" length="40" />
+        </property>
+         <property name="updatedDate" type="java.util.Date">
+            <column name="updated_Date" length="30"/>
+        </property>
+         <property name="deleteFlag" type="java.lang.Byte">
+            <column name="delete_flag" />
+        </property>
+    </class>
+</hibernate-mapping>

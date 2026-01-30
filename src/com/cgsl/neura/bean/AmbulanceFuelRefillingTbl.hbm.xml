@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.AmbulanceFuelRefillingTbl" table="ambulance_fuel_refilling_tbl" lazy="false">
+        <id name="fuelRefillId" type="java.lang.Integer">
+            <column name="fuel_refill_id" length="30" />
+            <generator class="increment"/>
+        </id>
+        <property name="refillDate" type="java.util.Date">
+            <column name="refill_date" length="40" />
+        </property>
+         <property name="vehicleNo" type="java.lang.String">
+            <column name="vehicle_no" length="30" />
+        </property>
+         <property name="openingKms" type="java.lang.String">
+            <column name="opening_kms" length="20" />
+        </property>
+         <property name="closingKms" type="java.lang.String">
+            <column name="closing_kms" length="20" />
+        </property>
+         <property name="totalKms" type="java.lang.String">
+            <column name="total_kms" length="20" />
+        </property>
+         <property name="fuelRefilled" type="java.lang.Double">
+            <column name="fuel_refilled" precision="5" />
+        </property>
+         <property name="remarks" type="java.lang.String">
+            <column name="remarks" length="100" />
+        </property>
+        <property name="generatedBy" type="java.lang.String">
+            <column name="generated_by" length="40" />
+        </property>
+        <property name="generatedDateTime" type="java.util.Date">
+            <column name="generated_date_time" length="40"/>
+        </property>
+             <property name="updatedBy" type="java.lang.String">
+            <column name="updated_by" length="40" />
+        </property>
+        <property name="updatedDateTime" type="java.util.Date">
+            <column name="updated_date_time" length="40"/>
+        </property>
+    
+    </class>
+</hibernate-mapping>

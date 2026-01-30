@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- 
+-->
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.AssetTransferTbl" table="asset_transfer_tbl " lazy="false">
+        <id name="assetTransferId" type="java.lang.Integer">
+            <column name="asset_transfer_id" />
+            <generator class="increment" />
+        </id>
+        
+        <many-to-one name="masterAssetCompanyCodeTbl" class="com.cgsl.neura.bean.MasterAssetCompanyCodeTbl" fetch="select">
+            <column name="asset_company_code_id"  />
+        </many-to-one>
+        
+          <many-to-one name="masterAssetClassTbl" class="com.cgsl.neura.bean.MasterAssetClassTbl" fetch="select">
+            <column name="asset_class_id"  />
+        </many-to-one>
+        
+        <property name="assetManagementDesc" type="java.lang.String">
+            <column name="asset_management_desc" length="1000"/>
+        </property>
+        
+         <many-to-one name="senderLocationId" class="com.cgsl.neura.bean.MasterAssetLocationTbl" fetch="select">
+            <column name="asset_sender_loc_id"  />
+        </many-to-one>
+        
+        <property name="amount" type="java.lang.Double">
+            <column name="amount" length="1000"/>
+            </property>
+             
+         <many-to-one name="receiveLocationId" class="com.cgsl.neura.bean.MasterAssetLocationTbl" fetch="select">
+            <column name="asset_recieve_loc_id"  />
+        </many-to-one>
+       
+       
+        <property name="generatedBy" type="java.lang.String">
+            <column name="generated_by" length="4000" />
+        </property>
+        
+         <property name="generatedDateTime" type="java.util.Date">
+            <column name="generated_datetime" length="7" />
+        </property>
+        
+        <property name="updatedBy" type="java.lang.String">
+            <column name="updated_by" />
+        </property>
+        
+        <property name="updatedDateTime" type="java.util.Date">
+            <column name="updated_datetime" />
+            </property>
+    </class>
+</hibernate-mapping>
+
+ 

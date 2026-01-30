@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.PatientAttributeTbl" table="patient_attribute_tbl" lazy="false">
+	    	 <id name="attributeId" type="java.lang.Integer" column="attribute_id">
+	            <generator class="sequence">
+	           		 <param name="sequence">attribute_tbl_seq</param>
+	            </generator>
+	        </id>
+	        <many-to-one name="episodeDetailsTbl" class="com.cgsl.neura.bean.EpisodeDetailsTbl" fetch="select">
+	            <column name="episode_id" />
+	        </many-to-one>
+	        <many-to-one name="patientDetailsTbl" class="com.cgsl.neura.bean.PatientDetailsTbl" fetch="select">
+	            <column name="patient_id" />
+	        </many-to-one>
+	     
+	     	 <property name="infective" type="java.lang.String">
+            	<column name="infective" />
+       		 </property>
+       		  <property name="centralLine" type="java.lang.String">
+            	<column name="central_line" />
+       		 </property>
+       		  <property name="endotrachealTube" type="java.lang.String">
+            	<column name="endotracheal_tube" />
+       		 </property>
+       		  <property name="ventilator" type="java.lang.String">
+            	<column name="ventilator" />
+       		 </property>
+       		 <property name="foleysCatheter" type="java.lang.String">
+            	<column name="foleys_catheter" />
+       		 </property>
+       		  <property name="bedSore" type="java.lang.String">
+            	<column name="bed_sore" />
+       		 </property>
+       		  <property name="isolation" type="java.lang.String">
+            	<column name="isolation" />
+       		 </property>
+       		  <property name="dialysis" type="java.lang.String">
+            	<column name="dialysis" />
+       		 </property>
+       		  <property name="bloodTransfusion" type="java.lang.String">
+            	<column name="blood_transfusion" />
+       		 </property>
+       		  <property name="physicalRestraint" type="java.lang.String">
+            	<column name="physical_restraint" />
+       		 </property>
+       		  <property name="surgery" type="java.lang.String">
+            	<column name="surgery" />
+       		 </property>
+       		  <property name="evd" type="java.lang.String">
+            	<column name="evd" />
+       		 </property>
+       		  <property name="drain" type="java.lang.String">
+            	<column name="drain" />
+       		 </property>
+       		  <property name="epiduralCatheter" type="java.lang.String">
+            	<column name="epidural_catheter" />
+       		 </property>
+       		 <property name="lumbarDrain" type="java.lang.String">
+            	<column name="lumbar_drain" />
+       		 </property>
+       		 <property name="others" type="java.lang.String">
+            	<column name="others" />
+       		 </property>
+       		 <property name="chemicalRestraint" type="java.lang.String">
+            	<column name="chemical_restraint" />
+       		 </property>
+       		 <property name="icuStay" type="java.lang.String">
+            	<column name="icu_stay" />
+       		 </property>
+       		 <property name="tracheostomy" type="java.lang.String">
+            	<column name="tracheostomy" />
+       		 </property>
+			 <property name="generatedBy" type="java.lang.String">
+                <column name="generated_by"  />
+            </property>   
+            <property name="generatedTime" type="java.util.Date">
+                <column name="generated_time" />
+            </property>      
+    </class>
+</hibernate-mapping>

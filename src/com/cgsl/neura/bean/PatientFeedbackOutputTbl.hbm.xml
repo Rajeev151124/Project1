@@ -1,0 +1,132 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Sep 3, 2013 1:01:46 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+    <class name="com.cgsl.neura.bean.PatientFeedbackOutputTbl" table="patient_feedback_output_tbl" lazy="false">
+        <id name="feedbackOutputId" type="java.lang.Integer">
+            <column name="feedback_output_id" />
+            <generator class="increment" />
+        </id>
+        <property name="totalExcellent" type="java.lang.Integer">
+            <column name="total_excellent" />
+        </property>
+        <property name="totalGood" type="java.lang.Integer">
+            <column name="total_good" />
+        </property>
+        <property name="totalAverage" type="java.lang.Integer">
+            <column name="total_average" />
+        </property>
+        <property name="totalPoor" type="java.lang.Integer">
+            <column name="total_poor" />
+        </property>
+        <property name="foodExcellent" type="java.lang.Integer">
+            <column name="FOOD_excellent" />
+        </property>
+        <property name="foodGood" type="java.lang.Integer">
+            <column name="FOOD_good" />
+        </property>
+        <property name="foodAverage" type="java.lang.Integer">
+            <column name="FOOD_average" />
+        </property>
+        <property name="foodPoor" type="java.lang.Integer">
+            <column name="FOOD_poor" />
+        </property>
+        <property name="docExcellent" type="java.lang.Integer">
+            <column name="DOC_excellent" />
+        </property>
+        <property name="docGood" type="java.lang.Integer">
+            <column name="DOC_good" />
+        </property>
+        <property name="docAverage" type="java.lang.Integer">
+            <column name="DOC_average" />
+        </property>
+        <property name="docPoor" type="java.lang.Integer">
+            <column name="DOC_poor" />
+        </property>
+        <property name="frExcellent" type="java.lang.Integer">
+            <column name="FR_excellent" />
+        </property>
+        <property name="frGood" type="java.lang.Integer">
+            <column name="FR_good" />
+        </property>
+        <property name="frAverage" type="java.lang.Integer">
+            <column name="FR_average" />
+        </property>
+        <property name="frPoor" type="java.lang.Integer">
+            <column name="FR_poor" />
+        </property>
+        <property name="admExcellent" type="java.lang.Integer">
+            <column name="ADM_excellent" />
+        </property>
+        <property name="admGood" type="java.lang.Integer">
+            <column name="ADM_good" />
+        </property>
+        <property name="admAverage" type="java.lang.Integer">
+            <column name="ADM_average" />
+        </property>
+        <property name="admPoor" type="java.lang.Integer">
+            <column name="ADM_poor" />
+        </property>
+        <property name="clExcellent" type="java.lang.Integer">
+            <column name="CL_excellent" />
+        </property>
+        <property name="clGood" type="java.lang.Integer">
+            <column name="CL_good" />
+        </property>
+        <property name="clAverage" type="java.lang.Integer">
+            <column name="CL_average" />
+        </property>
+        <property name="clPoor" type="java.lang.Integer">
+            <column name="CL_poor" />
+        </property>
+        <property name="nurExcellent" type="java.lang.Integer">
+            <column name="NUR_excellent" />
+        </property>
+        <property name="nurGood" type="java.lang.Integer">
+            <column name="NUR_good" />
+        </property>
+        <property name="nurAverage" type="java.lang.Integer">
+            <column name="NUR_average" />
+        </property>
+        <property name="nurPoor" type="java.lang.Integer">
+            <column name="NUR_poor" />
+        </property>
+        <property name="totExpExcellent" type="java.lang.Integer">
+            <column name="tot_exp_excellent" />
+        </property>
+        <property name="totExpGood" type="java.lang.Integer">
+            <column name="tot_exp_good" />
+        </property>
+        <property name="totExpAverage" type="java.lang.Integer">
+            <column name="tot_exp_average" />
+        </property>
+        <property name="totExpPoor" type="java.lang.Integer">
+            <column name="tot_exp_poor" />
+        </property>
+        <property name="servicesExcellent" type="java.lang.Integer">
+            <column name="services_excellent" />
+        </property>
+        <property name="servicesGood" type="java.lang.Integer">
+            <column name="services_good" />
+        </property>
+        <property name="servicesAverage" type="java.lang.Integer">
+            <column name="services_average" />
+        </property>
+        <property name="servicesPoor" type="java.lang.Integer">
+            <column name="services_poor" />
+        </property>
+        <property name="maintenanceExcellent" type="java.lang.Integer">
+            <column name="maintenance_excellent" />
+        </property>
+        <property name="maintenanceGood" type="java.lang.Integer">
+            <column name="maintenance_good" />
+        </property>
+        <property name="maintenanceAverage" type="java.lang.Integer">
+            <column name="maintenance_average" />
+        </property>
+        <property name="maintenancePoor" type="java.lang.Integer">
+            <column name="maintenance_poor" />
+        </property>
+    </class>
+</hibernate-mapping>
